@@ -137,3 +137,16 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Item/ItemName#355` (revisor y corrector): «Anillo de nornas» → «Anillo de las nornas».
 - [ ] `Item/ItemName#114` (revisor): «Icono» en el nombre e «ícono» en la descripción → unificar.
 - [ ] `Item/ItemName#46` y `#126` a `#131` (revisor): el nombre y la descripción difieren («metralla» o «fragmentación»; la raza en minúscula o mayúscula, E-59).
+
+### Lote objetos-y-equipo-006 (2026-12-22)
+
+- [ ] `Item/ItemName` (T-3): 45 nombres ocupan 2 renglones (la lista, en `checks.jsonl` del lote) → revisar en el juego.
+- [ ] `Item/ItemName#1290` (revisor): «Motor Tokamak»; «tokamak» es nombre común (E-50), pero el glosario lo fija con mayúscula (E-61).
+- [ ] `Item/ItemName#1172` (revisor): «Perno de jaki»; *bolt* podría ser también una descarga → ver en el juego.
+- [ ] `Item/ItemInfo` (revisor): conviven «búsqueda tipo» y «búsqueda de tipo» → unificar.
+
+### Lote objetos-y-equipo-007 (2026-12-22)
+
+- [ ] `Item/ItemName` (T-3): 14 nombres ocupan 2 renglones (la lista, en `checks.jsonl` del lote) → revisar en el juego.
+- [ ] `Item/ItemName#1399` (revisor): «Archivos secretos» puede sonar a expedientes modernos; la descripción habla de un escrito antiguo. Lo fija el glosario (E-61).
+- [ ] Sin fuente en el glosario (traductor): `Item/ItemName#1361`, `#1363`, `#1368` a `#1371` y `#1374`.

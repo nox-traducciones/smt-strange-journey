@@ -610,3 +610,356 @@
 {"key": "Item/ItemName#850", "es": "AT Antlita"}
 {"key": "Item/ItemName#851", "es": "AT Antlita II"}
 {"key": "Item/ItemName#852", "es": "AT Antlita III"}
+{"key": "Item/ItemName#853", "es": "DF Antlita"}
+{"key": "Item/ItemName#856", "es": "AC Antlita"}
+{"key": "Item/ItemName#859", "es": "Núcleo curativo"}
+{"key": "Item/ItemName#860", "es": "Núcleo antitóxico"}
+{"key": "Item/ItemName#861", "es": "Núcleo de fuerza"}
+{"key": "Item/ItemName#865", "es": "AT Bootita"}
+{"key": "Item/ItemName#866", "es": "AT Bootita II"}
+{"key": "Item/ItemName#868", "es": "DF Bootita"}
+{"key": "Item/ItemName#869", "es": "DF Bootita II"}
+{"key": "Item/ItemName#870", "es": "DF Bootita III"}
+{"key": "Item/ItemName#871", "es": "AC Bootita"}
+{"key": "Item/ItemName#873", "es": "AC Bootita II"}
+{"key": "Item/ItemName#874", "es": "Núcleo de calma"}
+{"key": "Item/ItemName#875", "es": "Núcleo de resurrección"}
+{"key": "Item/ItemName#876", "es": "Núcleo de chakra"}
+{"key": "Item/ItemName#877", "es": "Núcleo de magia"}
+{"key": "Item/ItemName#880", "es": "AT Carinita"}
+{"key": "Item/ItemName#882", "es": "AT Carinita II"}
+{"key": "Item/ItemName#883", "es": "DF Carinita"}
+{"key": "Item/ItemName#884", "es": "DF Carinita II"}
+{"key": "Item/ItemName#886", "es": "AC Carinita"}
+{"key": "Item/ItemName#889", "es": "Núcleo milagroso"}
+{"key": "Item/ItemName#890", "es": "Núcleo de vitalidad"}
+{"key": "Item/ItemName#892", "es": "AT Carinita III"}
+{"key": "Item/ItemName#895", "es": "AT Delfita"}
+{"key": "Item/ItemName#896", "es": "AT Delfita II"}
+{"key": "Item/ItemName#898", "es": "DF Delfita"}
+{"key": "Item/ItemName#899", "es": "DF Delfita II"}
+{"key": "Item/ItemName#900", "es": "DF Delfita III"}
+{"key": "Item/ItemName#901", "es": "AC Delfita"}
+{"key": "Item/ItemName#903", "es": "AC Delfita II"}
+{"key": "Item/ItemName#904", "es": "Núcleo blanco"}
+{"key": "Item/ItemName#905", "es": "Núcleo de agilidad"}
+{"key": "Item/ItemName#910", "es": "AT Eridita"}
+{"key": "Item/ItemName#911", "es": "AT Eridita II"}
+{"key": "Item/ItemName#913", "es": "DF Eridita"}
+{"key": "Item/ItemName#914", "es": "DF Eridita II"}
+{"key": "Item/ItemName#916", "es": "AC Eridita"}
+{"key": "Item/ItemName#917", "es": "AC Eridita II"}
+{"key": "Item/ItemName#920", "es": "Piedra de Anubis"}
+{"key": "Item/ItemName#921", "es": "Núcleo de suerte"}
+{"key": "Item/ItemName#925", "es": "AT Forita"}
+{"key": "Item/ItemName#926", "es": "AT Forita II"}
+{"key": "Item/ItemName#928", "es": "DF Forita"}
+{"key": "Item/ItemName#929", "es": "DF Forita II"}
+{"key": "Item/ItemName#931", "es": "AC Forita"}
+{"key": "Item/ItemName#932", "es": "AC Forita II"}
+{"key": "Item/ItemName#934", "es": "Núcleo de despertar"}
+{"key": "Item/ItemName#940", "es": "AT Grusita"}
+{"key": "Item/ItemName#941", "es": "AT Grusita II"}
+{"key": "Item/ItemName#943", "es": "DF Grusita"}
+{"key": "Item/ItemName#944", "es": "DF Grusita II"}
+{"key": "Item/ItemName#946", "es": "AC Grusita"}
+{"key": "Item/ItemName#951", "es": "Piedra de Onogoro"}
+{"key": "Item/ItemName#955", "es": "AT Horolita"}
+{"key": "Item/ItemName#956", "es": "AT Horolita II"}
+{"key": "Item/ItemName#958", "es": "DF Horolita"}
+{"key": "Item/ItemName#959", "es": "DF Horolita II"}
+{"key": "Item/ItemName#961", "es": "AC Horolita"}
+{"key": "Item/ItemName#970", "es": "AT Antlita X"}
+{"key": "Item/ItemName#971", "es": "AT Bootita X"}
+{"key": "Item/ItemName#972", "es": "DF Carinita X"}
+{"key": "Item/ItemName#973", "es": "AT Delfita X"}
+{"key": "Item/ItemName#974", "es": "DF Eridita X"}
+{"key": "Item/ItemName#975", "es": "AT Forita X"}
+{"key": "Item/ItemName#976", "es": "DF Grusita X"}
+{"key": "Item/ItemName#977", "es": "AC Horolita X"}
+{"key": "Item/ItemName#978", "es": "Núcleo de néctar X"}
+{"key": "Item/ItemName#1070", "es": "Columna divina"}
+{"key": "Item/ItemName#1071", "es": "Rueda divina"}
+{"key": "Item/ItemName#1072", "es": "Cadena divina"}
+{"key": "Item/ItemName#1073", "es": "Corazón divino"}
+{"key": "Item/ItemName#1074", "es": "Escudo divino"}
+{"key": "Item/ItemName#1075", "es": "Báculo divino"}
+{"key": "Item/ItemName#1076", "es": "Alas divinas"}
+{"key": "Item/ItemName#1078", "es": "Escama de volador"}
+{"key": "Item/ItemName#1079", "es": "Cola de volador"}
+{"key": "Item/ItemName#1080", "es": "Garra de volador"}
+{"key": "Item/ItemName#1081", "es": "Pluma de volador"}
+{"key": "Item/ItemName#1082", "es": "Banda de volador"}
+{"key": "Item/ItemName#1083", "es": "Pata de volador"}
+{"key": "Item/ItemName#1084", "es": "Pico de volador"}
+{"key": "Item/ItemName#1085", "es": "Marfil de yoma"}
+{"key": "Item/ItemName#1086", "es": "Máscara de yoma"}
+{"key": "Item/ItemName#1087", "es": "Brida de yoma"}
+{"key": "Item/ItemName#1088", "es": "Nube de yoma"}
+{"key": "Item/ItemName#1089", "es": "Capa de yoma"}
+{"key": "Item/ItemName#1090", "es": "Capucha de yoma"}
+{"key": "Item/ItemName#1091", "es": "Membrana de yoma"}
+{"key": "Item/ItemName#1092", "es": "Hoja de yoma"}
+{"key": "Item/ItemName#1093", "es": "Túnica de ninfa"}
+{"key": "Item/ItemName#1095", "es": "Sombrero de ninfa"}
+{"key": "Item/ItemName#1096", "es": "Abanico de ninfa"}
+{"key": "Item/ItemName#1097", "es": "Traje de baño de ninfa"}
+{"key": "Item/ItemName#1098", "es": "Hueso vil"}
+{"key": "Item/ItemName#1099", "es": "Prehnita vil"}
+{"key": "Item/ItemName#1100", "es": "Esqueleto vil"}
+{"key": "Item/ItemName#1101", "es": "Lana vil"}
+{"key": "Item/ItemName#1102", "es": "Visor vil"}
+{"key": "Item/ItemName#1103", "es": "Venas viles"}
+{"key": "Item/ItemName#1104", "es": "Cuerno largo vil"}
+{"key": "Item/ItemName#1105", "es": "Muda rapaz"}
+{"key": "Item/ItemName#1106", "es": "Sol rapaz"}
+{"key": "Item/ItemName#1107", "es": "Jarra rapaz"}
+{"key": "Item/ItemName#1108", "es": "Cúbito rapaz"}
+{"key": "Item/ItemName#1109", "es": "Garra rapaz"}
+{"key": "Item/ItemName#1110", "es": "Nervios rapaces"}
+{"key": "Item/ItemName#1111", "es": "Vestido rapaz"}
+{"key": "Item/ItemName#1112", "es": "Tejido rapaz"}
+{"key": "Item/ItemName#1114", "es": "Cetro silvano"}
+{"key": "Item/ItemName#1115", "es": "Espina silvana"}
+{"key": "Item/ItemName#1116", "es": "Rostro silvano"}
+{"key": "Item/ItemName#1117", "es": "Corteza silvana"}
+{"key": "Item/ItemName#1118", "es": "Raíces silvanas"}
+{"key": "Item/ItemName#1119", "es": "Calabaza silvana"}
+{"key": "Item/ItemName#1120", "es": "Polvo de hada"}
+{"key": "Item/ItemName#1121", "es": "Yelmo de hada"}
+{"key": "Item/ItemName#1122", "es": "Agua de hada"}
+{"key": "Item/ItemName#1123", "es": "Velo de hada"}
+{"key": "Item/ItemName#1124", "es": "Pañuelo de hada"}
+{"key": "Item/ItemName#1125", "es": "Farol de hada"}
+{"key": "Item/ItemName#1126", "es": "Hielo de hada"}
+{"key": "Item/ItemName#1127", "es": "Bolsita de hada"}
+{"key": "Item/ItemName#1128", "es": "Alas de hada"}
+{"key": "Item/ItemName#1129", "es": "Llama de bestia"}
+{"key": "Item/ItemName#1130", "es": "Escamas de bestia"}
+{"key": "Item/ItemName#1131", "es": "Garras de bestia"}
+{"key": "Item/ItemName#1132", "es": "Melena de bestia"}
+{"key": "Item/ItemName#1133", "es": "Frasco de bestia"}
+{"key": "Item/ItemName#1134", "es": "Bola de pelo de bestia"}
+{"key": "Item/ItemName#1135", "es": "Sello de bestia"}
+{"key": "Item/ItemName#1136", "es": "Pezuña de bestia"}
+{"key": "Item/ItemName#1137", "es": "Piel ígnea de bestia"}
+{"key": "Item/ItemName#1138", "es": "Lodo de jirae"}
+{"key": "Item/ItemName#1139", "es": "Magma de jirae"}
+{"key": "Item/ItemName#1140", "es": "Placa de jirae"}
+{"key": "Item/ItemName#1141", "es": "Huesos de jirae"}
+{"key": "Item/ItemName#1142", "es": "Sello de jirae"}
+{"key": "Item/ItemName#1143", "es": "Útiles de jirae"}
+{"key": "Item/ItemName#1144", "es": "Vestido de jirae"}
+{"key": "Item/ItemName#1145", "es": "Harapos de jirae"}
+{"key": "Item/ItemName#1146", "es": "Capuchas de serpiente"}
+{"key": "Item/ItemName#1147", "es": "Escamas de serpiente"}
+{"key": "Item/ItemName#1148", "es": "Coraza de serpiente"}
+{"key": "Item/ItemName#1149", "es": "Runas de serpiente"}
+{"key": "Item/ItemName#1151", "es": "Hocico de serpiente"}
+{"key": "Item/ItemName#1152", "es": "Lanza de serpiente"}
+{"key": "Item/ItemName#1153", "es": "Tabla de segador"}
+{"key": "Item/ItemName#1154", "es": "Cuchillo de segador"}
+{"key": "Item/ItemName#1155", "es": "Esmoquin de segador"}
+{"key": "Item/ItemName#1156", "es": "Fruta de segador"}
+{"key": "Item/ItemName#1157", "es": "Escarcha de segador"}
+{"key": "Item/ItemName#1158", "es": "Llama salvaje"}
+{"key": "Item/ItemName#1159", "es": "Tierra salvaje"}
+{"key": "Item/ItemName#1160", "es": "Ojo salvaje"}
+{"key": "Item/ItemName#1162", "es": "Máscara salvaje"}
+{"key": "Item/ItemName#1163", "es": "Rayas salvajes"}
+{"key": "Item/ItemName#1164", "es": "Descarga salvaje"}
+{"key": "Item/ItemName#1165", "es": "Pelaje salvaje"}
+{"key": "Item/ItemName#1166", "es": "Cadena de jaki"}
+{"key": "Item/ItemName#1167", "es": "Colmillo de jaki"}
+{"key": "Item/ItemName#1168", "es": "Cuero de jaki"}
+{"key": "Item/ItemName#1169", "es": "Pelo de jaki"}
+{"key": "Item/ItemName#1170", "es": "Pelaje de jaki"}
+{"key": "Item/ItemName#1171", "es": "Martillo de jaki"}
+{"key": "Item/ItemName#1172", "es": "Perno de jaki"}
+{"key": "Item/ItemName#1173", "es": "Hilo de alimaña"}
+{"key": "Item/ItemName#1174", "es": "Antena de alimaña"}
+{"key": "Item/ItemName#1175", "es": "Abdomen de alimaña"}
+{"key": "Item/ItemName#1176", "es": "Patas de alimaña"}
+{"key": "Item/ItemName#1177", "es": "Cuerda de alimaña"}
+{"key": "Item/ItemName#1178", "es": "Corona de caído"}
+{"key": "Item/ItemName#1179", "es": "Estrella de caído"}
+{"key": "Item/ItemName#1181", "es": "Tomo de caído"}
+{"key": "Item/ItemName#1182", "es": "Cascabel de caído"}
+{"key": "Item/ItemName#1183", "es": "Pluma de caído"}
+{"key": "Item/ItemName#1184", "es": "Vela de caído"}
+{"key": "Item/ItemName#1185", "es": "Monedero de caído"}
+{"key": "Item/ItemName#1186", "es": "Abrigo de bruto"}
+{"key": "Item/ItemName#1187", "es": "Ropa de bruto"}
+{"key": "Item/ItemName#1188", "es": "Prenda de bruto"}
+{"key": "Item/ItemName#1189", "es": "Oro de bruto"}
+{"key": "Item/ItemName#1190", "es": "Tablas de bruto"}
+{"key": "Item/ItemName#1191", "es": "Pelaje de bruto"}
+{"key": "Item/ItemName#1192", "es": "Espina de bruto"}
+{"key": "Item/ItemName#1193", "es": "Cuerno de bruto"}
+{"key": "Item/ItemName#1194", "es": "Garras de fémina"}
+{"key": "Item/ItemName#1195", "es": "Collar de fémina"}
+{"key": "Item/ItemName#1196", "es": "Tijeras de fémina"}
+{"key": "Item/ItemName#1197", "es": "Vara de fémina"}
+{"key": "Item/ItemName#1198", "es": "Carrete de fémina"}
+{"key": "Item/ItemName#1199", "es": "Nieve de fémina"}
+{"key": "Item/ItemName#1200", "es": "Tobillera de fémina"}
+{"key": "Item/ItemName#1202", "es": "Serpiente nocturna"}
+{"key": "Item/ItemName#1203", "es": "Antorcha nocturna"}
+{"key": "Item/ItemName#1204", "es": "Gargantilla nocturna"}
+{"key": "Item/ItemName#1205", "es": "Bigote nocturno"}
+{"key": "Item/ItemName#1206", "es": "Cuerno nocturno"}
+{"key": "Item/ItemName#1207", "es": "Cráneo nocturno"}
+{"key": "Item/ItemName#1208", "es": "Cola nocturna"}
+{"key": "Item/ItemName#1209", "es": "Arena nocturna"}
+{"key": "Item/ItemName#1211", "es": "Lignito de tirano"}
+{"key": "Item/ItemName#1212", "es": "Orbe de tirano"}
+{"key": "Item/ItemName#1213", "es": "Lengua de tirano"}
+{"key": "Item/ItemName#1214", "es": "Ala de tirano"}
+{"key": "Item/ItemName#1215", "es": "Ojo de tirano"}
+{"key": "Item/ItemName#1216", "es": "Corazón de drake"}
+{"key": "Item/ItemName#1217", "es": "Brazo de drake"}
+{"key": "Item/ItemName#1218", "es": "Ojo de drake"}
+{"key": "Item/ItemName#1219", "es": "Tabla de drake"}
+{"key": "Item/ItemName#1220", "es": "Escama de drake"}
+{"key": "Item/ItemName#1222", "es": "Rayas de drake"}
+{"key": "Item/ItemName#1223", "es": "Ácido de espíritu"}
+{"key": "Item/ItemName#1224", "es": "Tallo de espíritu"}
+{"key": "Item/ItemName#1225", "es": "Guadaña de espíritu"}
+{"key": "Item/ItemName#1226", "es": "Fuego de espíritu"}
+{"key": "Item/ItemName#1227", "es": "Grilletes de espíritu"}
+{"key": "Item/ItemName#1229", "es": "Arcilla fétida"}
+{"key": "Item/ItemName#1230", "es": "Moco fétido"}
+{"key": "Item/ItemName#1231", "es": "Costillas de cazador"}
+{"key": "Item/ItemName#1232", "es": "Piel de cazador"}
+{"key": "Item/ItemName#1233", "es": "Chaqueta de cazador"}
+{"key": "Item/ItemName#1234", "es": "Piel seca de cazador"}
+{"key": "Item/ItemName#1236", "es": "Plasma de cazador"}
+{"key": "Item/ItemName#1237", "es": "Bola de cazador"}
+{"key": "Item/ItemName#1240", "es": "Corneta siniestra"}
+{"key": "Item/ItemName#1241", "es": "Guadaña fría"}
+{"key": "Item/ItemName#1242", "es": "Balanza del juicio"}
+{"key": "Item/ItemName#1243", "es": "Esquirla de espada"}
+{"key": "Item/ItemName#1244", "es": "Arco del vencedor"}
+{"key": "Item/ItemName#1246", "es": "Capote rojo"}
+{"key": "Item/ItemName#1248", "es": "Colmillo de enigma"}
+{"key": "Item/ItemName#1249", "es": "Loto de enigma"}
+{"key": "Item/ItemName#1250", "es": "Esfera de enigma"}
+{"key": "Item/ItemName#1251", "es": "Himorogi de enigma"}
+{"key": "Item/ItemName#1252", "es": "Arcilla de enigma"}
+{"key": "Item/ItemName#1253", "es": "Pata de críptido"}
+{"key": "Item/ItemName#1254", "es": "Hocico de críptido"}
+{"key": "Item/ItemName#1255", "es": "Piel de críptido"}
+{"key": "Item/ItemName#1256", "es": "Tejido de críptido"}
+{"key": "Item/ItemName#1257", "es": "Glaciar de tirano"}
+{"key": "Item/ItemName#1261", "es": "Cuernos de kishin"}
+{"key": "Item/ItemName#1262", "es": "Martillo de kishin"}
+{"key": "Item/ItemName#1263", "es": "Lanza de genma"}
+{"key": "Item/ItemName#1264", "es": "Caracola de genma"}
+{"key": "Item/ItemName#1265", "es": "Jarra de genma"}
+{"key": "Item/ItemName#1266", "es": "Casco de genma"}
+{"key": "Item/ItemName#1267", "es": "Clarín de genma"}
+{"key": "Item/ItemName#1268", "es": "Ala aviar"}
+{"key": "Item/ItemName#1290", "es": "Motor Tokamak"}
+{"key": "Item/ItemName#1291", "es": "Masa de energía"}
+{"key": "Item/ItemName#1292", "es": "Rosetta: Ant"}
+{"key": "Item/ItemName#1293", "es": "Baliza de señales"}
+{"key": "Item/ItemName#1294", "es": "Campana de lujo"}
+{"key": "Item/ItemName#1295", "es": "Rosetta: Boo"}
+{"key": "Item/ItemName#1296", "es": "Shibboleth"}
+{"key": "Item/ItemName#1297", "es": "Antihorkos"}
+{"key": "Item/ItemName#1298", "es": "Radio de gravitones"}
+{"key": "Item/ItemName#1299", "es": "Pezuña de cerdo"}
+{"key": "Item/ItemName#1300", "es": "Rosetta: Car"}
+{"key": "Item/ItemName#1301", "es": "Piedra del loco"}
+{"key": "Item/ItemName#1302", "es": "Pistola MK"}
+{"key": "Item/ItemName#1303", "es": "Rosetta: Del"}
+{"key": "Item/ItemName#1304", "es": "Masa informe"}
+{"key": "Item/ItemName#1305", "es": "ME: Eridanus"}
+{"key": "Item/ItemName#1306", "es": "ME: Fornax"}
+{"key": "Item/ItemName#1307", "es": "Colmillo de gigante"}
+{"key": "Item/ItemName#1308", "es": "ME: Grus"}
+{"key": "Item/ItemName#1309", "es": "Huevo Cósmico #1"}
+{"key": "Item/ItemName#1310", "es": "Huevo Cósmico #2"}
+{"key": "Item/ItemName#1311", "es": "Huevo Cósmico #3"}
+{"key": "Item/ItemName#1312", "es": "Huevo Cósmico #4"}
+{"key": "Item/ItemName#1320", "es": "Ojiva nuclear"}
+{"key": "Item/ItemName#1321", "es": "ME: Horologium"}
+{"key": "Item/ItemName#1322", "es": "Terminal UM"}
+{"key": "Item/ItemName#1323", "es": "Nota con la clave"}
+{"key": "Item/ItemName#1326", "es": "Espejo de quiasto"}
+{"key": "Item/ItemName#1327", "es": "Espejo solar"}
+{"key": "Item/ItemName#1328", "es": "Espejo lunar"}
+{"key": "Item/ItemName#1329", "es": "Espejo estelar"}
+{"key": "Item/ItemName#1330", "es": "Espejo Gumonji"}
+{"key": "Item/ItemName#1331", "es": "Lemegetonita"}
+{"key": "Item/ItemName#1332", "es": "Goetita"}
+{"key": "Item/ItemName#1333", "es": "Hexagrama"}
+{"key": "Item/ItemName#1334", "es": "Joya liberadora"}
+{"key": "Item/ItemName#1335", "es": "Joya del paso"}
+{"key": "Item/ItemName#1336", "es": "Joya de la vista"}
+{"key": "Item/ItemName#1337", "es": "Joya del destino"}
+{"key": "Item/ItemName#1338", "es": "Joya del sonido"}
+{"key": "Item/ItemName#1339", "es": "Piedra Keisetsu"}
+{"key": "Item/ItemName#1340", "es": "Piedra penetrante"}
+{"key": "Item/ItemName#1341", "es": "Piedra de Nabatea"}
+{"key": "Item/ItemName#1342", "es": "Piedra del cuervo"}
+{"key": "Item/ItemName#1343", "es": "Cúmulo de plumas"}
+{"key": "Item/ItemName#1344", "es": "Encontrita"}
+{"key": "Item/ItemName#1345", "es": "Remedium"}
+{"key": "Item/ItemName#1346", "es": "Campana de clemencia"}
+{"key": "Item/ItemName#1347", "es": "Cornucopia"}
+{"key": "Item/ItemName#1349", "es": "Granada"}
+{"key": "Item/ItemName#1350", "es": "Voto del caballero"}
+{"key": "Item/ItemName#1351", "es": "Caja negra A"}
+{"key": "Item/ItemName#1352", "es": "Caja negra B"}
+{"key": "Item/ItemName#1353", "es": "Caja negra C"}
+{"key": "Item/ItemName#1354", "es": "Caja negra D"}
+{"key": "Item/ItemName#1355", "es": "Caja negra E"}
+{"key": "Item/ItemName#1356", "es": "Caja negra F"}
+{"key": "Item/ItemName#1357", "es": "Caja negra G"}
+{"key": "Item/ItemName#1358", "es": "Caja negra H"}
+{"key": "Item/ItemName#1359", "es": "Bolsa de Sandman"}
+{"key": "Item/ItemName#1360", "es": "Caja de tengu"}
+{"key": "Item/ItemName#1361", "es": "Carta de tengu"}
+{"key": "Item/ItemName#1362", "es": "Pluma de Zhen"}
+{"key": "Item/ItemName#1363", "es": "Espejo de Barong"}
+{"key": "Item/ItemName#1364", "es": "Garra de Rangda"}
+{"key": "Item/ItemName#1365", "es": "Tornillo de dragón"}
+{"key": "Item/ItemName#1366", "es": "Escama de dragón"}
+{"key": "Item/ItemName#1367", "es": "Circuito de dragón"}
+{"key": "Item/ItemName#1368", "es": "Libro de Tot 1"}
+{"key": "Item/ItemName#1369", "es": "Libro de Tot 2"}
+{"key": "Item/ItemName#1370", "es": "Libro de Tot 3"}
+{"key": "Item/ItemName#1371", "es": "Libro de Tot 4"}
+{"key": "Item/ItemName#1372", "es": "Mitad derecha"}
+{"key": "Item/ItemName#1373", "es": "Mitad izquierda"}
+{"key": "Item/ItemName#1374", "es": "Libro de Tot 5"}
+{"key": "Item/ItemName#1375", "es": "Nota de Gemori"}
+{"key": "Item/ItemName#1376", "es": "Pasaje de Odín"}
+{"key": "Item/ItemName#1377", "es": "Pasaje de Tyr"}
+{"key": "Item/ItemName#1378", "es": "Pasaje de Thor"}
+{"key": "Item/ItemName#1379", "es": "Pasaje de Frey"}
+{"key": "Item/ItemName#1380", "es": "Pasaje de la Luna"}
+{"key": "Item/ItemName#1383", "es": "Código Demonica"}
+{"key": "Item/ItemName#1384", "es": "Espejo Tamashiro"}
+{"key": "Item/ItemName#1386", "es": "Hidromanzana"}
+{"key": "Item/ItemName#1387", "es": "Hielo-10"}
+{"key": "Item/ItemName#1388", "es": "Metal X"}
+{"key": "Item/ItemName#1389", "es": "Piedra somnífera"}
+{"key": "Item/ItemName#1390", "es": "Piedra fragante"}
+{"key": "Item/ItemName#1391", "es": "Piedra calmante"}
+{"key": "Item/ItemName#1392", "es": "Separador"}
+{"key": "Item/ItemName#1393", "es": "Arpa de hada"}
+{"key": "Item/ItemName#1394", "es": "Hoja de papel"}
+{"key": "Item/ItemName#1395", "es": "Piedra Asteria"}
+{"key": "Item/ItemName#1396", "es": "Ábaco"}
+{"key": "Item/ItemName#1397", "es": "Pelota de críptido"}
+{"key": "Item/ItemName#1398", "es": "Presagio mortal"}
+{"key": "Item/ItemName#1399", "es": "Archivos secretos"}
+{"key": "Item/ItemName#1401", "es": "Cuerno de latón"}
+{"key": "Item/ItemName#1402", "es": "Trozo de piedra"}
+{"key": "Item/ItemName#1403", "es": "Ácido estomacal"}
+{"key": "Item/ItemName#1404", "es": "Cúbito"}
+{"key": "Item/ItemName#1405", "es": "Botella de Klein"}
+{"key": "Item/ItemName#1406", "es": "Terrón de sal"}
+{"key": "Item/ItemName#1407", "es": "Licor dulce"}
