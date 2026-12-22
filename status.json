@@ -4,7 +4,7 @@
  "stage": "Prueba técnica",
  "version": null,
  "lines": 16456,
- "done": 2076,
+ "done": 2865,
  "sections": [
   {
    "name": "Interfaz",
@@ -15,13 +15,13 @@
   {
    "name": "Objetos y equipo",
    "lines": 3169,
-   "done": 975,
+   "done": 1760,
    "common": true
   },
   {
    "name": "Criaturas",
    "lines": 793,
-   "done": 60,
+   "done": 62,
    "common": true
   },
   {
@@ -33,13 +33,13 @@
   {
    "name": "Historia",
    "lines": 7672,
-   "done": 55,
+   "done": 56,
    "common": true
   },
   {
    "name": "Secundarias",
    "lines": 431,
-   "done": 51,
+   "done": 52,
    "common": true
   },
   {
@@ -90,7 +90,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "12,6 %"
+   "note": "17,4 %"
   },
   {
    "n": 7,

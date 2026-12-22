@@ -209,16 +209,101 @@
 {"key": "Item/ItemInfo#233", "es": "Ataque:{806C:0001+6}/1 golpe. Una ametralladora que puede disparar balas de viento."}
 {"key": "Item/ItemInfo#234", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
 {"key": "Item/ItemInfo#235", "es": "Ataque:{806C:0001+6}/2-3 golpes. Escopeta multietapa que dispara cartuchos eléctricos."}
+{"key": "Item/ItemInfo#236", "es": "Ataque:{806C:0001+6}/1 golpe. Ametralladora de amplia dispersión que puede disparar balas de hielo."}
 {"key": "Item/ItemInfo#237", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#238", "es": "Ataque:{806C:0001+6}/1 golpe. Pistola que puede disparar balas de hielo o eléctricas."}
 {"key": "Item/ItemInfo#239", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
 {"key": "Item/ItemInfo#240", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#241", "es": "Ataque:{806C:0001+6}/1 golpe. Pistola que puede disparar balas de llamas, de viento o de maldición."}
+{"key": "Item/ItemInfo#242", "es": "Ataque:{806C:0001+6}/2-4 golpes. Una potente escopeta multietapa."}
+{"key": "Item/ItemInfo#243", "es": "Ataque:{806C:0001+6}/1 golpe, causa Miedo.{8001}Una temible escopeta con cartuchos de maldición."}
 {"key": "Item/ItemInfo#244", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#245", "es": "Ataque:{806C:0001+6}/1 golpe. Una potente ametralladora capaz de disparos concentrados."}
+{"key": "Item/ItemInfo#246", "es": "Ataque:{806C:0001+6}/2-3 golpes. Escopeta de tres etapas que puede disparar cartuchos eléctricos."}
+{"key": "Item/ItemInfo#247", "es": "Ataque:{806C:0001+6}/1 golpe. Pistola que puede disparar balas de viento."}
+{"key": "Item/ItemInfo#248", "es": "Ataque:{806C:0001+6}/1 golpe. Ametralladora que puede disparar balas eléctricas."}
 {"key": "Item/ItemInfo#249", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#250", "es": "Ataque:{806C:0001+6}/3-4 golpes. Escopeta multietapa que puede disparar cartuchos todopoderosos."}
+{"key": "Item/ItemInfo#251", "es": "Ataque:{806C:0001+6}/1 golpe. Arma de un tiro que puede disparar cartuchos todopoderosos y de viento."}
 {"key": "Item/ItemInfo#252", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
 {"key": "Item/ItemInfo#253", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
 {"key": "Item/ItemInfo#254", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#255", "es": "Ataque:{806C:0001+6}/1 golpe. Arma que te dio un Frost."}
+{"key": "Item/ItemInfo#256", "es": "Ataque:{806C:0001+6}/1 golpe, solo {8003:0009}Orden{8003:0001}. Arma de amplio alcance con balas de llamas y todopoderosas."}
+{"key": "Item/ItemInfo#257", "es": "Ataque:{806C:0001+6}/1 golpe, solo {8003:0005}Caos{8003:0001}. Arma de un tiro con balas todopoderosas y de hielo."}
 {"key": "Item/ItemInfo#258", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
 {"key": "Item/ItemInfo#259", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#260", "es": "Defensa:{806C:0001+6}. Armadura reglamentaria del equipo de asalto."}
+{"key": "Item/ItemInfo#261", "es": "Defensa:{806C:0001+6}/Resiste:Físico/Débil:Fuego. Chaleco con componentes de apoyo añadidos."}
+{"key": "Item/ItemInfo#262", "es": "Defensa:{806C:0001+6}/Resiste:Fuego/Débil:Disparo. Chaleco grueso a la antigua."}
+{"key": "Item/ItemInfo#263", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#264", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#265", "es": "Defensa:{806C:0001+6}/Anula:Maldición/Débil:Electricidad. Chaleco oscuro que se funde con las sombras."}
+{"key": "Item/ItemInfo#266", "es": "Defensa:{806C:0001+6}/Resiste:Fuego, Electricidad/Débil:Hielo. Chaleco dorado hecho de una pirita especial."}
+{"key": "Item/ItemInfo#267", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#268", "es": "Defensa:{806C:0001+6}/Resiste:Hielo, Maldición/Débil:Fuego. Hecho con el pelaje de un Críptido."}
+{"key": "Item/ItemInfo#269", "es": "Defensa:{806C:0001+6}. Diseño pensado más para moverse con facilidad que para proteger."}
+{"key": "Item/ItemInfo#270", "es": "Defensa:{806C:0001+6}/Resiste:Disparo/Débil:Viento. Chaleco de tacto esponjoso."}
+{"key": "Item/ItemInfo#271", "es": "Defensa:{806C:0001+6}/Resiste:Físico, Disparo/Débil:Magia. Diseñado para soportar golpes físicos."}
+{"key": "Item/ItemInfo#272", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#273", "es": "Defensa:{806C:0001+6}/Anula:Hielo/Débil:Fuego. Le quedaría bien a un hada de hielo."}
+{"key": "Item/ItemInfo#274", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#275", "es": "Defensa:{806C:0001+6}/Resiste:Físico/Débil:Fuego. Un sistema de mecanismos enormemente complejo."}
+{"key": "Item/ItemInfo#276", "es": "Defensa:{806C:0001+6}/Anula:Maldición/Débil:Expulsión. Chaleco hecho con la piel de un demonio."}
+{"key": "Item/ItemInfo#277", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#278", "es": "Defensa:{806C:0001+6}/Resiste:Fuego/Débil:Disparo. Chaleco con una protección superior contra el fuego."}
+{"key": "Item/ItemInfo#279", "es": "Defensa:{806C:0001+6}. Brinda una protección estable sin ninguna debilidad."}
+{"key": "Item/ItemInfo#280", "es": "Defensa:{806C:0001+6}/Resiste:Viento, Maldición/Débil:Disparo. Chaleco delgado con un brillo mágico."}
+{"key": "Item/ItemInfo#281", "es": "Defensa:{806C:0001+6}/Resiste:Físico, Disparo, Maldición/Débil:Electricidad. Chaleco sólido de metal."}
+{"key": "Item/ItemInfo#282", "es": "Defensa:{806C:0001+6}/Resiste:Electricidad, Viento/Débil:Fuego, Hielo. Tiene ventajas y desventajas claras."}
+{"key": "Item/ItemInfo#283", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#284", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#285", "es": "Defensa:{806C:0001+6}/Resiste:Hielo/Débil:Electricidad. Cuenta con mecanismos de apoyo completos."}
+{"key": "Item/ItemInfo#286", "es": "Defensa:{806C:0001+6}/Resiste:Viento, Maldición/Débil:Hielo. Chaleco con protección de chamán."}
+{"key": "Item/ItemInfo#287", "es": "Defensa:{806C:0001+6}/Resiste:Físico/Débil:Electricidad. Chaleco mecánico hecho enteramente de metal."}
+{"key": "Item/ItemInfo#288", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#289", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#290", "es": "Defensa:{806C:0001+6}/Resiste:Fuego. Chaleco muy estable que brinda un excelente aislamiento."}
+{"key": "Item/ItemInfo#291", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#292", "es": "Defensa:{806C:0001+6}/Resiste:Disparo/Débil:Expulsión. La maldad de este chaleco repele la inteligencia humana."}
+{"key": "Item/ItemInfo#293", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#294", "es": "Fuerza de defensa {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#295", "es": "Defensa:{806C:0001+6}/Anula:Electricidad/Débil:Hielo. Chaleco delgado que conecta a tierra a quien lo lleva."}
+{"key": "Item/ItemInfo#296", "es": "Defensa:{806C:0001+6}/Anula:Fuego/Débil:Hielo.{8001}Chaleco especializado en protección contra el fuego."}
+{"key": "Item/ItemInfo#297", "es": "Defensa:{806C:0001+6}/Anula:Hielo/Débil:Fuego.{8001}Chaleco especializado en protección contra el hielo."}
+{"key": "Item/ItemInfo#298", "es": "Defensa:{806C:0001+6}/Anula:Electricidad/Débil:Viento.{8001}Chaleco especializado en protección contra la electricidad."}
+{"key": "Item/ItemInfo#299", "es": "Defensa:{806C:0001+6}/Anula:Viento/Débil:Electricidad.{8001}Chaleco especializado en protección contra el viento."}
+{"key": "Item/ItemInfo#300", "es": "Defensa:{806C:0001+6}/Anula:Fuego, Electricidad. Otorga las inmunidades de un dragón."}
+{"key": "Item/ItemInfo#301", "es": "Defensa:{806C:0001+6}/Anula:Disparo. Chaleco totalmente antibalas."}
+{"key": "Item/ItemInfo#302", "es": "Defensa:{806C:0001+6}/Anula:Maldición. Lleva el nombre de la palabra griega que significa \"moderado\"."}
+{"key": "Item/ItemInfo#303", "es": "Defensa:{806C:0001+6}/Anula:Hielo, Viento. Lleva el nombre de la palabra nórdica que significa \"grande\"."}
+{"key": "Item/ItemInfo#304", "es": "Defensa:{806C:0001+6}/Absorbe:Electricidad/Resiste:Viento/Débil:Maldición/solo {8003:0009}Orden{8003:0001}. Un regalo de un Heraldo."}
+{"key": "Item/ItemInfo#305", "es": "Defensa:{806C:0001+6}/Anula:Maldición. Chaleco de Rasetsu, quien repelió la malicia divina."}
+{"key": "Item/ItemInfo#306", "es": "Defensa:{806C:0001+6}/Resiste:Físico. El chaleco blanco de un Genma."}
+{"key": "Item/ItemInfo#307", "es": "Defensa:{806C:0001+6}/Resiste:Maldición. El chaleco negro de un Cazador."}
+{"key": "Item/ItemInfo#308", "es": "Defensa:{806C:0001+6}/Anula:Maldición/Resiste:Viento/Débil:Electricidad. Armadura otorgada por el rey de las hadas."}
+{"key": "Item/ItemInfo#309", "es": "Defensa:{806C:0001+6}/Resiste:Disparo/Débil:Expulsión/solo {8003:0005}Caos{8003:0001}. Armadura otorgada por un Kishin."}
+{"key": "Item/ItemInfo#310", "es": "Dispositivo provisional que evita daños en la ranura del anillo cuando no hay otro puesto."}
+{"key": "Item/ItemInfo#311", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PS adicionales."}
+{"key": "Item/ItemInfo#312", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PM adicionales."}
+{"key": "Item/ItemInfo#313", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Miedo."}
+{"key": "Item/ItemInfo#314", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Sueño."}
+{"key": "Item/ItemInfo#315", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Fuerza del usuario."}
+{"key": "Item/ItemInfo#316", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Vitalidad del usuario."}
+{"key": "Item/ItemInfo#317", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Agilidad del usuario."}
+{"key": "Item/ItemInfo#318", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Suerte del usuario."}
+{"key": "Item/ItemInfo#319", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Magia del usuario."}
+{"key": "Item/ItemInfo#320", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Veneno."}
+{"key": "Item/ItemInfo#322", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PS adicionales."}
+{"key": "Item/ItemInfo#323", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PM adicionales."}
+{"key": "Item/ItemInfo#324", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Fuerza del usuario."}
+{"key": "Item/ItemInfo#333", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PS adicionales."}
+{"key": "Item/ItemInfo#334", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PM adicionales."}
+{"key": "Item/ItemInfo#335", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Vitalidad del usuario."}
+{"key": "Item/ItemInfo#336", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Agilidad del usuario."}
+{"key": "Item/ItemInfo#337", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Suerte del usuario."}
+{"key": "Item/ItemInfo#342", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PS adicionales."}
+{"key": "Item/ItemInfo#344", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Magia del usuario."}
 {"key": "Item/ItemInfo#1077", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1094", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1113", "es": "Sin descripción"}
