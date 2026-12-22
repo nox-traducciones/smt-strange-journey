@@ -39,3 +39,11 @@ Se deciden al ver la pantalla.
 - [ ] `Enemy/Talk/TalkToneYoung#62` (traductor y corrector, naturalidad): *urbane joke* frente a un chiste informal → la pareja en español suena poco natural.
 - [ ] `Enemy/Talk/TalkToneYoung#19`, `#41`, `#99` (corrector, E-10): «le atiné» y «ni modo» pueden sonar mexicanos → ver si siguen en el texto y decidir.
 - [ ] `Enemy/Talk/TalkToneYoung#12`, `#114` (delicadas, registro): *frickin'* quedó más fuerte de lo que pide la ficha.
+
+### Lote item-iteminfo-001 (2026-12-22)
+
+- [ ] `Item/ItemInfo#42` (proofreader, sin regla): «fuerte ataque eléctrico» → «fuerte ataque de viento». Garula es de la familia Garu (viento, como «Magaru» en la línea anterior), pero aquí dice «eléctrico»; puede venir del original, lo decide el usuario.
+- [ ] `Item/ItemInfo#152` (editor, T-3): la frase completa ocupa 3 renglones (el inglés, 2) → revisar en el juego. Mirar también si se entiende «regalos» como categoría en `#152` a `#154`.
+- [ ] `Item/ItemInfo#15` a `#23`, `#172` a `#209`, `#216`, `#221` (traductor, E-59): los estados van con mayúscula a media frase → confirmar.
+- [ ] Términos sin fila en el glosario, en `Item/ItemInfo` (traductor): *locked doors* «puertas bloqueadas», *trap floors* «suelos trampa», *field* «campo», *silver/gold forma* «Formas plateadas/doradas», *Flame rounds/shells* «balas/cartuchos de llamas», *strikes* «golpes».
+- [ ] `Item/ItemInfo#155` a `#157`, `#164`, `#79`, `#82` (corrector): sentido o naturalidad dudosos → ver en el juego.

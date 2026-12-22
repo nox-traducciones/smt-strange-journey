@@ -1,0 +1,257 @@
+{"key": "Item/ItemInfo#0", "es": "Restaura una cantidad fija de PS a un aliado."}
+{"key": "Item/ItemInfo#1", "es": "Restaura algunos PS a un aliado."}
+{"key": "Item/ItemInfo#2", "es": "Restaura todos los PS a un aliado."}
+{"key": "Item/ItemInfo#3", "es": "Restaura todos los PS a todo el grupo."}
+{"key": "Item/ItemInfo#4", "es": "Restaura algunos PM a un aliado."}
+{"key": "Item/ItemInfo#5", "es": "Restaura todos los PM a un aliado."}
+{"key": "Item/ItemInfo#6", "es": "Restaura todos los PM a todo el grupo."}
+{"key": "Item/ItemInfo#7", "es": "Restaura una cantidad fija de PS y PM a un aliado."}
+{"key": "Item/ItemInfo#8", "es": "Restaura todos los PS y PM a un aliado."}
+{"key": "Item/ItemInfo#9", "es": "Restaura todos los PS y PM a todo el grupo."}
+{"key": "Item/ItemInfo#10", "es": "Restaura algunos PS a un aliado.{8001}Tiene algunos efectos secundarios."}
+{"key": "Item/ItemInfo#11", "es": "Restaura algunos PM a un aliado.{8001}Tiene algunos efectos secundarios."}
+{"key": "Item/ItemInfo#12", "es": "Revive a un aliado en K.O."}
+{"key": "Item/ItemInfo#13", "es": "Revive a un aliado en K.O. con todos los PS."}
+{"key": "Item/ItemInfo#15", "es": "Cura Sueño y Miedo a un aliado."}
+{"key": "Item/ItemInfo#16", "es": "Cura Sueño y Miedo a todo el grupo."}
+{"key": "Item/ItemInfo#17", "es": "Cura Veneno a un aliado."}
+{"key": "Item/ItemInfo#18", "es": "Cura Parálisis a un aliado."}
+{"key": "Item/ItemInfo#19", "es": "Cura Encanto a un aliado."}
+{"key": "Item/ItemInfo#20", "es": "Cura Mudez a un aliado."}
+{"key": "Item/ItemInfo#21", "es": "Cura Petrificación a un aliado."}
+{"key": "Item/ItemInfo#22", "es": "Cura Fatiga a un aliado."}
+{"key": "Item/ItemInfo#23", "es": "Cura Bomba a un aliado."}
+{"key": "Item/ItemInfo#24", "es": "Cura los estados alterados de un aliado, menos K.O."}
+{"key": "Item/ItemInfo#25", "es": "Cura los estados alterados de todo el grupo, menos K.O."}
+{"key": "Item/ItemInfo#26", "es": "Restaura algunos PM a un aliado.{8001}Tiene usos infinitos."}
+{"key": "Item/ItemInfo#27", "es": "Piedra que invoca a un aliado en K.O.{8001}Revive e invoca a la vez."}
+{"key": "Item/ItemInfo#30", "es": "Restaura todos los PS y PM y sube Fuerza en 1. Solo se puede usar en ti."}
+{"key": "Item/ItemInfo#31", "es": "Restaura todos los PS y PM y sube Magia en 1. Solo se puede usar en ti."}
+{"key": "Item/ItemInfo#32", "es": "Restaura todos los PS y PM y sube Vitalidad en 1. Solo se puede usar en ti."}
+{"key": "Item/ItemInfo#33", "es": "Restaura todos los PS y PM y sube Agilidad en 1. Solo se puede usar en ti."}
+{"key": "Item/ItemInfo#34", "es": "Restaura todos los PS y PM y sube Suerte en 1. Solo se puede usar en ti."}
+{"key": "Item/ItemInfo#35", "es": "Como lanzar Maragi: ataque de fuego a todos los enemigos."}
+{"key": "Item/ItemInfo#36", "es": "Como lanzar Agilao: fuerte ataque de fuego a un enemigo."}
+{"key": "Item/ItemInfo#37", "es": "Como lanzar Mabufu: ataque de hielo a todos los enemigos."}
+{"key": "Item/ItemInfo#38", "es": "Como lanzar Bufula: fuerte ataque de hielo a un enemigo."}
+{"key": "Item/ItemInfo#39", "es": "Como lanzar Mazio: ataque eléctrico a todos los enemigos."}
+{"key": "Item/ItemInfo#40", "es": "Como lanzar Zionga: fuerte ataque eléctrico a un enemigo."}
+{"key": "Item/ItemInfo#41", "es": "Como lanzar Magaru: ataque de viento a todos los enemigos."}
+{"key": "Item/ItemInfo#42", "es": "Como lanzar Garula: fuerte ataque eléctrico a un enemigo."}
+{"key": "Item/ItemInfo#43", "es": "Como lanzar Mahama: muerte instantánea por Expulsión a todos los enemigos (baja prob.)."}
+{"key": "Item/ItemInfo#44", "es": "Como lanzar Mamudo: muerte instantánea por Maldición a todos los enemigos (baja prob.)."}
+{"key": "Item/ItemInfo#45", "es": "Como lanzar Megido: daño Todopoderoso a todos los enemigos."}
+{"key": "Item/ItemInfo#46", "es": "Granada de fragmentación que hace daño de Disparo a todos los enemigos."}
+{"key": "Item/ItemInfo#47", "es": "Cartucho de gas somnífero que también afecta a los demonios."}
+{"key": "Item/ItemInfo#48", "es": "Cartucho de gas venenoso que también afecta a los demonios."}
+{"key": "Item/ItemInfo#49", "es": "Cartucho de gas nervioso que también puede paralizar a los demonios."}
+{"key": "Item/ItemInfo#50", "es": "Espejo que refleja un ataque físico. Afecta a todo el grupo."}
+{"key": "Item/ItemInfo#51", "es": "Espejo que refleja un ataque mágico. Afecta a todo el grupo."}
+{"key": "Item/ItemInfo#52", "es": "Piedra que protege una vez de morir por Expulsión o Maldición. Afecta a todo el grupo."}
+{"key": "Item/ItemInfo#53", "es": "Piedra que anula todas las mejoras de estadísticas del grupo enemigo."}
+{"key": "Item/ItemInfo#54", "es": "Como lanzar Megidola: fuerte daño Todopoderoso a todos los enemigos."}
+{"key": "Item/ItemInfo#55", "es": "Se gasta solo y libra al protagonista de una muerte instantánea por Expulsión o Maldición."}
+{"key": "Item/ItemInfo#56", "es": "Piedra que anula todas las reducciones de estadísticas de tu grupo."}
+{"key": "Item/ItemInfo#57", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#58", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#59", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#60", "es": "Sistema que localiza demonios que normalmente no se ven y los hace visibles."}
+{"key": "Item/ItemInfo#62", "es": "Localiza demonios de tipo B que normalmente no se ven y los hace visibles."}
+{"key": "Item/ItemInfo#64", "es": "Localiza demonios de tipo C que normalmente no se ven y los hace visibles."}
+{"key": "Item/ItemInfo#65", "es": "Localiza y hace visibles las Formas que surgen naturalmente en el Schwarzwelt."}
+{"key": "Item/ItemInfo#67", "es": "Localiza y hace visibles las Formas plateadas que surgen naturalmente en el Schwarzwelt."}
+{"key": "Item/ItemInfo#69", "es": "Localiza y hace visibles las Formas doradas que surgen naturalmente en el Schwarzwelt."}
+{"key": "Item/ItemInfo#70", "es": "Analiza y abre puertas secretas en el Schwarzwelt."}
+{"key": "Item/ItemInfo#71", "es": "Analiza y abre las puertas secretas de tipo B."}
+{"key": "Item/ItemInfo#72", "es": "Analiza y abre las puertas secretas de tipo C."}
+{"key": "Item/ItemInfo#73", "es": "Analiza y abre las puertas secretas de tipo D."}
+{"key": "Item/ItemInfo#74", "es": "Analiza y abre las puertas secretas de tipo E."}
+{"key": "Item/ItemInfo#75", "es": "Analiza y neutraliza las zonas oscuras del Schwarzwelt para ver con normalidad."}
+{"key": "Item/ItemInfo#76", "es": "Analiza y neutraliza las zonas oscuras de tipo B para ver con normalidad."}
+{"key": "Item/ItemInfo#77", "es": "Analiza y neutraliza las zonas oscuras de tipo C para ver con normalidad."}
+{"key": "Item/ItemInfo#79", "es": "Función estándar del traje Demonica que se pone más roja cuando hay enemigos cerca."}
+{"key": "Item/ItemInfo#81", "es": "Hace que tu demonio te dé un objeto al subir de nivel."}
+{"key": "Item/ItemInfo#82", "es": "Hace probable que uno de tus demonios cambie una habilidad al subir de nivel."}
+{"key": "Item/ItemInfo#85", "es": "Permite entrar a los santuarios por los puntos de desfase del Schwarzwelt."}
+{"key": "Item/ItemInfo#86", "es": "Permite entrar a los santuarios por los puntos de desfase. Compatible con el tipo B."}
+{"key": "Item/ItemInfo#87", "es": "Permite usar hasta 7 subapps, incluida esta, sin importar el tamaño."}
+{"key": "Item/ItemInfo#88", "es": "Parece la ROM de un juego, ¿pero...?{8001}"}
+{"key": "Item/ItemInfo#89", "es": "Reduce mucho las probabilidades de encontrar enemigos en el campo."}
+{"key": "Item/ItemInfo#90", "es": "Aumenta mucho las probabilidades de encontrar enemigos en el campo."}
+{"key": "Item/ItemInfo#91", "es": "Impide que te encuentres con enemigos en el campo."}
+{"key": "Item/ItemInfo#92", "es": "Restaura parte de tus PS cada vez que recorres una distancia fija."}
+{"key": "Item/ItemInfo#93", "es": "Restaura parte de los PS de tu grupo cada vez que recorres una distancia fija."}
+{"key": "Item/ItemInfo#94", "es": "Te restaura más PM cada vez que recorres una distancia fija."}
+{"key": "Item/ItemInfo#95", "es": "Aplicación que abre las puertas bloqueadas del Schwarzwelt."}
+{"key": "Item/ItemInfo#96", "es": "Aplicación que abre las puertas bloqueadas de tipo B."}
+{"key": "Item/ItemInfo#97", "es": "Aplicación que abre las puertas bloqueadas de tipo C."}
+{"key": "Item/ItemInfo#98", "es": "Aplicación que abre las puertas bloqueadas de tipo D."}
+{"key": "Item/ItemInfo#99", "es": "Aplicación que abre las puertas bloqueadas de tipo E."}
+{"key": "Item/ItemInfo#100", "es": "Restaura más PM a tu grupo cada vez que recorres una distancia fija."}
+{"key": "Item/ItemInfo#101", "es": "Reduce el daño y/o la probabilidad de estado alterado por suelos trampa."}
+{"key": "Item/ItemInfo#102", "es": "Reduce las probabilidades de encontrar enemigos en el campo."}
+{"key": "Item/ItemInfo#103", "es": "Aumenta las probabilidades de encontrar enemigos en el campo."}
+{"key": "Item/ItemInfo#106", "es": "Te restaura más PS cada vez que recorres una distancia fija."}
+{"key": "Item/ItemInfo#107", "es": "Restaura más PS a tu grupo cada vez que recorres una distancia fija."}
+{"key": "Item/ItemInfo#108", "es": "Restaura parte de tus PM cada vez que recorres una distancia fija."}
+{"key": "Item/ItemInfo#109", "es": "Restaura parte de los PM de tu grupo cada vez que recorres una distancia fija."}
+{"key": "Item/ItemInfo#110", "es": "El mapa automático mostrará todos los pisos de un sector."}
+{"key": "Item/ItemInfo#111", "es": "Muestra la disposición de las zonas oscuras en el mapa automático."}
+{"key": "Item/ItemInfo#112", "es": "Reduce mucho el daño y/o la probabilidad de estado alterado por suelos trampa."}
+{"key": "Item/ItemInfo#114", "es": "Embellece el ícono del mapa automático.{8001}"}
+{"key": "Item/ItemInfo#116", "es": "Reduce la probabilidad de que el enemigo te tome por sorpresa."}
+{"key": "Item/ItemInfo#117", "es": "Aumenta tu probabilidad de atacar primero.{8001}"}
+{"key": "Item/ItemInfo#118", "es": "Muestra una evaluación simplificada de afinidad elemental en el cursor de objetivo."}
+{"key": "Item/ItemInfo#119", "es": "Aumenta la probabilidad de obtener un objeto tras el combate."}
+{"key": "Item/ItemInfo#120", "es": "Aumenta la experiencia obtenida tras el combate."}
+{"key": "Item/ItemInfo#121", "es": "Aumenta la cantidad de macca obtenida tras el combate."}
+{"key": "Item/ItemInfo#126", "es": "Las fusiones que suelen dar una Bestia darán en cambio un Críptido."}
+{"key": "Item/ItemInfo#127", "es": "Las fusiones que suelen dar un Genma darán en cambio un Oscuro."}
+{"key": "Item/ItemInfo#128", "es": "Las fusiones que suelen dar una Deidad darán en cambio un Enigma."}
+{"key": "Item/ItemInfo#129", "es": "Sube la probabilidad de accidentes de fusión al 100%."}
+{"key": "Item/ItemInfo#130", "es": "Baja la probabilidad de accidentes de fusión al 0%."}
+{"key": "Item/ItemInfo#131", "es": "Garantiza obtener un Fanático si hay alguna posibilidad de que salga por accidente."}
+{"key": "Item/ItemInfo#132", "es": "Aumenta la probabilidad de crear demonios de nivel más alto de lo normal al fusionar."}
+{"key": "Item/ItemInfo#133", "es": "Calcula los resultados de la fusión con el nivel actual de cada demonio, no con el base."}
+{"key": "Item/ItemInfo#136", "es": "Aumenta la probabilidad de que tus demonios te den objetos al subir de nivel."}
+{"key": "Item/ItemInfo#137", "es": "Aumenta la probabilidad de que tus demonios cambien una habilidad al subir de nivel."}
+{"key": "Item/ItemInfo#138", "es": "Posibilidad de dar un +1 adicional de Fuerza cuando un demonio sube de nivel."}
+{"key": "Item/ItemInfo#139", "es": "Posibilidad de dar un +1 adicional de Magia cuando un demonio sube de nivel."}
+{"key": "Item/ItemInfo#140", "es": "Posibilidad de dar un +1 adicional de Vitalidad cuando un demonio sube de nivel."}
+{"key": "Item/ItemInfo#141", "es": "Posibilidad de dar un +1 adicional de Agilidad cuando un demonio sube de nivel."}
+{"key": "Item/ItemInfo#142", "es": "Posibilidad de dar un +1 adicional de Suerte cuando un demonio sube de nivel."}
+{"key": "Item/ItemInfo#145", "es": "Permite conversar con normalidad con los demonios durante la luna llena."}
+{"key": "Item/ItemInfo#146", "es": "Aumenta la probabilidad de que un demonio enemigo se te una por su cuenta."}
+{"key": "Item/ItemInfo#147", "es": "Aumenta la probabilidad de que un demonio enemigo suplique piedad."}
+{"key": "Item/ItemInfo#148", "es": "Permite enmendar un error durante las conversaciones con demonios."}
+{"key": "Item/ItemInfo#149", "es": "Permite hacer que un demonio lo reconsidere cuando cambia de idea sobre unirse a ti."}
+{"key": "Item/ItemInfo#150", "es": "Obtienes un objeto adicional cuando un demonio te da un objeto tras conversar."}
+{"key": "Item/ItemInfo#151", "es": "Obtienes macca adicional cuando un demonio te da macca tras conversar."}
+{"key": "Item/ItemInfo#152", "es": "Los demonios que se te unan también te darán un objeto. (No se pueden equipar varios regalos.)"}
+{"key": "Item/ItemInfo#153", "es": "Los demonios que se te unan también te darán macca. (No se pueden equipar varios regalos.)"}
+{"key": "Item/ItemInfo#154", "es": "Los demonios que se te unan también curarán tus PS. (No se pueden equipar varios regalos.)"}
+{"key": "Item/ItemInfo#155", "es": "Puedes obtener objetos si un demonio enemigo también está en tu grupo."}
+{"key": "Item/ItemInfo#156", "es": "Puedes obtener macca si un demonio enemigo también está en tu grupo."}
+{"key": "Item/ItemInfo#157", "es": "Puedes recibir curación si un demonio enemigo también está en tu grupo."}
+{"key": "Item/ItemInfo#160", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo prototipo hecho por el equipo de suministros."}
+{"key": "Item/ItemInfo#161", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo de potencia estable."}
+{"key": "Item/ItemInfo#162", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#163", "es": "Ataque:{806C:0001+6}/2 golpes. Arma en forma de lanza que asesta dos ataques seguros."}
+{"key": "Item/ItemInfo#164", "es": "Ataque:{806C:0001+6}/3 golpes. Aunque débil, asesta tres ataques en un área amplia."}
+{"key": "Item/ItemInfo#165", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo de hoja delgada."}
+{"key": "Item/ItemInfo#166", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo que vibra a altas frecuencias."}
+{"key": "Item/ItemInfo#167", "es": "Ataque:{806C:0001+6}/1 golpe. Espada curva que induce el sueño."}
+{"key": "Item/ItemInfo#168", "es": "Ataque:{806C:0001+6}/1-3 golpes. Daga que permite varios golpes rápidos."}
+{"key": "Item/ItemInfo#169", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#170", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo de hoja amarillo claro."}
+{"key": "Item/ItemInfo#171", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo que emite una luz tenue."}
+{"key": "Item/ItemInfo#172", "es": "Ataque:{806C:0001+6}/1 golpe, causa Miedo.{8001}Herramienta que horroriza con solo verla."}
+{"key": "Item/ItemInfo#173", "es": "Ataque:{806C:0001+6}/1 golpe, causa Parálisis. Potente, pero no puedes elegir el objetivo."}
+{"key": "Item/ItemInfo#174", "es": "Ataque:{806C:0001+6}/1 golpe, causa Sueño.{8001}Una katana tan bella que quizá sea un sueño."}
+{"key": "Item/ItemInfo#175", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo de alta calidad, de acero con forja especial."}
+{"key": "Item/ItemInfo#176", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo afilado para fines turbios."}
+{"key": "Item/ItemInfo#177", "es": "Ataque:{806C:0001+6}/1 golpe, causa Mudez.{8001}Una espada antigua que sella la impureza."}
+{"key": "Item/ItemInfo#178", "es": "Fuerza de ataque {806C:0001+6}/3 golpes{8001}"}
+{"key": "Item/ItemInfo#179", "es": "Ataque:{806C:0001+6}/1-2 golpes, causa Veneno. Guadaña que infecta a los enemigos."}
+{"key": "Item/ItemInfo#180", "es": "Ataque:{806C:0001+6}/1-2 golpes. Cuchillo de forma retorcida, como una serpiente."}
+{"key": "Item/ItemInfo#181", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo blanco y reluciente, sin ninguna mancha."}
+{"key": "Item/ItemInfo#182", "es": "Ataque:{806C:0001+6}/1 golpe, causa Parálisis. Espada que puede entorpecer movimientos enemigos."}
+{"key": "Item/ItemInfo#183", "es": "Ataque:{806C:0001+6}/1 golpe, causa Mudez.{8001}Una lanza que sella el mal."}
+{"key": "Item/ItemInfo#184", "es": "Ataque:{806C:0001+6}/2-4 golpes, causa Miedo.{8001}Una espada que hace temblar hasta a los oni."}
+{"key": "Item/ItemInfo#185", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo de filo recto."}
+{"key": "Item/ItemInfo#186", "es": "Ataque:{806C:0001+6}/1 golpe. Un cuchillo sólido."}
+{"key": "Item/ItemInfo#187", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#188", "es": "Ataque:{806C:0001+6}/1 golpe. Esta cuchara es potente, pero cuesta mucho acertar con ella."}
+{"key": "Item/ItemInfo#189", "es": "Fuerza de ataque {806C:0001+6}/2 a 3 golpes{8001}"}
+{"key": "Item/ItemInfo#190", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo resistente que nunca se pudre ni se oxida."}
+{"key": "Item/ItemInfo#191", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo atómico cuya hoja nunca se mella."}
+{"key": "Item/ItemInfo#192", "es": "Ataque:{806C:0001+6}/2 golpes, causa Veneno. Cuchillo de doble hoja bañado en veneno."}
+{"key": "Item/ItemInfo#193", "es": "Ataque:{806C:0001+6}/1 golpe, causa Encanto. Réplica de una espada de calidad legendaria."}
+{"key": "Item/ItemInfo#194", "es": "Ataque:{806C:0001+6}/2-4 golpes, solo {8003:0009}Orden{8003:0001}. Espada sagrada otorgada por un Heraldo."}
+{"key": "Item/ItemInfo#195", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo de altísima calidad, de acero con forja especial."}
+{"key": "Item/ItemInfo#196", "es": "Ataque:{806C:0001+6}/1 golpe. Cuchillo muy resistente que nunca pierde el filo."}
+{"key": "Item/ItemInfo#197", "es": "Ataque:{806C:0001+6}/1-2 golpes, solo {8003:0005}Caos{8003:0001}. Cetro con hoja otorgado por un Kishin."}
+{"key": "Item/ItemInfo#198", "es": "Ataque:{806C:0001+6}/1 golpe. Espada de espíritus malignos que puede segar en un arco amplio."}
+{"key": "Item/ItemInfo#199", "es": "Ataque:{806C:0001+6}/1 golpe, causa Miedo. Espada temible que trae la aniquilación."}
+{"key": "Item/ItemInfo#200", "es": "Ataque:{806C:0001+6}/1-2 golpes. Espada con hojas a ambos lados para un ataque doble."}
+{"key": "Item/ItemInfo#201", "es": "Ataque:{806C:0001+6}/1 golpe, causa Encanto. Bella katana que encanta a los espíritus malignos."}
+{"key": "Item/ItemInfo#202", "es": "Ataque:{806C:0001+6}/1 golpe. Espada de la ira de Dios que corta en un arco amplio."}
+{"key": "Item/ItemInfo#203", "es": "Ataque:{806C:0001+6}/1 golpe, solo Neutral.{8001}Noble espada que pide una mente equilibrada."}
+{"key": "Item/ItemInfo#204", "es": "Ataque:{806C:0001+6}/3 golpes. Una lanza mágica recibida de Cú Chulainn."}
+{"key": "Item/ItemInfo#205", "es": "Ataque:{806C:0001+6}/2-4 golpes, causa Encanto. Cuchillo que una Pixie dio como regalo."}
+{"key": "Item/ItemInfo#206", "es": "Ataque:{806C:0001+6}/1 golpe, causa Encanto. Espada de Anubis que enloquece a sus víctimas."}
+{"key": "Item/ItemInfo#207", "es": "Ataque:{806C:0001+6}/1 golpe. Increíble espada fortalecida por el largo proceso de forja."}
+{"key": "Item/ItemInfo#208", "es": "Ataque:{806C:0001+6}/1 golpe, solo {8003:0009}Orden{8003:0001}.{8001}Poderosa espada sin igual en el Cielo."}
+{"key": "Item/ItemInfo#209", "es": "Ataque:{806C:0001+6}/1-4 golpes, solo {8003:0005}Caos{8003:0001}. Espada poderosa que permite golpear varias veces."}
+{"key": "Item/ItemInfo#210", "es": "Ataque:{806C:0001+6}/1 golpe. Fusil automático reglamentario. Dispara balas de llamas."}
+{"key": "Item/ItemInfo#211", "es": "Ataque:{806C:0001+6}/1 golpe. Pistola que puede disparar balas venenosas o eléctricas."}
+{"key": "Item/ItemInfo#212", "es": "Ataque:{806C:0001+6}/1 golpe. Ametralladora que puede disparar balas incapacitantes."}
+{"key": "Item/ItemInfo#213", "es": "Ataque:{806C:0001+6}/2 golpes. Escopeta de doble recámara que dispara cartuchos de hielo."}
+{"key": "Item/ItemInfo#214", "es": "Ataque:{806C:0001+6}/4-6 golpes. Pistola de 6 tiros con balas petrificantes o de viento."}
+{"key": "Item/ItemInfo#215", "es": "Ataque:{806C:0001+6}/1-2 golpes. Escopeta que puede disparar cartuchos de viento."}
+{"key": "Item/ItemInfo#216", "es": "Ataque:{806C:0001+6}/1 golpe. Pistola potente que puede disparar balas de Encanto."}
+{"key": "Item/ItemInfo#217", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#218", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#219", "es": "Ataque:{806C:0001+6}/1 golpe. Ametralladora que puede disparar balas paralizantes."}
+{"key": "Item/ItemInfo#220", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#221", "es": "Ataque:{806C:0001+6}/1 golpe. Pistola que puede disparar balas de Miedo o de llamas."}
+{"key": "Item/ItemInfo#222", "es": "Ataque:{806C:0001+6}/1 golpe. Una ametralladora de máxima precisión."}
+{"key": "Item/ItemInfo#223", "es": "Ataque:{806C:0001+6}/1 golpe. Una escopeta que viene con cartuchos de Puñetazo felino."}
+{"key": "Item/ItemInfo#224", "es": "Ataque:{806C:0001+6}/1 golpe. Una ametralladora capaz de ayudar a analizar demonios."}
+{"key": "Item/ItemInfo#225", "es": "Ataque:{806C:0001+6}/1 golpe. Una ametralladora que puede disparar balas petrificantes."}
+{"key": "Item/ItemInfo#226", "es": "Ataque:{806C:0001+6}/1-4 golpes. Una escopeta que puede disparar cartuchos de llamas."}
+{"key": "Item/ItemInfo#227", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#228", "es": "Ataque:{806C:0001+6}/1 golpe. Pistola que usa balas somníferas, petrificantes o de llamas."}
+{"key": "Item/ItemInfo#229", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#230", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#231", "es": "Ataque:{806C:0001+6}/2-3 golpes. Una escopeta que rocía perdigones al enemigo."}
+{"key": "Item/ItemInfo#232", "es": "Ataque:{806C:0001+6}/1 golpe. Una pistola de alta potencia que puede disparar balas de viento."}
+{"key": "Item/ItemInfo#233", "es": "Ataque:{806C:0001+6}/1 golpe. Una ametralladora que puede disparar balas de viento."}
+{"key": "Item/ItemInfo#234", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#235", "es": "Ataque:{806C:0001+6}/2-3 golpes. Escopeta multietapa que dispara cartuchos eléctricos."}
+{"key": "Item/ItemInfo#237", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#239", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#240", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#244", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#249", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#252", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#253", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#254", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#258", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#259", "es": "Fuerza de ataque {806C:0001+6}/1 golpe{8001}"}
+{"key": "Item/ItemInfo#1077", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1094", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1113", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1150", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1161", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1180", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1201", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1210", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1221", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1228", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1235", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1269", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1270", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1271", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1272", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1273", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1274", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1275", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1276", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1277", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1278", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1279", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1280", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1281", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1282", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1283", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1284", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1285", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1286", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1287", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1288", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1324", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1325", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1400", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1408", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1409", "es": "Sin descripción"}
