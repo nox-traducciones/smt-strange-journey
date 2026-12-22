@@ -28,6 +28,21 @@ SKIP = ("Camp/PswdData", "Item/BtlItemInfo", "Item/itemIllInfo", "StaffRoll/", "
         "Keyboard/Keyboard/3")
 DIALOG = ("Event/EventMessage", "Event/Common/00_Message", "Enemy/Talk/", "Battle/Event/", "Enemy/EGrow")
 DIALOG_WIDTH, DIALOG_ROWS = 195, 3       # el renglón más ancho del inglés en los diálogos, y la caja
+# relleno de los desarrolladores, por el texto visible completo (TECH.md, T-6)
+FILLER = re.compile("|".join((
+    r"[*]?(dummy|unused|not used|currently unused)[.]?", r"dummy (source|message|\d+)", r"boss dummy \d+",
+    r"(obtain|extra) unused( possesses it[.])?", r"unused (visor|line)", r"[*]no (un)?successful pattern[.]?",
+    r"[*]special reaction \d+", r"[*]this message is empty[.]", r"debug: .*", r"skill \d+ dummy help",
+    r"this skill id is currently a dummy[.] .*", r"descriptions for materials 202-208 are to test the font[.]",
+    r"(common |jimenez |zelenin )?message test( \d+)?[.]?", r"(entering event|exiting event|s-ev) test[.]?",
+    r"event when you (enter|leave|exit) a room test", r"waiting for new page test[.]?", r"test( text)?[.]?",
+    r"test textttt!", r"text test!", r"for test play .*", r"dungeon test: .*", r"\[map trekking test\] .*",
+    r"test[.] turning on area clear flag[.]", r"test battle gore vs wendigo", r"death event test .*",
+    r"[*]this message is an empty line[.]", r"[*]separated into the labels below",
+    r"(un)?successful reaction to answer \d", r"question \d+ from demon( answer \d)+",
+    r"test text!", r"page break test[.]", r"this forma became unused[.]",
+    r"crystallized data from \w+ dummy[.] can't be produced with current technology[.]",
+    r"description for a dummy skill[.] if you see this for real, find an adult!")), re.I)
 LEFT = re.compile(r"\{0[0-9A-F]{3}")     # palabras sueltas: japonés que quedó en el archivo
 
 
@@ -53,6 +68,10 @@ def groups():
         yield path, f, names
 
 
+def filler(text):
+    return FILLER.fullmatch(" ".join(CODE.sub(" ", text).split()))
+
+
 def is_dialog(name):
     return name.startswith(DIALOG)
 
@@ -66,7 +85,7 @@ def load():
             if name.startswith(SKIP):
                 continue
             text = to_text(raw)
-            if re.search("[A-Za-z]", CODE.sub("", text)) and not LEFT.search(text):
+            if re.search("[A-Za-z]", CODE.sub("", text)) and not LEFT.search(text) and not filler(text):
                 out.setdefault(name, {})[i] = text
     return out
 

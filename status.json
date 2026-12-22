@@ -3,24 +3,24 @@
  "status": "preparation",
  "stage": "Prueba técnica",
  "version": null,
- "lines": 19165,
+ "lines": 16600,
  "done": 0,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 754,
+   "lines": 746,
    "done": 0,
    "common": true
   },
   {
    "name": "Objetos y equipo",
-   "lines": 4199,
+   "lines": 3306,
    "done": 0,
    "common": true
   },
   {
    "name": "Criaturas",
-   "lines": 933,
+   "lines": 793,
    "done": 0,
    "common": true
   },
@@ -32,19 +32,19 @@
   },
   {
    "name": "Historia",
-   "lines": 7885,
+   "lines": 7678,
    "done": 0,
    "common": true
   },
   {
    "name": "Secundarias",
-   "lines": 435,
+   "lines": 431,
    "done": 0,
    "common": true
   },
   {
    "name": "Negociaciones",
-   "lines": 4890,
+   "lines": 3577,
    "done": 0,
    "common": false
   }
@@ -65,8 +65,8 @@
   {
    "n": 2,
    "name": "Inventario y costo",
-   "state": "pending",
-   "note": "19.165 líneas"
+   "state": "done",
+   "note": "16.600 líneas"
   },
   {
    "n": 3,
