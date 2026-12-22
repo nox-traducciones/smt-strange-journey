@@ -47,3 +47,8 @@ Se deciden al ver la pantalla.
 - [ ] `Item/ItemInfo#15` a `#23`, `#172` a `#209`, `#216`, `#221` (traductor, E-59): los estados van con mayúscula a media frase → confirmar.
 - [ ] Términos sin fila en el glosario, en `Item/ItemInfo` (traductor): *locked doors* «puertas bloqueadas», *trap floors* «suelos trampa», *field* «campo», *silver/gold forma* «Formas plateadas/doradas», *Flame rounds/shells* «balas/cartuchos de llamas», *strikes* «golpes».
 - [ ] `Item/ItemInfo#155` a `#157`, `#164`, `#79`, `#82` (corrector): sentido o naturalidad dudosos → ver en el juego.
+- [ ] `Enemy/NKMLoreData#16` (traductor y revisor, error del original): llama «romana» a una equivalente de nombre griego → quedó fiel; decidir si se corrige.
+- [ ] `Enemy/NKMLoreData#51` (revisor, término): la nota sobre el nombre inglés «Harpy», cuando el jugador ve «Arpía».
+- [ ] `Enemy/NKMLoreData#36` (revisor, localización): la curiosidad del plural *cherubim* se pierde en «querubines».
+- [ ] `Enemy/NKMLoreData#26`, `#62` (editor, naturalidad): «su» y sujeto algo ambiguos.
+- [ ] Términos sin fila en el glosario, en `Enemy/NKMLoreData` (traductor): «Voz de Dios», «Ángel de los Contratos», «Tierra de las Sombras», «Reina del Cielo», «Cuatro Bestias Sagradas», «elfos de la luz», «Los Resplandecientes», Aelo, Ocípete, Celeno, «nueve coros de ángeles».

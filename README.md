@@ -17,7 +17,7 @@ Todavía no hay una versión para descargar.
 |---|---:|---:|---:|
 | Interfaz | 746 | 0 | 0,0 % |
 | Objetos y equipo | 3.169 | 257 | 8,1 % |
-| Criaturas | 793 | 0 | 0,0 % |
+| Criaturas | 793 | 60 | 7,6 % |
 | Lugares | 69 | 0 | 0,0 % |
 | Historia | 7.672 | 55 | 0,7 % |
 | Secundarias | 431 | 0 | 0,0 % |
