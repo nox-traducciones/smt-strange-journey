@@ -52,3 +52,6 @@ Se deciden al ver la pantalla.
 - [ ] `Enemy/NKMLoreData#36` (revisor, localización): la curiosidad del plural *cherubim* se pierde en «querubines».
 - [ ] `Enemy/NKMLoreData#26`, `#62` (editor, naturalidad): «su» y sujeto algo ambiguos.
 - [ ] Términos sin fila en el glosario, en `Enemy/NKMLoreData` (traductor): «Voz de Dios», «Ángel de los Contratos», «Tierra de las Sombras», «Reina del Cielo», «Cuatro Bestias Sagradas», «elfos de la luz», «Los Resplandecientes», Aelo, Ocípete, Celeno, «nueve coros de ángeles».
+- [ ] Términos sin fila en el glosario, en `Event/Mission/MissionLog` (traductor y revisor): *Shibboleth*, *Horkos Buster* «Antihorkos», *Madman's Stone* «Piedra del loco», *MK Gun* «pistola MK», *Clement Bell* «Campana de clemencia», *Nuke Warhead* «ojiva nuclear», *+Control Pad* «Cruceta +», *Sidestep* «paso lateral», *Client* «cliente», *warp* «teletransporte» → fijarlos antes de traducir los nombres de objetos.
+- [ ] `Event/Mission/MissionLog#35` (traductor, error del original): texto marcado como eliminado y con un «XX» sin completar → ver si aparece en el juego.
+- [ ] `Event/Mission/MissionLog#8`, `#39` (traductor, término): *Dark* como alineamiento quedó «Oscuridad» y suena raro.
