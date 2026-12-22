@@ -31,7 +31,7 @@ Lo que el juego necesita para que el texto no se rompa. Cada regla tiene un núm
 
 ## Qué se traduce
 
-- **T-6** No se traducen ni se exportan (`SKIP` en [tools/adapter.py](tools/adapter.py)): las contraseñas de `Camp/PswdData`, que el juego compara; `Item/BtlItemInfo` e `Item/itemIllInfo`, restos en japonés; las teclas del teclado; y los créditos, que usan otra fuente.
+- **T-6** No se traducen ni se exportan (`SKIP` en [tools/adapter.py](tools/adapter.py)): las contraseñas de `Camp/PswdData`, que el juego compara; `Item/BtlItemInfo` e `Item/itemIllInfo`, restos en japonés; las teclas del teclado; y los créditos, que usan otra fuente. Tampoco el relleno de los desarrolladores, reconocido por el texto completo (`FILLER`): «Dummy», «Not used», pruebas y menús de depuración. Si alguno aparece en el juego, se quita de esa lista y se traduce.
 - **T-7** Solo se traducen los textos que ve el jugador. Los nombres internos (archivos, etiquetas de las tablas) no se exportan y no se tocan.
 - **T-8** Toda línea del lote se traduce completa: ninguna queda vacía, igual al original ni con frases del original (o de la versión de apoyo) mezcladas. (`vacia`, `sin_traducir`, `ingles_mezclado`, `japones_mezclado`)
 

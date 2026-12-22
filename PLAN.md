@@ -36,8 +36,25 @@ Antes de esto no se decide nada más.
 
 ### Fase 2. Inventario y costo
 
-- [ ] Volumen por sección (`loc.py progress`).
-- [ ] Costo estimado por sección, antes de empezarla.
+- [x] Volumen por sección (`loc.py progress`).
+- [x] Costo estimado por sección, antes de empezarla.
+
+Caracteres del inglés sin repetidos y sin códigos; cada lote, de unos 13.000 (METHOD.md, «Tamaño por caracteres»).
+
+| Sección | Líneas | Sin repetidas | Caracteres | Lotes |
+|---|---:|---:|---:|---:|
+| Interfaz | 746 | 652 | 25.341 | 2 |
+| Objetos y equipo | 3.306 | 2.486 | 82.547 | 7 |
+| Criaturas | 793 | 702 | 70.368 | 6 |
+| Lugares | 69 | 28 | 118 | con Interfaz |
+| Historia | 7.678 | 6.251 | 778.994 | 60 |
+| Secundarias | 431 | 333 | 43.859 | 4 |
+| Negociaciones | 3.577 | 3.461 | 368.582 | 29 |
+| **Total** | **16.600** | **13.913** | **1.369.809** | **108** |
+
+- **Costo por lote**, medido en dos lotes de Xenosaga de 13.000 y 15.400 caracteres: entre 106.000 y 144.000 tokens escritos por los agentes, y entre 13 y 18 minutos. Para los 108 lotes, unos 11 a 16 millones de tokens escritos y 23 a 32 horas de trabajo de los agentes. Sin contar el glosario, las fichas ni el set de oro.
+- Esos dos lotes son de antes de limitar las líneas delicadas a E-23, así que lo normal es que cueste menos. Se ajusta con el piloto.
+- **Relleno:** 2.565 líneas de los desarrolladores («Dummy», «Not used», pruebas) quedan fuera (T-6).
 
 ### Fase 3. Glosario y fichas
 
