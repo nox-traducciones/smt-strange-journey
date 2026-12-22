@@ -1,2 +1,419 @@
+{"key": "Enemy/NKMBaseData/1#1", "es": "Serafín"}
+{"key": "Enemy/NKMBaseData/1#2", "es": "Metatrón"}
+{"key": "Enemy/NKMBaseData/1#3", "es": "Sraosha"}
+{"key": "Enemy/NKMBaseData/1#4", "es": "Azrael"}
+{"key": "Enemy/NKMBaseData/1#5", "es": "Israfel"}
+{"key": "Enemy/NKMBaseData/1#6", "es": "Victor"}
+{"key": "Enemy/NKMBaseData/1#7", "es": "Aniel"}
+{"key": "Enemy/NKMBaseData/1#8", "es": "Kazfiel"}
+{"key": "Enemy/NKMBaseData/1#9", "es": "Amaterasu"}
+{"key": "Enemy/NKMBaseData/1#10", "es": "Laksmí"}
+{"key": "Enemy/NKMBaseData/1#11", "es": "Norna"}
+{"key": "Enemy/NKMBaseData/1#12", "es": "Tlazoltéotl"}
+{"key": "Enemy/NKMBaseData/1#13", "es": "Palas Atenea"}
+{"key": "Enemy/NKMBaseData/1#14", "es": "Scáthach"}
+{"key": "Enemy/NKMBaseData/1#15", "es": "Parvati"}
+{"key": "Enemy/NKMBaseData/1#16", "es": "Fortuna"}
+{"key": "Enemy/NKMBaseData/1#17", "es": "Hathor"}
+{"key": "Enemy/NKMBaseData/1#18", "es": "Ishtar"}
+{"key": "Enemy/NKMBaseData/1#20", "es": "Garuda"}
+{"key": "Enemy/NKMBaseData/1#21", "es": "Yatagarasu"}
+{"key": "Enemy/NKMBaseData/1#22", "es": "Feng Huang"}
+{"key": "Enemy/NKMBaseData/1#23", "es": "Ave del trueno"}
+{"key": "Enemy/NKMBaseData/1#24", "es": "Fénix"}
+{"key": "Enemy/NKMBaseData/1#25", "es": "Suparna"}
+{"key": "Enemy/NKMBaseData/1#26", "es": "Hamsa"}
+{"key": "Enemy/NKMBaseData/1#29", "es": "Yggdrasil"}
+{"key": "Enemy/NKMBaseData/1#30", "es": "Haoma"}
+{"key": "Enemy/NKMBaseData/1#31", "es": "Kukunochi"}
+{"key": "Enemy/NKMBaseData/1#32", "es": "Mayahuel"}
+{"key": "Enemy/NKMBaseData/1#33", "es": "Dafne"}
+{"key": "Enemy/NKMBaseData/1#36", "es": "Querubín"}
+{"key": "Enemy/NKMBaseData/1#37", "es": "Trono"}
+{"key": "Enemy/NKMBaseData/1#38", "es": "Dominio"}
+{"key": "Enemy/NKMBaseData/1#39", "es": "Virtud"}
+{"key": "Enemy/NKMBaseData/1#40", "es": "Potestad"}
+{"key": "Enemy/NKMBaseData/1#41", "es": "Principado"}
+{"key": "Enemy/NKMBaseData/1#42", "es": "Arcángel"}
+{"key": "Enemy/NKMBaseData/1#43", "es": "Ángel"}
+{"key": "Enemy/NKMBaseData/1#46", "es": "Da Peng"}
+{"key": "Enemy/NKMBaseData/1#47", "es": "Rukh"}
+{"key": "Enemy/NKMBaseData/1#48", "es": "Tangata Manu"}
+{"key": "Enemy/NKMBaseData/1#49", "es": "Caladrius"}
+{"key": "Enemy/NKMBaseData/1#50", "es": "Gu Huo Niao"}
+{"key": "Enemy/NKMBaseData/1#51", "es": "Arpía"}
+{"key": "Enemy/NKMBaseData/1#52", "es": "Tuofei"}
+{"key": "Enemy/NKMBaseData/1#55", "es": "Ganesha"}
+{"key": "Enemy/NKMBaseData/1#56", "es": "Xiuhtecuhtli"}
+{"key": "Enemy/NKMBaseData/1#57", "es": "Valquiria"}
+{"key": "Enemy/NKMBaseData/1#58", "es": "Shiwanna"}
+{"key": "Enemy/NKMBaseData/1#59", "es": "Dís"}
+{"key": "Enemy/NKMBaseData/1#60", "es": "Karasu Tengu"}
+{"key": "Enemy/NKMBaseData/1#61", "es": "Vodyanik"}
+{"key": "Enemy/NKMBaseData/1#62", "es": "Koppa Tengu"}
+{"key": "Enemy/NKMBaseData/1#65", "es": "Peri"}
+{"key": "Enemy/NKMBaseData/1#66", "es": "Sarasvati"}
+{"key": "Enemy/NKMBaseData/1#67", "es": "Senri"}
+{"key": "Enemy/NKMBaseData/1#68", "es": "Ame-no-Uzume"}
+{"key": "Enemy/NKMBaseData/1#69", "es": "Apsará"}
+{"key": "Enemy/NKMBaseData/1#71", "es": "Demiurgo"}
+{"key": "Enemy/NKMBaseData/1#72", "es": "Set"}
+{"key": "Enemy/NKMBaseData/1#73", "es": "Samael"}
+{"key": "Enemy/NKMBaseData/1#74", "es": "Pales"}
+{"key": "Enemy/NKMBaseData/1#75", "es": "Taotie"}
+{"key": "Enemy/NKMBaseData/1#76", "es": "Pachacamac"}
+{"key": "Enemy/NKMBaseData/1#77", "es": "Mishaguji"}
+{"key": "Enemy/NKMBaseData/1#78", "es": "Baphomet"}
+{"key": "Enemy/NKMBaseData/1#79", "es": "Alciel"}
+{"key": "Enemy/NKMBaseData/1#81", "es": "Hresvelgr"}
+{"key": "Enemy/NKMBaseData/1#82", "es": "Huoniao"}
+{"key": "Enemy/NKMBaseData/1#83", "es": "Anzu"}
+{"key": "Enemy/NKMBaseData/1#84", "es": "Gurr"}
+{"key": "Enemy/NKMBaseData/1#85", "es": "Zhen"}
+{"key": "Enemy/NKMBaseData/1#86", "es": "Camazotz"}
+{"key": "Enemy/NKMBaseData/1#87", "es": "Moh Shuvuu"}
+{"key": "Enemy/NKMBaseData/1#88", "es": "Itsumade"}
+{"key": "Enemy/NKMBaseData/1#89", "es": "Onmoraki"}
+{"key": "Enemy/NKMBaseData/1#92", "es": "Erlkonig"}
+{"key": "Enemy/NKMBaseData/1#93", "es": "Alraune"}
+{"key": "Enemy/NKMBaseData/1#94", "es": "Zaccoum"}
+{"key": "Enemy/NKMBaseData/1#95", "es": "Skogsra"}
+{"key": "Enemy/NKMBaseData/1#96", "es": "Mandrágora"}
+{"key": "Enemy/NKMBaseData/1#97", "es": "Shan Xiao"}
+{"key": "Enemy/NKMBaseData/1#100", "es": "Vishnu"}
+{"key": "Enemy/NKMBaseData/1#101", "es": "Hachiman"}
+{"key": "Enemy/NKMBaseData/1#102", "es": "Odín"}
+{"key": "Enemy/NKMBaseData/1#103", "es": "Ometéotl"}
+{"key": "Enemy/NKMBaseData/1#104", "es": "Prometeo"}
+{"key": "Enemy/NKMBaseData/1#105", "es": "Inti"}
+{"key": "Enemy/NKMBaseData/1#106", "es": "Tot"}
+{"key": "Enemy/NKMBaseData/1#109", "es": "Barong"}
+{"key": "Enemy/NKMBaseData/1#110", "es": "Anubis"}
+{"key": "Enemy/NKMBaseData/1#111", "es": "Quimera"}
+{"key": "Enemy/NKMBaseData/1#112", "es": "Kaiming Shou"}
+{"key": "Enemy/NKMBaseData/1#113", "es": "Makami"}
+{"key": "Enemy/NKMBaseData/1#114", "es": "Kamapua'a"}
+{"key": "Enemy/NKMBaseData/1#115", "es": "Shiisaa"}
+{"key": "Enemy/NKMBaseData/1#118", "es": "Esfinge"}
+{"key": "Enemy/NKMBaseData/1#119", "es": "Sleipnir"}
+{"key": "Enemy/NKMBaseData/1#120", "es": "Baihu"}
+{"key": "Enemy/NKMBaseData/1#121", "es": "Airavata"}
+{"key": "Enemy/NKMBaseData/1#122", "es": "Qing Niuguai"}
+{"key": "Enemy/NKMBaseData/1#123", "es": "Pabilsag"}
+{"key": "Enemy/NKMBaseData/1#124", "es": "Apis"}
+{"key": "Enemy/NKMBaseData/1#125", "es": "Heqet"}
+{"key": "Enemy/NKMBaseData/1#128", "es": "Heimdall"}
+{"key": "Enemy/NKMBaseData/1#129", "es": "Hánuman"}
+{"key": "Enemy/NKMBaseData/1#130", "es": "Cú Chulainn"}
+{"key": "Enemy/NKMBaseData/1#131", "es": "Kurama Tengu"}
+{"key": "Enemy/NKMBaseData/1#132", "es": "Tláloc"}
+{"key": "Enemy/NKMBaseData/1#133", "es": "As Frost"}
+{"key": "Enemy/NKMBaseData/1#134", "es": "Tam Lin"}
+{"key": "Enemy/NKMBaseData/1#135", "es": "Kresnik"}
+{"key": "Enemy/NKMBaseData/1#136", "es": "Demonee-ho"}
+{"key": "Enemy/NKMBaseData/1#137", "es": "Titania"}
+{"key": "Enemy/NKMBaseData/1#138", "es": "Oberón"}
+{"key": "Enemy/NKMBaseData/1#139", "es": "Viviana"}
+{"key": "Enemy/NKMBaseData/1#140", "es": "Spriggan"}
+{"key": "Enemy/NKMBaseData/1#141", "es": "Silky"}
+{"key": "Enemy/NKMBaseData/1#142", "es": "Pyro Jack"}
+{"key": "Enemy/NKMBaseData/1#143", "es": "Gran Pixie"}
+{"key": "Enemy/NKMBaseData/1#144", "es": "Jack Frost"}
+{"key": "Enemy/NKMBaseData/1#145", "es": "Goblin"}
+{"key": "Enemy/NKMBaseData/1#146", "es": "Pixie"}
+{"key": "Enemy/NKMBaseData/1#147", "es": "Lorelei"}
+{"key": "Enemy/NKMBaseData/1#149", "es": "Cerbero"}
+{"key": "Enemy/NKMBaseData/1#150", "es": "Ammut"}
+{"key": "Enemy/NKMBaseData/1#151", "es": "Grifo"}
+{"key": "Enemy/NKMBaseData/1#152", "es": "Ortro"}
+{"key": "Enemy/NKMBaseData/1#153", "es": "Hsing-Hsing"}
+{"key": "Enemy/NKMBaseData/1#154", "es": "Nekomata"}
+{"key": "Enemy/NKMBaseData/1#155", "es": "Inugami"}
+{"key": "Enemy/NKMBaseData/1#156", "es": "Katakirauwa"}
+{"key": "Enemy/NKMBaseData/1#157", "es": "Kaso"}
+{"key": "Enemy/NKMBaseData/1#160", "es": "Gogmagog"}
+{"key": "Enemy/NKMBaseData/1#161", "es": "Tlaltecuhtli"}
+{"key": "Enemy/NKMBaseData/1#162", "es": "Titán"}
+{"key": "Enemy/NKMBaseData/1#163", "es": "Kwancha"}
+{"key": "Enemy/NKMBaseData/1#164", "es": "Sudama"}
+{"key": "Enemy/NKMBaseData/1#165", "es": "Enano"}
+{"key": "Enemy/NKMBaseData/1#166", "es": "Hua Po"}
+{"key": "Enemy/NKMBaseData/1#167", "es": "Knocker"}
+{"key": "Enemy/NKMBaseData/1#170", "es": "Ananta"}
+{"key": "Enemy/NKMBaseData/1#171", "es": "Orochi"}
+{"key": "Enemy/NKMBaseData/1#172", "es": "Gui Xian"}
+{"key": "Enemy/NKMBaseData/1#173", "es": "Yurlungur"}
+{"key": "Enemy/NKMBaseData/1#174", "es": "Vouivre"}
+{"key": "Enemy/NKMBaseData/1#175", "es": "Nozuchi"}
+{"key": "Enemy/NKMBaseData/1#176", "es": "Naga"}
+{"key": "Enemy/NKMBaseData/1#179", "es": "Mot"}
+{"key": "Enemy/NKMBaseData/1#180", "es": "Nergal"}
+{"key": "Enemy/NKMBaseData/1#181", "es": "Guedhe"}
+{"key": "Enemy/NKMBaseData/1#182", "es": "Perséfone"}
+{"key": "Enemy/NKMBaseData/1#183", "es": "Hela"}
+{"key": "Enemy/NKMBaseData/1#186", "es": "Fenrir"}
+{"key": "Enemy/NKMBaseData/1#187", "es": "Cabracán"}
+{"key": "Enemy/NKMBaseData/1#188", "es": "Catoblepas"}
+{"key": "Enemy/NKMBaseData/1#189", "es": "Mantícora"}
+{"key": "Enemy/NKMBaseData/1#190", "es": "Peallaidh"}
+{"key": "Enemy/NKMBaseData/1#191", "es": "Nue"}
+{"key": "Enemy/NKMBaseData/1#192", "es": "Raiju"}
+{"key": "Enemy/NKMBaseData/1#193", "es": "Jueyuan"}
+{"key": "Enemy/NKMBaseData/1#196", "es": "Hecatónquiro"}
+{"key": "Enemy/NKMBaseData/1#197", "es": "Girimekhala"}
+{"key": "Enemy/NKMBaseData/1#198", "es": "Grendel"}
+{"key": "Enemy/NKMBaseData/1#199", "es": "Frost oscuro"}
+{"key": "Enemy/NKMBaseData/1#200", "es": "Ráksasa"}
+{"key": "Enemy/NKMBaseData/1#201", "es": "Wendigo"}
+{"key": "Enemy/NKMBaseData/1#202", "es": "Ippon-Datara"}
+{"key": "Enemy/NKMBaseData/1#203", "es": "Gremlin"}
+{"key": "Enemy/NKMBaseData/1#206", "es": "Aracne"}
+{"key": "Enemy/NKMBaseData/1#207", "es": "Hombre polilla"}
+{"key": "Enemy/NKMBaseData/1#208", "es": "Myrmecolion"}
+{"key": "Enemy/NKMBaseData/1#209", "es": "Okiku-Mushi"}
+{"key": "Enemy/NKMBaseData/1#210", "es": "Ubu"}
+{"key": "Enemy/NKMBaseData/1#213", "es": "Shiva"}
+{"key": "Enemy/NKMBaseData/1#214", "es": "Susanoo"}
+{"key": "Enemy/NKMBaseData/1#215", "es": "Kartikeya"}
+{"key": "Enemy/NKMBaseData/1#216", "es": "Wu Kong"}
+{"key": "Enemy/NKMBaseData/1#217", "es": "Tonatiuh"}
+{"key": "Enemy/NKMBaseData/1#218", "es": "Ares"}
+{"key": "Enemy/NKMBaseData/1#221", "es": "Xi Wangmu"}
+{"key": "Enemy/NKMBaseData/1#222", "es": "Skadi"}
+{"key": "Enemy/NKMBaseData/1#223", "es": "María Negra"}
+{"key": "Enemy/NKMBaseData/1#224", "es": "Diana"}
+{"key": "Enemy/NKMBaseData/1#225", "es": "Hariti"}
+{"key": "Enemy/NKMBaseData/1#226", "es": "Sedna"}
+{"key": "Enemy/NKMBaseData/1#227", "es": "Dzelarhons"}
+{"key": "Enemy/NKMBaseData/1#228", "es": "Pele"}
+{"key": "Enemy/NKMBaseData/1#231", "es": "Huang Long"}
+{"key": "Enemy/NKMBaseData/1#232", "es": "Quetzalcóatl"}
+{"key": "Enemy/NKMBaseData/1#233", "es": "Zhu Yin"}
+{"key": "Enemy/NKMBaseData/1#234", "es": "Long"}
+{"key": "Enemy/NKMBaseData/1#235", "es": "Gucumatz"}
+{"key": "Enemy/NKMBaseData/1#236", "es": "Patrimpas"}
+{"key": "Enemy/NKMBaseData/1#237", "es": "Makara"}
+{"key": "Enemy/NKMBaseData/1#240", "es": "Thor"}
+{"key": "Enemy/NKMBaseData/1#241", "es": "Bishamonten"}
+{"key": "Enemy/NKMBaseData/1#242", "es": "Jikokuten"}
+{"key": "Enemy/NKMBaseData/1#243", "es": "Koumokuten"}
+{"key": "Enemy/NKMBaseData/1#244", "es": "Zouchouten"}
+{"key": "Enemy/NKMBaseData/1#245", "es": "Take-Minakata"}
+{"key": "Enemy/NKMBaseData/1#248", "es": "Gemori"}
+{"key": "Enemy/NKMBaseData/1#249", "es": "Decarabia"}
+{"key": "Enemy/NKMBaseData/1#250", "es": "Ose"}
+{"key": "Enemy/NKMBaseData/1#251", "es": "Dantalian"}
+{"key": "Enemy/NKMBaseData/1#252", "es": "Orias"}
+{"key": "Enemy/NKMBaseData/1#253", "es": "Halphas"}
+{"key": "Enemy/NKMBaseData/1#254", "es": "Bifrons"}
+{"key": "Enemy/NKMBaseData/1#255", "es": "Melchom"}
+{"key": "Enemy/NKMBaseData/1#258", "es": "Ongyo-Ki"}
+{"key": "Enemy/NKMBaseData/1#259", "es": "Berserker"}
+{"key": "Enemy/NKMBaseData/1#260", "es": "Fuu-Ki"}
+{"key": "Enemy/NKMBaseData/1#261", "es": "Sui-Ki"}
+{"key": "Enemy/NKMBaseData/1#262", "es": "Kin-Ki"}
+{"key": "Enemy/NKMBaseData/1#263", "es": "Momunofu"}
+{"key": "Enemy/NKMBaseData/1#264", "es": "Yamawaro"}
+{"key": "Enemy/NKMBaseData/1#265", "es": "Azumi"}
+{"key": "Enemy/NKMBaseData/1#266", "es": "Oni"}
+{"key": "Enemy/NKMBaseData/1#269", "es": "Rangda"}
+{"key": "Enemy/NKMBaseData/1#270", "es": "Dakini"}
+{"key": "Enemy/NKMBaseData/1#271", "es": "Átropos"}
+{"key": "Enemy/NKMBaseData/1#272", "es": "Láquesis"}
+{"key": "Enemy/NKMBaseData/1#273", "es": "Cloto"}
+{"key": "Enemy/NKMBaseData/1#274", "es": "Yuki Jyorou"}
+{"key": "Enemy/NKMBaseData/1#275", "es": "Leanan Sidhe"}
+{"key": "Enemy/NKMBaseData/1#276", "es": "Acheri"}
+{"key": "Enemy/NKMBaseData/1#279", "es": "Lilit"}
+{"key": "Enemy/NKMBaseData/1#280", "es": "Cacería Salvaje"}
+{"key": "Enemy/NKMBaseData/1#281", "es": "Súcubo"}
+{"key": "Enemy/NKMBaseData/1#282", "es": "Kaiwan"}
+{"key": "Enemy/NKMBaseData/1#283", "es": "Íncubo"}
+{"key": "Enemy/NKMBaseData/1#284", "es": "Fomoré"}
+{"key": "Enemy/NKMBaseData/1#285", "es": "Lilim"}
+{"key": "Enemy/NKMBaseData/1#286", "es": "Sandman"}
+{"key": "Enemy/NKMBaseData/1#289", "es": "Mara"}
+{"key": "Enemy/NKMBaseData/1#290", "es": "Surt"}
+{"key": "Enemy/NKMBaseData/1#291", "es": "Tzitzimitl"}
+{"key": "Enemy/NKMBaseData/1#292", "es": "Abadón"}
+{"key": "Enemy/NKMBaseData/1#293", "es": "Rey Frost"}
+{"key": "Enemy/NKMBaseData/1#294", "es": "Loki"}
+{"key": "Enemy/NKMBaseData/1#295", "es": "Balor"}
+{"key": "Enemy/NKMBaseData/1#298", "es": "Fafnir"}
+{"key": "Enemy/NKMBaseData/1#299", "es": "Nidhoggr"}
+{"key": "Enemy/NKMBaseData/1#300", "es": "Mushussu"}
+{"key": "Enemy/NKMBaseData/1#301", "es": "Kingu"}
+{"key": "Enemy/NKMBaseData/1#302", "es": "Basilisco"}
+{"key": "Enemy/NKMBaseData/1#303", "es": "Bai Suzhen"}
+{"key": "Enemy/NKMBaseData/1#304", "es": "Zhu Tun She"}
+{"key": "Enemy/NKMBaseData/1#307", "es": "Legión"}
+{"key": "Enemy/NKMBaseData/1#308", "es": "Pisaca"}
+{"key": "Enemy/NKMBaseData/1#309", "es": "Macabro"}
+{"key": "Enemy/NKMBaseData/1#310", "es": "Inferno"}
+{"key": "Enemy/NKMBaseData/1#311", "es": "Dybbuk"}
+{"key": "Enemy/NKMBaseData/1#312", "es": "Poltergeist"}
+{"key": "Enemy/NKMBaseData/1#315", "es": "Doppelganger"}
+{"key": "Enemy/NKMBaseData/1#316", "es": "Limo"}
+{"key": "Enemy/NKMBaseData/1#319", "es": "Vetal"}
+{"key": "Enemy/NKMBaseData/1#320", "es": "Kudlak"}
+{"key": "Enemy/NKMBaseData/1#321", "es": "Strigoii"}
+{"key": "Enemy/NKMBaseData/1#322", "es": "Gul"}
+{"key": "Enemy/NKMBaseData/1#323", "es": "Churel"}
+{"key": "Enemy/NKMBaseData/1#324", "es": "Mou-Ryo"}
+{"key": "Enemy/NKMBaseData/1#325", "es": "Preta"}
+{"key": "Enemy/NKMBaseData/1#326", "es": "Bagaboo"}
+{"key": "Enemy/NKMBaseData/1#327", "es": "Bogaboo"}
+{"key": "Enemy/NKMBaseData/1#328", "es": "Saki Mitama"}
+{"key": "Enemy/NKMBaseData/1#329", "es": "Kushi Mitama"}
+{"key": "Enemy/NKMBaseData/1#330", "es": "Nigi Mitama"}
+{"key": "Enemy/NKMBaseData/1#331", "es": "Ara Mitama"}
+{"key": "Enemy/NKMBaseData/1#332", "es": "Bugaboo"}
+{"key": "Enemy/NKMBaseData/1#333", "es": "Demonica-L"}
+{"key": "Enemy/NKMBaseData/1#334", "es": "Salamandra"}
+{"key": "Enemy/NKMBaseData/1#335", "es": "Ondina"}
+{"key": "Enemy/NKMBaseData/1#336", "es": "Sílfide"}
+{"key": "Enemy/NKMBaseData/1#337", "es": "Gnomo"}
+{"key": "Enemy/NKMBaseData/1#338", "es": "Flaemis"}
+{"key": "Enemy/NKMBaseData/1#339", "es": "Aquans"}
+{"key": "Enemy/NKMBaseData/1#340", "es": "Aeros"}
+{"key": "Enemy/NKMBaseData/1#341", "es": "Erthys"}
+{"key": "Enemy/NKMBaseData/1#342", "es": "Demonica-N"}
+{"key": "Enemy/NKMBaseData/1#343", "es": "Demonica-C"}
+{"key": "Enemy/NKMBaseData/1#344", "es": "Ramera babilónica"}
+{"key": "Enemy/NKMBaseData/1#345", "es": "Trompetista"}
+{"key": "Enemy/NKMBaseData/1#346", "es": "Jinete pálido"}
+{"key": "Enemy/NKMBaseData/1#347", "es": "Jinete negro"}
+{"key": "Enemy/NKMBaseData/1#348", "es": "Jinete rojo"}
+{"key": "Enemy/NKMBaseData/1#349", "es": "Jinete blanco"}
+{"key": "Enemy/NKMBaseData/1#350", "es": "Alicia"}
+{"key": "Enemy/NKMBaseData/1#351", "es": "Matador"}
+{"key": "Enemy/NKMBaseData/1#352", "es": "David"}
+{"key": "Enemy/NKMBaseData/1#355", "es": "Kangiten"}
+{"key": "Enemy/NKMBaseData/1#356", "es": "Kama"}
+{"key": "Enemy/NKMBaseData/1#357", "es": "Kinmamon"}
+{"key": "Enemy/NKMBaseData/1#358", "es": "Futotama"}
+{"key": "Enemy/NKMBaseData/1#359", "es": "Kanbari"}
+{"key": "Enemy/NKMBaseData/1#362", "es": "Liebre de Inaba"}
+{"key": "Enemy/NKMBaseData/1#363", "es": "Kuda"}
+{"key": "Enemy/NKMBaseData/1#364", "es": "Chupacabra"}
+{"key": "Enemy/NKMBaseData/1#365", "es": "Mamedanuki"}
+{"key": "Enemy/NKMBaseData/1#368", "es": "Masakado"}
+{"key": "Enemy/NKMBaseData/1#369", "es": "Tezcatlipoca"}
+{"key": "Enemy/NKMBaseData/1#370", "es": "Atis"}
+{"key": "Enemy/NKMBaseData/1#371", "es": "Aramisaki"}
+{"key": "Enemy/NKMBaseData/1#372", "es": "Dioniso"}
+{"key": "Enemy/NKMBaseData/1#373", "es": "Ogun"}
+{"key": "Enemy/NKMBaseData/1#375", "es": "Alilat"}
+{"key": "Enemy/NKMBaseData/1#376", "es": "Wu Kong"}
+{"key": "Enemy/NKMBaseData/1#377", "es": "Yatagarasu"}
+{"key": "Enemy/NKMBaseData/1#378", "es": "Zhu Yin"}
+{"key": "Enemy/NKMBaseData/1#379", "es": "Querubín"}
+{"key": "Enemy/NKMBaseData/1#380", "es": "Matador"}
+{"key": "Enemy/NKMBaseData/1#381", "es": "Desconocido"}
+{"key": "Enemy/NKMBaseData/1#382", "es": "Desconocido"}
+{"key": "Enemy/NKMBaseData/1#383", "es": "Desconocido"}
+{"key": "Enemy/NKMBaseData/1#384", "es": "Desconocido"}
+{"key": "Enemy/NKMBaseData/1#385", "es": "Desconocido"}
+{"key": "Enemy/NKMBaseData/1#386", "es": "Pisaca"}
+{"key": "Enemy/NKMBaseData/1#388", "es": "Morax"}
+{"key": "Enemy/NKMBaseData/1#389", "es": "Mitra"}
+{"key": "Enemy/NKMBaseData/1#390", "es": "Horkos"}
+{"key": "Enemy/NKMBaseData/1#391", "es": "Asura"}
+{"key": "Enemy/NKMBaseData/1#392", "es": "Uróboros"}
+{"key": "Enemy/NKMBaseData/1#393", "es": "Moloch"}
+{"key": "Enemy/NKMBaseData/1#394", "es": "Mitras"}
+{"key": "Enemy/NKMBaseData/1#395", "es": "Orco"}
+{"key": "Enemy/NKMBaseData/1#396", "es": "Asherah"}
+{"key": "Enemy/NKMBaseData/1#397", "es": "Tiamat"}
+{"key": "Enemy/NKMBaseData/1#398", "es": "Maya"}
+{"key": "Enemy/NKMBaseData/1#399", "es": "Mastema"}
+{"key": "Enemy/NKMBaseData/1#400", "es": "Morax"}
+{"key": "Enemy/NKMBaseData/1#401", "es": "Mitra"}
+{"key": "Enemy/NKMBaseData/1#402", "es": "Horkos"}
+{"key": "Enemy/NKMBaseData/1#403", "es": "Asura"}
+{"key": "Enemy/NKMBaseData/1#404", "es": "Uróboros"}
+{"key": "Enemy/NKMBaseData/1#405", "es": "Uróboros"}
+{"key": "Enemy/NKMBaseData/1#406", "es": "Moloch"}
+{"key": "Enemy/NKMBaseData/1#407", "es": "Mitras"}
+{"key": "Enemy/NKMBaseData/1#408", "es": "Orco"}
+{"key": "Enemy/NKMBaseData/1#409", "es": "Asherah"}
+{"key": "Enemy/NKMBaseData/1#410", "es": "Tiamat"}
+{"key": "Enemy/NKMBaseData/1#411", "es": "Maya"}
+{"key": "Enemy/NKMBaseData/1#412", "es": "Gore"}
+{"key": "Enemy/NKMBaseData/1#413", "es": "Mastema"}
+{"key": "Enemy/NKMBaseData/1#414", "es": "Zelenin"}
+{"key": "Enemy/NKMBaseData/1#415", "es": "Zelenin"}
+{"key": "Enemy/NKMBaseData/1#416", "es": "Jimenez"}
 {"key": "Enemy/NKMBaseData/1#417", "es": "Mem Aleph"}
+{"key": "Enemy/NKMBaseData/1#418", "es": "Gore"}
+{"key": "Enemy/NKMBaseData/1#419", "es": "Jimenez"}
+{"key": "Enemy/NKMBaseData/1#420", "es": "Jimenez"}
 {"key": "Enemy/NKMBaseData/1#421", "es": "Mem Aleph"}
+{"key": "Enemy/NKMBaseData/1#422", "es": "Bifrons"}
+{"key": "Enemy/NKMBaseData/1#423", "es": "Naga"}
+{"key": "Enemy/NKMBaseData/1#424", "es": "Azumi"}
+{"key": "Enemy/NKMBaseData/1#425", "es": "Lilim"}
+{"key": "Enemy/NKMBaseData/1#426", "es": "Katakirauwa"}
+{"key": "Enemy/NKMBaseData/1#427", "es": "Katakirauwa"}
+{"key": "Enemy/NKMBaseData/1#428", "es": "Nue"}
+{"key": "Enemy/NKMBaseData/1#429", "es": "Gul"}
+{"key": "Enemy/NKMBaseData/1#430", "es": "Mastema"}
+{"key": "Enemy/NKMBaseData/1#431", "es": "Desconocido"}
+{"key": "Enemy/NKMBaseData/1#432", "es": "Onmoraki"}
+{"key": "Enemy/NKMBaseData/1#433", "es": "Knocker"}
+{"key": "Enemy/NKMBaseData/1#435", "es": "Orias"}
+{"key": "Enemy/NKMBaseData/1#436", "es": "Orias"}
+{"key": "Enemy/NKMBaseData/1#437", "es": "Oni"}
+{"key": "Enemy/NKMBaseData/1#438", "es": "Melchom"}
+{"key": "Enemy/NKMBaseData/1#439", "es": "Kaso"}
+{"key": "Enemy/NKMBaseData/1#440", "es": "Pixie"}
+{"key": "Enemy/NKMBaseData/1#441", "es": "Norris"}
+{"key": "Enemy/NKMBaseData/1#442", "es": "Fomoré"}
+{"key": "Enemy/NKMBaseData/1#443", "es": "Macabro"}
+{"key": "Enemy/NKMBaseData/1#444", "es": "Oni"}
+{"key": "Enemy/NKMBaseData/1#445", "es": "Jimenez"}
+{"key": "Enemy/NKMBaseData/1#446", "es": "Gore"}
+{"key": "Enemy/NKMBaseData/1#447", "es": "Sin forma"}
+{"key": "Enemy/NKMBaseData/1#448", "es": "Sin forma"}
+{"key": "Enemy/NKMBaseData/1#449", "es": "Sin forma"}
+{"key": "Enemy/NKMBaseData/1#450", "es": "Sin forma"}
+{"key": "Enemy/NKMBaseData/1#451", "es": "Sin forma"}
+{"key": "Enemy/NKMBaseData/1#452", "es": "Mandrágora"}
+{"key": "Enemy/NKMBaseData/1#453", "es": "Kwancha"}
+{"key": "Enemy/NKMBaseData/1#454", "es": "Dzelarhons"}
+{"key": "Enemy/NKMBaseData/1#455", "es": "Basilisco"}
+{"key": "Enemy/NKMBaseData/1#456", "es": "Demonio extraño"}
+{"key": "Enemy/NKMBaseData/1#457", "es": "Soldado"}
+{"key": "Enemy/NKMBaseData/1#458", "es": "Sargento"}
+{"key": "Enemy/NKMBaseData/1#459", "es": "Jack"}
+{"key": "Enemy/NKMBaseData/1#460", "es": "Grendel"}
+{"key": "Enemy/NKMBaseData/1#461", "es": "Ryan"}
+{"key": "Enemy/NKMBaseData/1#462", "es": "Israfel"}
+{"key": "Enemy/NKMBaseData/1#463", "es": "Surt"}
+{"key": "Enemy/NKMBaseData/1#464", "es": "Skadi"}
+{"key": "Enemy/NKMBaseData/1#465", "es": "McClane"}
+{"key": "Enemy/NKMBaseData/1#466", "es": "Lorelei"}
+{"key": "Enemy/NKMBaseData/1#467", "es": "Mamedanuki"}
+{"key": "Enemy/NKMBaseData/1#468", "es": "Kanbari"}
+{"key": "Enemy/NKMBaseData/1#469", "es": "David"}
+{"key": "Enemy/NKMBaseData/1#470", "es": "Yggdrasil"}
+{"key": "Enemy/NKMBaseData/1#471", "es": "Yggdrasil"}
+{"key": "Enemy/NKMBaseData/1#472", "es": "Alicia"}
+{"key": "Enemy/NKMBaseData/1#473", "es": "Ramera babilónica"}
+{"key": "Enemy/NKMBaseData/1#474", "es": "Aniel"}
+{"key": "Enemy/NKMBaseData/1#475", "es": "Kazfiel"}
+{"key": "Enemy/NKMBaseData/1#476", "es": "Aniel"}
+{"key": "Enemy/NKMBaseData/1#477", "es": "Kazfiel"}
+{"key": "Enemy/NKMBaseData/1#478", "es": "Zouchouten"}
+{"key": "Enemy/NKMBaseData/1#479", "es": "Koumokuten"}
+{"key": "Enemy/NKMBaseData/1#480", "es": "Jikokuten"}
+{"key": "Enemy/NKMBaseData/1#481", "es": "Bishamonten"}
+{"key": "Enemy/NKMBaseData/1#482", "es": "Serafín"}
+{"key": "Enemy/NKMBaseData/1#483", "es": "Mara"}
+{"key": "Enemy/NKMBaseData/1#484", "es": "Alilat"}
+{"key": "Enemy/NKMBaseData/1#485", "es": "Demiurgo"}
+{"key": "Enemy/NKMBaseData/1#486", "es": "Jinete blanco"}
+{"key": "Enemy/NKMBaseData/1#487", "es": "Jinete rojo"}
+{"key": "Enemy/NKMBaseData/1#488", "es": "Jinete negro"}
+{"key": "Enemy/NKMBaseData/1#489", "es": "Jinete pálido"}
+{"key": "Enemy/NKMBaseData/1#490", "es": "Trompetista"}

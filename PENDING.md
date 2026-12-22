@@ -150,3 +150,18 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Item/ItemName` (T-3): 14 nombres ocupan 2 renglones (la lista, en `checks.jsonl` del lote) → revisar en el juego.
 - [ ] `Item/ItemName#1399` (revisor): «Archivos secretos» puede sonar a expedientes modernos; la descripción habla de un escrito antiguo. Lo fija el glosario (E-61).
 - [ ] Sin fuente en el glosario (traductor): `Item/ItemName#1361`, `#1363`, `#1368` a `#1371` y `#1374`.
+
+### Lote criaturas-001 (2026-12-22)
+
+- [ ] `Enemy/NKMBaseData` (T-3): 15 razas pasan de 35 px, `1#68` se pasa de ancho y `1#280`, `#344` y `#456` ocupan 2 renglones → revisar en el juego.
+- [ ] Sin fuente en el glosario (traductor): los nombres de `Enemy/NKMLoreData#75`, `#86`, `#103`, `#105` y `#120`.
+- [ ] `Enemy/NKMLoreData#92` (traductor, E-65): el inglés escribe mal un nombre alemán; en español va la forma correcta → confirmar.
+- [ ] `Enemy/NKMLoreData#122` (editor): el original dice «cow» con pronombres masculinos; quedó «buey».
+- [ ] `Enemy/NKMLoreData#82` (revisor): «scored» parece errata de «scorched»; se tradujo como «abrasaron».
+- [ ] `Enemy/NKMLoreData#78`, `#88`, `#89`, `#106` y `#118` (revisor y corrector): frases ambiguas o poco naturales, sin regla.
+
+### Lote criaturas-002 (2026-12-22)
+
+- [ ] `Enemy/NKMLoreData#183` (delicadas, etimología, E-23): «It is said her name is where the English term "Hell" originates. [...] Brunhilde, which means "burning Hel."» → «Se dice que de su nombre proviene la palabra inglesa "Hell" ("infierno"). [...] Brunilda, que significa "Hela ardiente"». El jugador ve «Hela», y el parecido con «Hell» se nota igual; «infierno» entre paréntesis dice lo que quien juega en inglés ya sabe, con el mismo formato que los significados de `#51`. «Hela» se repite en la segunda cita, como *Hel* en el original (E-61). Alternativa: «proviene el término inglés "Hell"», sin el significado, más pegada al original, pero quien no sepa inglés pierde la relación.
+- [ ] Sin fuente en el glosario (traductor): los nombres propios de `Enemy/NKMLoreData#137`, `#139` («Lancelot» o «Lanzarote»), `#142` y `#181`, y varios nombres mitológicos de las demás fichas.
+- [ ] `Enemy/NKMLoreData#124`, `#129`, `#131`, `#143`, `#146`, `#161`, `#167`, `#176` y `#181` (revisor, corrector y editor): repeticiones o frases poco naturales, sin regla.
