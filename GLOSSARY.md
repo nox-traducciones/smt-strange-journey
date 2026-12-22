@@ -1747,3 +1747,40 @@ Solo para el rótulo de la pantalla; en un diálogo, la palabra se traduce segú
 | Armor | Armaduras | Decidido 2026-12-22 |  |
 | Accessories | Accesorios | Decidido 2026-12-22 |  |
 | Disembark | Desembarcar | Decidido 2026-12-22 |  |
+
+### Del piloto
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Shibboleth | Shibboleth | Decidido 2026-12-22 |  |
+| Horkos Buster | Antihorkos | Decidido 2026-12-22 |  |
+| Madman's Stone | Piedra del loco | Decidido 2026-12-22 |  |
+| MK Gun | pistola MK | Decidido 2026-12-22 |  |
+| Clement Bell | Campana de clemencia | Decidido 2026-12-22 |  |
+| Nuke Warhead | ojiva nuclear | Decidido 2026-12-22 |  |
+| +Control Pad | Cruceta + | Decidido 2026-12-22 |  |
+| Sidestep | paso lateral | Decidido 2026-12-22 |  |
+| Client | cliente | Decidido 2026-12-22 |  |
+| warp | teletransporte | Decidido 2026-12-22 |  |
+| amphibious assault ship | nave de asalto anfibia | Decidido 2026-12-22 |  |
+| demon chick | chica demonio | Decidido 2026-12-22 |  |
+| locked door | puerta bloqueada | Decidido 2026-12-22 |  |
+| trap floor | suelo trampa | Decidido 2026-12-22 |  |
+| silver forma | Formas plateadas | Decidido 2026-12-22 |  |
+| gold forma | Formas doradas | Decidido 2026-12-22 |  |
+| Flame rounds | balas de llamas | Decidido 2026-12-22 |  |
+| Flame shells | cartuchos de llamas | Decidido 2026-12-22 |  |
+| strikes | golpes | Decidido 2026-12-22 |  |
+| Clear Data file | archivo de juego superado | Decidido 2026-12-22 |  |
+| password | clave | Decidido 2026-12-22 |  |
+| TOP | CIMA | Decidido 2026-12-22 |  |
+| Voice of God | Voz de Dios | Decidido 2026-12-22 |  |
+| Angel of Contracts | Ángel de los Contratos | Decidido 2026-12-22 |  |
+| Queen of Heaven | Reina del Cielo | Decidido 2026-12-22 |  |
+| Four Holy Beasts | Cuatro Bestias Sagradas | Decidido 2026-12-22 |  |
+| Light Elves | elfos de la luz | Decidido 2026-12-22 |  |
+| The Shining Ones | Los Resplandecientes | Decidido 2026-12-22 |  |
+| Aello | Aelo | Decidido 2026-12-22 |  |
+| Ocypete | Ocípete | Decidido 2026-12-22 |  |
+| Celaeno | Celeno | Decidido 2026-12-22 |  |
+| nine orders of angels | nueve coros de ángeles | Decidido 2026-12-22 |  |

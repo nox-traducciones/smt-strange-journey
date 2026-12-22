@@ -18,3 +18,7 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-22** Las ocho apps eliminadas y las notas internas del inglés (*Same as above*, *For Old Visor*...) son relleno (T-6).
 - **2026-12-22** Lady trata de *usted* al jugador, siempre: lo pide *sir*. Una ficha puede apartarse del trato general cuando el inglés lo justifica (E-30).
 - **2026-12-22** Set de oro de 18 casos y método de los lotes del kit (`kit.lock.json`). Primera prueba, `oro-001`: 18 de 18.
+- **2026-12-22** Ayudas de menú en imperativo de *tú*; las opciones y botones, en infinitivo (E-64).
+- **2026-12-22** Los errores claros del original se corrigen (E-65). Corregidos: `Item/ItemInfo#42` (decía *Elec* y la habilidad es de viento) y `Enemy/NKMLoreData#16` (llamaba romana a la equivalente griega).
+- **2026-12-22** Estados alterados con mayúscula a media frase (E-66).
+- **2026-12-22** Aprobados los términos que dejó el piloto (GLOSSARY.md, «Del piloto»).
