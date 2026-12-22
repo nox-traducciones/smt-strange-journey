@@ -4,7 +4,7 @@
  "stage": "Prueba técnica",
  "version": null,
  "lines": 16456,
- "done": 5734,
+ "done": 5984,
  "sections": [
   {
    "name": "Interfaz",
@@ -33,7 +33,7 @@
   {
    "name": "Historia",
    "lines": 7672,
-   "done": 698,
+   "done": 948,
    "common": true
   },
   {
@@ -90,7 +90,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "34,8 %"
+   "note": "36,4 %"
   },
   {
    "n": 7,

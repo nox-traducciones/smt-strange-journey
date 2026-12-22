@@ -189,3 +189,12 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Event/Battle/Event/BtlEvent01#1` (traductor): no se ve si habla a uno o a varios; se usó *tú*.
 - [ ] `Event/Battle/Event/BtlEvent02#9` (revisor, T-6): parece un mensaje de desarrollo; confirmar si se ve.
 - [ ] `Event/EventMessageControlRoom/0#16`, `#18`, `#20`, `#22`, `#24`, `#27`, `#28`, `#47`, `#82` y `Event/Battle/Event/BtlEvent03#0` (revisor y corrector): matices de naturalidad o mayúsculas, sin regla.
+
+### Lote historia-003 (2026-12-22)
+
+- [ ] `Event/EventMessageControlRoom/0#237` (delicadas, juego de palabras, E-23): «git yerself down to the lab and see me toot sweet!» → «que baje al laboratorio a verme ipso flauto!». *Toot sweet* es el francés *tout de suite* («enseguida») dicho mal en broma; «ipso flauto» hace lo mismo con «ipso facto», que se usa en toda América con ese sentido, y también suena a instrumento (*toot* es un bocinazo o un toque de flauta). Riesgo: quien no conozca «ipso facto» puede leerlo como errata. Alternativa: «que baje al laboratorio a verme en menos que canta un gallo», dicho de campo muy de Irving (E-21), que se entiende siempre, pero sin la palabra deformada.
+- [ ] `Event/EventMessageControlRoom/0#104` a `#173`, `#177`, `#179`, `#301`, `#315`, `#319` y `#326` (traductor): trato de y hacia voces sin ficha; confirmar.
+- [ ] `Event/EventMessageControlRoom/0#164`, `#199`, `#290`, `#304` y `#314` (traductor y revisor): destinatario, número o género ambiguo; verlo en el juego.
+- [ ] `Event/EventMessageControlRoom/0` (traductor): sin fila en el glosario «reactor auxiliar», «reactor principal», «reactor del motor», «propulsor», dos nombres de misión y la fórmula de despedida de `#220`, `#283` y `#315`.
+- [ ] `Event/EventMessageControlRoom/0#110`, `#130`, `#176`, `#207`, `#221` y `#236` (traductor, E-42): ver en el juego qué texto insertan los códigos.
+- [ ] `Event/EventMessageControlRoom/0#135`, `#159`, `#219`, `#257`, `#294`, `#316` y `#347` (traductor, revisor y corrector): matices de naturalidad o intensidad, sin regla.
