@@ -853,13 +853,115 @@
 {"key": "Item/ItemInfo#1154", "es": "Se obtiene de {8069:0014+10} {8068:00B4+14} mediante Buscaenemigos."}
 {"key": "Item/ItemInfo#1155", "es": "Se obtiene de {8069:0014+10} {8068:00B5+14} en el sector Grus."}
 {"key": "Item/ItemInfo#1156", "es": "Se obtiene de {8069:0014+10} {8068:00B6+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1157", "es": "Se obtiene de {8069:0014+10} {8068:00B7+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1158", "es": "Se obtiene de {8069:0015+10} {8068:00BA+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1159", "es": "Se obtiene de {8069:0015+10} {8068:00BB+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1160", "es": "Se obtiene de {8069:0015+10} {8068:00BC+14} y {8068:00BD+14} en el sector Fornax."}
 {"key": "Item/ItemInfo#1161", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1162", "es": "Se obtiene de {8069:0015+10} {8068:00BE+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1163", "es": "Se obtiene de {8069:0015+10} {8068:00BF+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1164", "es": "Se obtiene de {8069:0015+10} {8068:00C0+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1165", "es": "Se obtiene de {8069:0015+10} {8068:00C1+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1166", "es": "Se obtiene de {8069:0016+10} {8068:00C4+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1167", "es": "Se obtiene de {8069:0016+10} {8068:00C5+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1168", "es": "Se obtiene de {8069:0016+10} {8068:00C6+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1169", "es": "Se obtiene de {8069:0016+10} {8068:00C8+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1170", "es": "Se obtiene de {8069:0016+10} {8068:00C9+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1171", "es": "Se obtiene de {8069:0016+10} {8068:00CA+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1172", "es": "Se obtiene de {8069:0016+10} {8068:00CB+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1173", "es": "Se obtiene de {8069:0017+10} {8068:00CE+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1174", "es": "Se obtiene de {8069:0017+10} {8068:00CF+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1175", "es": "Se obtiene de {8069:0017+10} {8068:00D0+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1176", "es": "Se obtiene de {8069:0017+10} {8068:00D2+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1177", "es": "Se obtiene de {8069:0017+10} {8068:00D1+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1178", "es": "Se obtiene de {8069:001C+10} {8068:00F8+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1179", "es": "Se obtiene de {8069:001C+10} {8068:00F9+14} en el sector Fornax."}
 {"key": "Item/ItemInfo#1180", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1181", "es": "Se obtiene de {8069:001C+10} {8068:00FB+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1182", "es": "Se obtiene de {8069:001C+10} {8068:00FC+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1183", "es": "Se obtiene de {8069:001C+10} {8068:00FD+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1184", "es": "Se obtiene de {8069:001C+10} {8068:00FE+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1185", "es": "Se obtiene de {8069:001C+10} {8068:00FF+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1186", "es": "Se obtiene de {8069:001D+10} {8068:0103+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1187", "es": "Se obtiene de {8069:001D+10} {8068:0104+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1188", "es": "Se obtiene de {8069:001D+10} {8068:0105+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1189", "es": "Se obtiene de {8069:001D+10} {8068:0106+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1190", "es": "Se obtiene de {8069:001D+10} {8068:0107+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1191", "es": "Se obtiene de {8069:001D+10} {8068:0108+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1192", "es": "Se obtiene de {8069:001D+10} {8068:0109+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1193", "es": "Se obtiene de {8069:001D+10} {8068:010A+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1194", "es": "Se obtiene de {8069:001E+10} {8068:010D+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1195", "es": "Se obtiene de {8069:001E+10} {8068:010E+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1196", "es": "Se obtiene de {8069:001E+10} {8068:010F+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1197", "es": "Se obtiene de {8069:001E+10} {8068:0110+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1198", "es": "Se obtiene de {8069:001E+10} {8068:0111+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1199", "es": "Se obtiene de {8069:001E+10} {8068:0112+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1200", "es": "Se obtiene de {8069:001E+10} {8068:0113+14} y {8068:0114+14} en el sector Bootes."}
 {"key": "Item/ItemInfo#1201", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1202", "es": "Se obtiene de {8069:001F+10} {8068:0117+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1203", "es": "Se obtiene de {8069:001F+10} {8068:0118+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1204", "es": "Se obtiene de {8069:001F+10} {8068:0119+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1205", "es": "Se obtiene de {8069:001F+10} {8068:011A+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1206", "es": "Se obtiene de {8069:001F+10} {8068:011B+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1207", "es": "Se obtiene de {8069:001F+10} {8068:011C+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1208", "es": "Se obtiene de {8069:001F+10} {8068:011D+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1209", "es": "Se obtiene de {8069:001F+10} {8068:011E+14} en el sector Antlia."}
 {"key": "Item/ItemInfo#1210", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1211", "es": "Se obtiene de {8069:0020+10} {8068:0122+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1212", "es": "Se obtiene de {8069:0020+10} {8068:0123+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1213", "es": "Se obtiene de {8069:0020+10} {8068:0124+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1214", "es": "Se obtiene de {8069:0020+10} {8068:0126+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1215", "es": "Se obtiene de {8069:0020+10} {8068:0127+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1216", "es": "Se obtiene de {8069:0020+10} {8068:012A+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1217", "es": "Se obtiene de {8069:0020+10} {8068:012B+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1218", "es": "Se obtiene de {8069:0020+10} {8068:012C+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1219", "es": "Se obtiene de {8069:0021+10} {8068:012D+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1220", "es": "Se obtiene de {8069:0021+10} {8068:012E+14} y {8068:012F+14} en el sector Eridanus."}
 {"key": "Item/ItemInfo#1221", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1222", "es": "Se obtiene de {8069:0021+10} {8068:0130+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1223", "es": "Se obtiene de {8069:0022+10} {8068:0133+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1224", "es": "Se obtiene de {8069:0022+10} {8068:0134+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1225", "es": "Se obtiene de {8069:0022+10} {8068:0135+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1226", "es": "Se obtiene de {8069:0022+10} {8068:0136+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1227", "es": "Se obtiene de {8069:0022+10} {8068:0137+14} y {8068:0138+14} en el sector Antlia."}
 {"key": "Item/ItemInfo#1228", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1229", "es": "Se obtiene de {8069:0023+10} {8068:013B+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1230", "es": "Se obtiene de {8069:0023+10} {8068:013C+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1231", "es": "Se obtiene de {8069:0024+10} {8068:013F+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1232", "es": "Se obtiene de {8069:0024+10} {8068:0140+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1233", "es": "Se obtiene de {8069:0024+10} {8068:0141+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1234", "es": "Se obtiene de {8069:0024+10} {8068:0142+14} y {8068:0143+14} en el sector Delphinus."}
 {"key": "Item/ItemInfo#1235", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1236", "es": "Se obtiene de {8069:0024+10} {8068:0144+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1237", "es": "Se obtiene de {8069:0024+10} {8068:0145+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1238", "es": "Obtienes {8001}"}
+{"key": "Item/ItemInfo#1239", "es": "Obtienes {8001}"}
+{"key": "Item/ItemInfo#1240", "es": "Se obtiene de {8069:0027+10} {8068:0159+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1241", "es": "Se obtiene de {8069:0027+10} {8068:015A+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1242", "es": "Se obtiene de {8069:0027+10} {8068:015B+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1243", "es": "Se obtiene de {8069:0027+10} {8068:015C+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1244", "es": "Se obtiene de {8069:0027+10} {8068:015D+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1246", "es": "Se obtiene de {8069:0027+10} {8068:015F+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1248", "es": "Se obtiene de {8069:0028+10} {8068:0163+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1249", "es": "Se obtiene de {8069:0028+10} {8068:0164+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1250", "es": "Se obtiene de {8069:0028+10} {8068:0165+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1251", "es": "Se obtiene de {8069:0028+10} {8068:0166+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1252", "es": "Se obtiene de {8069:0028+10} {8068:0167+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1253", "es": "Se obtiene de {8069:0029+10} {8068:016A+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1254", "es": "Se obtiene de {8069:0029+10} {8068:016B+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1255", "es": "Se obtiene de {8069:0029+10} {8068:016C+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1256", "es": "Se obtiene de {8069:0029+10} {8068:016D+14} en una misión extra."}
+{"key": "Item/ItemInfo#1257", "es": "Se obtiene de {8069:0020+10} {8068:0125+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1258", "es": "Obtienes {8001}"}
+{"key": "Item/ItemInfo#1259", "es": "Obtienes {8001}"}
+{"key": "Item/ItemInfo#1261", "es": "Se obtiene de Kishin {8068:00F5+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1262", "es": "Se obtiene de Kishin {8068:00F0+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1263", "es": "Se obtiene de Genma {8068:0086+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1264", "es": "Se obtiene de Genma {8068:0083+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1265", "es": "Se obtiene de Genma {8068:0084+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1266", "es": "Se obtiene de Genma {8068:0081+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1267", "es": "Se obtiene de Genma {8068:0080+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1268", "es": "Se obtiene de Aviar {8068:0014+14} mediante Buscaenemigos."}
 {"key": "Item/ItemInfo#1269", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1270", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1271", "es": "Sin descripción"}
@@ -880,8 +982,124 @@
 {"key": "Item/ItemInfo#1286", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1287", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1288", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1289", "es": "Célula de demonio 220"}
+{"key": "Item/ItemInfo#1290", "es": "Motor eléctrico de alta potencia que arranca el reactor del propulsor. Es toroidal."}
+{"key": "Item/ItemInfo#1291", "es": "Un objeto en el que se detectó una energía peculiar. Tiene estructura y brillo inusuales."}
+{"key": "Item/ItemInfo#1292", "es": "Estructura de información cuántica obtenida en el sector Antlia."}
+{"key": "Item/ItemInfo#1293", "es": "Libera una baliza y analiza sus señales para hacer estudios topográficos."}
+{"key": "Item/ItemInfo#1294", "es": "Campana de sonido inquietante con forma de copa de vino. Entregada por Mitra."}
+{"key": "Item/ItemInfo#1295", "es": "Estructura de información cuántica obtenida en el sector Bootes."}
+{"key": "Item/ItemInfo#1296", "es": "Cristal con forma de punta de lanza. Entregado por el ángel Mastema."}
+{"key": "Item/ItemInfo#1297", "es": "Cañón de plasma desarrollado para derrotar a Horkos, que se fusionó con la Elve."}
+{"key": "Item/ItemInfo#1298", "es": "Permite comunicarse a través de anomalías espaciotemporales. Funciona con gravitones."}
+{"key": "Item/ItemInfo#1299", "es": "Vestigio que dejó Horkos.{8001}Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1300", "es": "Estructura de información cuántica obtenida en el sector Carina."}
+{"key": "Item/ItemInfo#1301", "es": "Cristal nacido de experimentos con humanos. Hallado en un palacio del sector Bootes."}
+{"key": "Item/ItemInfo#1302", "es": "Tratamiento contra el parásito de Delphinus, adaptado de un aparato de lavado cerebral."}
+{"key": "Item/ItemInfo#1303", "es": "Estructura de información cuántica obtenida en el sector Delphinus."}
+{"key": "Item/ItemInfo#1304", "es": "Un sólido sin peso, obtenido de Uróboros. No está claro para qué sirve."}
+{"key": "Item/ItemInfo#1305", "es": "Materia exótica obtenida en Eridanus, creada al desnaturalizar el sólido sin forma."}
+{"key": "Item/ItemInfo#1306", "es": "Materia exótica obtenida en Fornax, hallada tras derrotar a Tiamat."}
+{"key": "Item/ItemInfo#1307", "es": "Trozo de demonio entregado por Jimenez. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1308", "es": "Materia exótica obtenida en Grus, hallada tras derrotar a Maya."}
+{"key": "Item/ItemInfo#1309", "es": "Sustancia que contiene una energía muy destructiva. Hallada en el sector Antlia."}
+{"key": "Item/ItemInfo#1310", "es": "Sustancia que contiene una energía muy destructiva. Hallada en el sector Bootes."}
+{"key": "Item/ItemInfo#1311", "es": "Sustancia que contiene una energía muy destructiva. Hallada en el sector Carina."}
+{"key": "Item/ItemInfo#1312", "es": "Sustancia que contiene una energía muy destructiva. Hallada en el sector Delphinus."}
+{"key": "Item/ItemInfo#1313", "es": "Reserva"}
+{"key": "Item/ItemInfo#1314", "es": "Reserva"}
+{"key": "Item/ItemInfo#1315", "es": "Reserva"}
+{"key": "Item/ItemInfo#1316", "es": "Reserva"}
+{"key": "Item/ItemInfo#1317", "es": "Reserva"}
+{"key": "Item/ItemInfo#1318", "es": "Reserva"}
+{"key": "Item/ItemInfo#1319", "es": "Reserva"}
+{"key": "Item/ItemInfo#1320", "es": "Ojiva nuclear cargada en la Gigantic. Recuperada en el sector Bootes."}
+{"key": "Item/ItemInfo#1321", "es": "Materia exótica obtenida de Mem Aleph en Horologium."}
+{"key": "Item/ItemInfo#1322", "es": "Terminal de la Blue Jet que guarda información de Verne, su unidad de mando."}
+{"key": "Item/ItemInfo#1323", "es": "Clave anotada para abrir la puerta de seguridad del Cuartel de Jack."}
 {"key": "Item/ItemInfo#1324", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1325", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1326", "es": "Cristal en forma de cruz con superficie como de espejo. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1327", "es": "Espejo con forma de sol. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1328", "es": "Espejo antiguo con forma de luna y el zodiaco alrededor. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1329", "es": "Espejo astrológico con constelaciones. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1330", "es": "Espejo misterioso que graba todo lo que ha mostrado. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1331", "es": "Sellada con el poder de criaturas de otro mundo. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1332", "es": "Material que conecta espacios dispares. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1333", "es": "Adorno de seis lados con un poder misterioso. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1334", "es": "Magatama que despeja el camino.{8001}Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1335", "es": "Magatama que garantiza el paso. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1336", "es": "Magatama que ayuda a ver el verdadero camino. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1337", "es": "Magatama de Misakigami que muestra el camino a seguir. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1338", "es": "Magatama que brinda la guía de un dios del sol. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1339", "es": "Piedra que emite una luz tenue.{8001}Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1340", "es": "Libera una luz deslumbrante que ahuyenta la oscuridad. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1341", "es": "Piedra que prevé la oscuridad al asimilarse a ella. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1342", "es": "Piedra negra, perfectamente cúbica.{8001}Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1343", "es": "Trozo plumoso de rockbridgeíta.{8001}Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1344", "es": "Le da nombre el refrán \"Quien lo encuentra se lo queda\". Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1345", "es": "Piedra con el poder de sanar lo retorcido. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1346", "es": "Piedra con forma de campana que huele a cítricos. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1347", "es": "Cuerno que promete una cosecha abundante. Sirve para {8003:0003}mejorar la app principal{8003:0001}."}
+{"key": "Item/ItemInfo#1348", "es": "Objeto importante 59"}
+{"key": "Item/ItemInfo#1349", "es": "Misteriosa granada del inframundo. Parece que sabe a humano."}
+{"key": "Item/ItemInfo#1350", "es": "Prueba del juramento de Cú Chulainn. Lo único que tiene escrito es \"{8003:0003}Trust{8003:0001}\"."}
+{"key": "Item/ItemInfo#1351", "es": "Impresiones del sector Antlia registradas por una unidad de investigación caída."}
+{"key": "Item/ItemInfo#1352", "es": "Impresiones del sector Bootes registradas por una unidad de investigación caída."}
+{"key": "Item/ItemInfo#1353", "es": "Impresiones del sector Carina registradas por una unidad de investigación caída."}
+{"key": "Item/ItemInfo#1354", "es": "Impresiones del sector Delphinus registradas por una unidad de investigación caída."}
+{"key": "Item/ItemInfo#1355", "es": "Impresiones del sector Eridanus registradas por una unidad de investigación caída."}
+{"key": "Item/ItemInfo#1356", "es": "Impresiones del sector Fornax registradas por una unidad de investigación caída."}
+{"key": "Item/ItemInfo#1357", "es": "Impresiones del sector Grus registradas por una unidad de investigación caída."}
+{"key": "Item/ItemInfo#1358", "es": "Impresiones del sector Horologium registradas por una unidad de investigación caída."}
+{"key": "Item/ItemInfo#1359", "es": "Bolsa que Sandman guardaba de repuesto. Parece que contiene arena..."}
+{"key": "Item/ItemInfo#1360", "es": "Caja de madera pequeña y vieja, de Koppa Tengu. Se oye un roce al agitarla."}
+{"key": "Item/ItemInfo#1361", "es": "Disculpa de Karasu Tengu a Koppa Tengu, en una escritura que solo conocen los tengu."}
+{"key": "Item/ItemInfo#1362", "es": "Pluma de Zhen fresca e intacta. Manipular con cuidado por su veneno mortal."}
+{"key": "Item/ItemInfo#1363", "es": "Fragmento del espejo que Barong lleva colgado en el cuerpo. Su brillo es perfecto."}
+{"key": "Item/ItemInfo#1364", "es": "La punta afilada de una de las largas uñas de Rangda. Tiene un espantoso lustre negro."}
+{"key": "Item/ItemInfo#1365", "es": "Tornillo del cuerpo de Fafnir. No parece distinto de un tornillo común..."}
+{"key": "Item/ItemInfo#1366", "es": "Escama del cuerpo de Fafnir. No parece distinta de una plancha de acero común..."}
+{"key": "Item/ItemInfo#1367", "es": "Circuito del cuerpo de Fafnir. No parece distinto de un circuito común..."}
+{"key": "Item/ItemInfo#1368", "es": "Vol. 1 de la obra de Tot. Usa una escritura antigua que no puedes leer."}
+{"key": "Item/ItemInfo#1369", "es": "Vol. 2 de la obra de Tot. Usa una escritura antigua que no puedes leer."}
+{"key": "Item/ItemInfo#1370", "es": "Vol. 3 de la obra de Tot. Usa una escritura antigua que no puedes leer."}
+{"key": "Item/ItemInfo#1371", "es": "Vol. 4 de la obra de Tot. Usa una escritura antigua que no puedes leer."}
+{"key": "Item/ItemInfo#1372", "es": "Una mitad del vol. 5 de la obra de Tot. Está partido limpiamente por el centro del lomo."}
+{"key": "Item/ItemInfo#1373", "es": "Una mitad del vol. 5 de la obra de Tot. Está partido limpiamente por el centro del lomo."}
+{"key": "Item/ItemInfo#1374", "es": "Vol. 5 de la obra de Tot. Usa una escritura antigua que no puedes leer."}
+{"key": "Item/ItemInfo#1375", "es": "El mensaje que tiene escrito dice:{8001}{8003:0003}ELELOHIMELOHOELOHIMSEBAOTH-AMEN{8003:0001}"}
+{"key": "Item/ItemInfo#1376", "es": "Página de los libros que escribió Tot. Lo único legible es \"{8003:0003}DNESTH{8003:0001}\"."}
+{"key": "Item/ItemInfo#1377", "es": "Página de los libros que escribió Tot. Lo único legible es \"{8003:0003}TUESWE{8003:0001}\"."}
+{"key": "Item/ItemInfo#1378", "es": "Página de los libros que escribió Tot. Lo único legible es \"{8003:0003}URSFRIS{8003:0001}\"."}
+{"key": "Item/ItemInfo#1379", "es": "Página de los libros que escribió Tot. Lo único legible es \"{8003:0003}ATURDAY{8003:0001}\"."}
+{"key": "Item/ItemInfo#1380", "es": "Página de los libros que escribió Tot. Lo único legible es \"{8003:0003}SUNMON{8003:0001}\"."}
+{"key": "Item/ItemInfo#1381", "es": "Este objeto importante dejó de ser necesario"}
+{"key": "Item/ItemInfo#1382", "es": "Este objeto importante dejó de ser necesario"}
+{"key": "Item/ItemInfo#1383", "es": "El código de acceso es:{8001}{8003:0003}1+19×21+41×39+1{8003:0001}"}
+{"key": "Item/ItemInfo#1384", "es": "Espejo que prestó Futotama. Se dice que puede reflejar naturalezas divinas."}
+{"key": "Item/ItemInfo#1385", "es": "Objeto importante 96"}
+{"key": "Item/ItemInfo#1386", "es": "Masa de hidrógeno utilizable como energía, pedida por el escuadrón de Jack."}
+{"key": "Item/ItemInfo#1387", "es": "Molécula especial de hielo, pedida por el escuadrón de Jack."}
+{"key": "Item/ItemInfo#1388", "es": "Metal que no suele hallarse en la Tierra, pedido por el escuadrón de Jack."}
+{"key": "Item/ItemInfo#1389", "es": "Piedra de las hadas. Su aroma da sueño. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1390", "es": "Piedra de las hadas con un olor dulce. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1391", "es": "Piedra de las hadas con un aroma refrescante. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1392", "es": "Separador que te dio un demonio Caído. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1393", "es": "Arpa obtenida del hada Lorelei. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1394", "es": "Hoja de papel recibida de un Heraldo. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1395", "es": "Piedra transparente que afecta el espacio-tiempo. Dentro hay un punto de luz como una estrella."}
+{"key": "Item/ItemInfo#1396", "es": "Contador de madera recibido de un Kishin. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1397", "es": "Bola que un demonio Críptido había escondido.{8001}Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1398", "es": "Piedra de mal agüero que puede ser presagio de muerte. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1399", "es": "Escritura sagrada vieja y amarillenta.{8001}Sirve para {8003:0003}producir una subapp{8003:0001}."}
 {"key": "Item/ItemInfo#1400", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1401", "es": "Cuerno obtenido de Morax.{8001}Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1402", "es": "Trozo de piedra de un muro exterior, obtenido de Mitra. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1403", "es": "Ácido estomacal obtenido de Horkos.{8001}Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1404", "es": "Hueso obtenido de Asura.{8001}Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1405", "es": "Botella de Klein obtenida de Uróboros. Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1406", "es": "Trozo de sal obtenido de Tiamat.{8001}Sirve para {8003:0003}producir una subapp{8003:0001}."}
+{"key": "Item/ItemInfo#1407", "es": "Licor dulce obtenido de Maya.{8001}Sirve para {8003:0003}producir una subapp{8003:0001}."}
 {"key": "Item/ItemInfo#1408", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1409", "es": "Sin descripción"}
