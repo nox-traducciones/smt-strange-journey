@@ -2,25 +2,43 @@
 
 Lo que el juego necesita para que el texto no se rompa. Cada regla tiene un número para citarla, y la mayoría la controla `loc.py check` (el chequeo va entre paréntesis). Salen de cómo está hecho el juego, del adaptador y de la sección 8 del encargo: una traducción nunca puede romper el archivo.
 
-Plantilla del kit: los números quedan; lo de cada regla se completa con lo que muestre la prueba técnica de este juego (PLAN, fase 1). Lo que no aplique se borra.
-
 ## Códigos y saltos
 
-- **T-1** Los códigos (variables, etiquetas, colores, nombres insertados) quedan intactos y en el mismo orden que en el original. Los reconoce la lista `codes` de `loc.json`. (`codigos`)
-  - Completar: qué hace cada código de este juego.
-- **T-2** Saltos de línea: los fijos (`fixed_break` en `loc.json`) van exactamente donde están en el original, ni más ni menos. Los demás, si el adaptador parte los renglones, los pone el adaptador. (`saltos`)
+- **T-1** Los códigos `{80XX}` quedan intactos y en el mismo orden que en el original. (`codigos`)
+  - `{801E:ID}` y `{801F:ID}`: quién habla. El nombre sale de otra tabla y va fuera de la caja; en el lote llega como `speaker`. `{801F}{8006}` es el demonio de la negociación.
+  - `{8003:N}`: color. `{8003:0003}` resalta y `{8003:0001}` vuelve al normal: el resaltado va sobre las mismas palabras que en el original.
+  - `{8005}`: delante de cada opción que elige el jugador.
+  - `{8065:0003+15}`, `{8066:ID+14}`, `{8068:ID+14}`, `{8067:ID+14}`, `{806C:N+6}` y parecidos: el juego escribe ahí un nombre, un objeto o un número. El `+14` es el hueco que ocupa y no se cambia. Van sin artículo ni participios con género (E-42).
+  - `{8098}`: el signo que abre los mensajes del sistema. `{8004:N}`: pausa.
+- **T-2** Saltos. El lote trae el texto en **forma de lectura**: sin los saltos que solo servían para que el párrafo cupiera.
+  - `{8001}` es un salto fijo (opciones, títulos, renglones en blanco) y `{8002}` abre una página. Van exactamente donde están en el original, ni más ni menos. (`saltos`)
+  - Los demás saltos los pone el adaptador, y en los diálogos también las páginas que hagan falta.
 
 ## Espacio
 
-- **T-3** La caja: ningún renglón puede pasar del ancho que permite el juego. Si el límite medido es el del original y no el de la pantalla, el aviso no obliga a recortar: se permiten abreviaturas reconocibles, pero nunca se quitan palabras ni se acorta de forma que se pierda el sentido. Si la forma completa no cabe, va completa y con su aviso, y se revisa en el juego. [IVA] (chequeo del proyecto, en `hooks`)
-- **T-4** Los textos con largo máximo en bytes (`max` en el lote) no pueden pasarlo: es un límite duro. Completar: cuántos bytes ocupa cada letra en este juego. (`bytes`)
+- **T-3** La caja: ningún renglón puede pasar del ancho que permite el juego. (`ancho`, `renglones`)
+  - **Diálogos** (eventos y negociaciones): 3 renglones de unos 195 píxeles por página. Si la traducción es más larga, el sobrante sigue en otra página; no hace falta acortarla. Las opciones no se parten en páginas.
+  - **Lo demás:** el ancho y los renglones más grandes del inglés en el mismo bloque. Es el límite del inglés, no el de la pantalla, así que el aviso no obliga a recortar: se permiten abreviaturas reconocibles, pero nunca se quitan palabras ni se acorta de forma que se pierda el sentido. Si la forma completa no cabe, va completa y con su aviso, y se revisa en el juego. [IVA]
+- **T-4** Sin uso: los mensajes no tienen un largo máximo en bytes conocido.
 
 ## Caracteres
 
-- **T-5** Solo se usan caracteres que tiene la fuente del juego. Completar: si la fuente tiene las letras españolas (á é í ó ú ü ñ, sus mayúsculas, ¿ ¡) o hay que agregarlas, y qué comillas y apóstrofo tiene. (`caracteres`)
+- **T-5** Solo se usan caracteres que tiene la fuente del juego ([tools/letters.py](tools/letters.py)). (`caracteres`)
+  - Las fuentes principales ya traen á é í ó ú ü ñ, sus mayúsculas, ¿ y ¡.
+  - Comillas y apóstrofo: los rectos `"` y `'`, que son los que usa el inglés. Puntos suspensivos: tres puntos.
+  - No están la raya `—` ni el guion medio `–`.
+  - `Font6x7_00`, la más chica, no tiene letras acentuadas: en su lugar saldría un `0`. Falta ver en el juego dónde se usa.
 
 ## Qué se traduce
 
-- **T-6** Lo que no se traduce ni cuenta (restos sin localizar, textos de prueba) va en `excluded` de `loc.json`. Completar: qué es en este juego.
-- **T-7** Solo se traducen los textos que ve el jugador. Los nombres internos (archivos, etiquetas) no se exportan y no se tocan.
+- **T-6** No se traducen ni se exportan (`SKIP` en [tools/adapter.py](tools/adapter.py)): las contraseñas de `Camp/PswdData`, que el juego compara; `Item/BtlItemInfo` e `Item/itemIllInfo`, restos en japonés; las teclas del teclado; y los créditos, que usan otra fuente.
+- **T-7** Solo se traducen los textos que ve el jugador. Los nombres internos (archivos, etiquetas de las tablas) no se exportan y no se tocan.
 - **T-8** Toda línea del lote se traduce completa: ninguna queda vacía, igual al original ni con frases del original (o de la versión de apoyo) mezcladas. (`vacia`, `sin_traducir`, `ingles_mezclado`, `japones_mezclado`)
+
+## Cómo está hecho el juego
+
+- **Mensajes:** en `Data/**/*.mbb`, `Data/Event/EventMessage*.bin`, `Data/Item/*.cmp` y `Data/Event/Common/0[01]_*.cmp`. El formato está descrito en [tools/mtbl.py](tools/mtbl.py).
+- **Letras:** un byte por letra, que es su posición en la fuente más uno. El juego amplía cada byte a 16 bits sin signo, así que las letras altas no se confunden con los códigos `80XX`.
+- **Ancho:** la letra avanza el ancho de la celda menos sus dos márgenes, guardados en el ejecutable ([tools/font.py](tools/font.py)).
+- **ROM:** quedan unos 3,6 MB libres al final. Un archivo que crece y no cabe en su lugar se mueve ahí.
+- **Imágenes:** hay texto dibujado en `Data/Tex`; falta revisarlo.
