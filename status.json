@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-22",
- "status": "preparation",
+ "status": "translation",
  "stage": "Prueba técnica",
  "version": null,
  "lines": 16456,
- "done": 0,
+ "done": 55,
  "sections": [
   {
    "name": "Interfaz",
@@ -33,7 +33,7 @@
   {
    "name": "Historia",
    "lines": 7672,
-   "done": 0,
+   "done": 55,
    "common": true
   },
   {
@@ -89,8 +89,8 @@
   {
    "n": 6,
    "name": "Traducción",
-   "state": "pending",
-   "note": null
+   "state": "in_progress",
+   "note": "0,3 %"
   },
   {
    "n": 7,

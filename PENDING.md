@@ -26,3 +26,8 @@ Se deciden al ver la pantalla.
 - [ ] Fichas de las voces: las risas, los vocativos y las fórmulas marcadas «propuesta» → confirmarlas con el piloto.
 
 ## De los lotes
+
+- [ ] `Event/EventMessageOpening/0#21`, `#23` (traductor, trato): ninguna ficha dice cómo le habla a Gore su interlocutor del Proyecto Conjunto → quedó *usted*.
+- [ ] `Event/EventMessageOpening/0#35`, `#36`, `#38` (traductor, término): *amphibious assault ship* → «nave de asalto anfibia»; fijarlo en el glosario.
+- [ ] `Event/EventMessageOpening/0#44` (traductor, género): el protagonista quedó en masculino, como lo nombra el original; no tiene ficha.
+- [ ] `Event/EventMessageOpening/0#24` (corrector, sentido): «los servicios» puede sonar ambiguo → confirmar si son las fuerzas armadas.
