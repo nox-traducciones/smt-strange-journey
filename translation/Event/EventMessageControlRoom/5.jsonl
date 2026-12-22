@@ -44,5 +44,10 @@
 {"key": "Event/EventMessageControlRoom/5#49", "es": "{801E:02B7}Además, parece que {8003:0003}no puedes fusionar algunos demonios hasta cumplir ciertas condiciones{8003:0001}.{8001}{8002}¿Será que el análisis de datos de la Demonica no está a la altura? ¿Habrá algún sello sobrenatural? La verdad es que no lo sabemos.{8001}{8002}"}
 {"key": "Event/EventMessageControlRoom/5#50", "es": "{801E:0000}{8003:0003}Ciertos demonios, incluidos los jefes, tienen limitaciones que te impiden fusionarlos.{8001}{8002}{8003:0003}Hasta que se levante la limitación, el demonio no aparecerá en la lista, aunque de otro modo podrías fusionarlo.{8001}{8002}{8003:0003}No olvides revisar la lista cuando se levante una limitación. Puede que el demonio ya esté disponible para fusionar.{8001}{8002}"}
 {"key": "Event/EventMessageControlRoom/5#51", "es": "{801E:02B7}Demonios que no se pueden fusionar con los procedimientos estándar... No son demonios normales, eso es seguro.{8001}{8002}Tengo ganas de ver qué clase de demonios nos esperan allá afuera.{8001}{8002}"}
+{"key": "Event/EventMessageControlRoom/5#52", "es": "{801E:026C}Agh... Ooh...{8001}{8002}"}
+{"key": "Event/EventMessageControlRoom/5#53", "es": "{801E:026C}¿Dónde... estamos...?{8001}{8002}"}
+{"key": "Event/EventMessageControlRoom/5#54", "es": "{801E:028C}¡{8066:025C+14}! ¡{8066:025C+14}! ¡Necesitamos un informe de situación...!{8001}{8002}Maldita sea, ¡¿por qué no responde?! ¡¿Qué está pasando?!{8001}{8002}"}
+{"key": "Event/EventMessageControlRoom/5#55", "es": "{801E:028F}¡¿Logramos salir?!{8001}{8002}¡¿Esta es la Tierra?! ¡¿O estamos en los confines del espacio y el tiempo?!{8001}{8002}"}
+{"key": "Event/EventMessageControlRoom/5#56", "es": "{801E:028D}¡La Red Sprite hizo un aterrizaje forzoso!{8001}{8002}Monitoreo, ¡pongan en marcha las cámaras!{8001}{8002}"}
 {"key": "Event/EventMessageControlRoom/5#62", "es": "{801E:0000}{8003:0002}{8098} La pantalla pasó a mostrar el mundo exterior.{8001}{8002}"}
 {"key": "Event/EventMessageControlRoom/5#161", "es": "{801E:0281}¡Buga! ¡Boo!{8001}{8002}"}
