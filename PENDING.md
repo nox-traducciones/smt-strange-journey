@@ -8,4 +8,7 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 Se deciden al ver la pantalla.
 
+- [ ] Fuente chica (`Font6x7_00`): en la ROM de prueba, anotar dónde sale un `0` en lugar de una letra con tilde.
+- [ ] Imágenes con texto (`Data/Tex`): ver cuáles se muestran y decidir si se traducen.
+
 ## De los lotes

@@ -8,7 +8,61 @@
   "sections": [
     {
       "name": "Interfaz",
-      "prefixes": []
+      "prefixes": [
+        "Battle/BattleMess",
+        "Battle/CommandMenu/",
+        "Camp/CampHelpStr",
+        "Camp/CampStrData",
+        "Camp/StatusStrData",
+        "Cave/",
+        "ClearDataSave/",
+        "Dungeon/ActWndMess",
+        "Keyboard/",
+        "Record/",
+        "SaveLoad/"
+      ]
+    },
+    {
+      "name": "Objetos y equipo",
+      "prefixes": [
+        "Item/",
+        "Skill/",
+        "Camp/Unite/"
+      ]
+    },
+    {
+      "name": "Criaturas",
+      "prefixes": [
+        "Enemy/NKM"
+      ]
+    },
+    {
+      "name": "Lugares",
+      "prefixes": [
+        "Dungeon/AreaNameData",
+        "Dungeon/FloorNameData"
+      ]
+    },
+    {
+      "name": "Secundarias",
+      "prefixes": [
+        "Event/Mission/",
+        "Event/EventMessageMission"
+      ]
+    },
+    {
+      "name": "Historia",
+      "prefixes": [
+        "Event/",
+        "Battle/Event/"
+      ]
+    },
+    {
+      "name": "Negociaciones",
+      "prefixes": [
+        "Enemy/Talk/",
+        "Enemy/EGrow"
+      ]
     }
   ],
   "excluded": [],
@@ -16,9 +70,9 @@
     "\\{[^{}]*\\}",
     "%[-+0-9.]*[sdifxXu]"
   ],
-  "fixed_break": null,
+  "fixed_break": "{8001}",
   "encoding": "utf-8",
   "spanish_checks": true,
-  "hooks": null,
+  "hooks": "tools/hooks.py",
   "support": null
 }

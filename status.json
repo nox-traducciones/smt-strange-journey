@@ -1,0 +1,109 @@
+{
+ "updated": "2026-12-22",
+ "status": "preparation",
+ "stage": "Prueba técnica",
+ "version": null,
+ "lines": 19165,
+ "done": 0,
+ "sections": [
+  {
+   "name": "Interfaz",
+   "lines": 754,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Objetos y equipo",
+   "lines": 4199,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Criaturas",
+   "lines": 933,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Lugares",
+   "lines": 69,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Historia",
+   "lines": 7885,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Secundarias",
+   "lines": 435,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Negociaciones",
+   "lines": 4890,
+   "done": 0,
+   "common": false
+  }
+ ],
+ "phases": [
+  {
+   "n": 0,
+   "name": "Decisiones",
+   "state": "done",
+   "note": null
+  },
+  {
+   "n": 1,
+   "name": "Prueba técnica",
+   "state": "in_progress",
+   "note": null
+  },
+  {
+   "n": 2,
+   "name": "Inventario y costo",
+   "state": "pending",
+   "note": "19.165 líneas"
+  },
+  {
+   "n": 3,
+   "name": "Glosario y fichas",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 4,
+   "name": "Set de oro",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 5,
+   "name": "Piloto",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 6,
+   "name": "Traducción",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 7,
+   "name": "Prueba en el juego",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 8,
+   "name": "Entrega",
+   "state": "pending",
+   "note": null
+  }
+ ],
+ "changes": []
+}
