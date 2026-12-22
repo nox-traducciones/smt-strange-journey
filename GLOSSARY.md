@@ -550,19 +550,12 @@ Por sección. *Oficial* (G-1), con el nombre de la fuente, o *decidido* por el u
 | Almighty | Todopoderoso | SMT V (elemento) |  |
 | Mute | Mudez | Nocturne HD (*Cures Mute* ⇒ *Cura Mudez*) y RAIDOU (estado) | En minúscula, *mudez*. En IVA se decidió «Silencio», pero G-1 pone antes a Nocturne. |
 | KO | K.O. | glosario de IVA | Estado. |
-| all foes | todos los enemigos | SMT V (objetivo) |  |
-| all allies | todos los aliados | SMT V (objetivo) |  |
-| random foes | enemigos al azar | SMT V (objetivo) |  |
-| single foe | 1 enemigo | SMT V (objetivo: *1 foe*) | En las frases de los objetos: «a un enemigo». |
-| single ally | 1 aliado | SMT V (objetivo: *1 ally*) | En las frases de los objetos: «a un aliado». |
 | Expel | Expulsión | Decidido 2026-12-22 |  |
 | Paralyze | Parálisis | Decidido 2026-12-22 |  |
 | Strain | Fatiga | Decidido 2026-12-22 |  |
 | all but KO | todos menos K.O. | Decidido 2026-12-22 |  |
 | sleep, fear | sueño, miedo | Decidido 2026-12-22 |  |
 | all but bomb, strain, KO | todos menos bomba, fatiga y K.O. | Decidido 2026-12-22 |  |
-| single Demonica | 1 Demonica | Decidido 2026-12-22 |  |
-| all Demonicas | todas las Demonicas | Decidido 2026-12-22 |  |
 | Bonus Skill: none | Habilidad extra: ninguna | Decidido 2026-12-22 |  |
 | Bonus Skill | Habilidad extra | Decidido 2026-12-22 |  |
 
@@ -1612,12 +1605,11 @@ También son palabras corrientes, así que no se fijan: `loc.py` no lee esta tab
 | Law | Orden | SMT V (alineamiento) | Estados y elementos. |
 | Chaos | Caos | SMT V (alineamiento) | Estados y elementos. |
 | none | ninguno | SMT V (*None* ⇒ *Ninguno*) | Lista de estados; en el diálogo es palabra común. |
-| self | uno mismo | SMT V (objetivo) | Solo como objetivo de una habilidad. |
 | all | todos | SMT V (*All* ⇒ *Todos*) | Lista de estados y objetivo; en el diálogo es palabra común. |
-| Shock | Descarga | Nocturne HD (habilidad) | Habilidade. Habilidad de electricidad. |
-| Charge | Carga | SMT V (habilidad) | Habilidade. |
-| Concentrate | Concentrar | SMT V (habilidad) | Habilidade. |
-| Breath | Aliento | RAIDOU (habilidad) | Habilidade. Habilidad. |
+| Shock | Descarga | Nocturne HD (habilidad) | Habilidad de electricidad. |
+| Charge | Carga | SMT V (habilidad) | Habilidad. |
+| Concentrate | Concentrar | SMT V (habilidad) | Habilidad. |
+| Breath | Aliento | RAIDOU (habilidad) | Habilidad. |
 | Counter | Contrataque | SMT V (habilidad) | SMT V, con una sola *a*. Solo la habilidad y *Counter Ring*; la carta de un minijuego se traduce aparte. |
 | Attack | Atacar | SMT V (etiqueta) | Comando. Como estadística, *Ataque*. |
 | Medicine | Medicina | SMT V (objeto) | Objetos y equipo. Consumible. |
@@ -1625,13 +1617,13 @@ También son palabras corrientes, así que no se fijan: `loc.py` no lee esta tab
 | Fear | Miedo | Decidido 2026-12-22 | Estados y elementos. |
 | Bomb | Bomba | Decidido 2026-12-22 | Estados y elementos. |
 | Fly | Mosca | Decidido 2026-12-22 | Estados y elementos. |
-| Ambush | Emboscada | Decidido 2026-12-22 | Habilidade. |
-| Judgement | Juicio | Decidido 2026-12-22 | Habilidade. |
-| Darkness | Oscuridad | Decidido 2026-12-22 | Habilidade. |
-| Requiem | Réquiem | Decidido 2026-12-22 | Habilidade. |
-| MA | MA | Decidido 2026-12-22 | Habilidade. |
-| Salvation | Salvación | Decidido 2026-12-22 | Habilidade. |
-| Blight | Plaga | Decidido 2026-12-22 | Habilidade. La oficial, «Luz penetrante», no encaja: aquí envenena. |
+| Ambush | Emboscada | Decidido 2026-12-22 | Habilidad. |
+| Judgement | Juicio | Decidido 2026-12-22 | Habilidad. |
+| Darkness | Oscuridad | Decidido 2026-12-22 | Habilidad. |
+| Requiem | Réquiem | Decidido 2026-12-22 | Habilidad. |
+| MA | MA | Decidido 2026-12-22 | Habilidad. |
+| Salvation | Salvación | Decidido 2026-12-22 | Habilidad. |
+| Blight | Plaga | Decidido 2026-12-22 | Habilidad. La oficial, «Luz penetrante», no encaja: aquí envenena. |
 | Sacrifice | Sacrificio | Decidido 2026-12-22 | Objetos y equipo. |
 | Medic | Equipo médico | Decidido 2026-12-22 | Objetos y equipo. |
 | Presenter | Obsequiador | Decidido 2026-12-22 | Objetos y equipo. |
@@ -1644,6 +1636,14 @@ Solo para el rótulo de la pantalla; en un diálogo, la palabra se traduce segú
 
 | Rótulo | Español | Fuente | Nota |
 |---|---|---|---|
+| all foes | todos los enemigos | SMT V (objetivo) |  |
+| all allies | todos los aliados | SMT V (objetivo) |  |
+| random foes | enemigos al azar | SMT V (objetivo) |  |
+| single foe | 1 enemigo | SMT V (objetivo: *1 foe*) | En las frases de los objetos: «a un enemigo». |
+| single ally | 1 aliado | SMT V (objetivo: *1 ally*) | En las frases de los objetos: «a un aliado». |
+| single Demonica | 1 Demonica | Decidido 2026-12-22 |  |
+| all Demonicas | todas las Demonicas | Decidido 2026-12-22 |  |
+| self | uno mismo | SMT V (objetivo) | Solo como objetivo de una habilidad. |
 | Talk | Hablar | SMT V (etiqueta) |  |
 | Retreat | Huir | Nocturne HD (comando) |  |
 | Sword | Espada | RAIDOU (menú) | Comando de combate. |
