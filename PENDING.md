@@ -123,3 +123,17 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Item/ItemInfo#1376` a `#1380` (delicadas, acertijo, E-23, T-6): «DNESTH», «TUESWE», «URSFRIS», «ATURDAY», «SUNMON» → iguales. Contesta la duda de «Del glosario y las fichas»: sí, el jugador escribe la respuesta. Los cinco trozos juntos son una contraseña de `Camp/PswdData` (mensaje 4), así que pasarlos al español solo aquí deja el acertijo sin solución. Además, los nombres de las páginas (dioses y la Luna) son los que dan nombre a los días en inglés, no en español. Alternativa: «ERCJU», «MARTMI», «EVVIERS», «ABADO», «DOMLUN», con los días en español; obliga a cambiar también la contraseña del juego (y T-6), a probarla en la ROM, y las guías en inglés dejarían de servir.
 
 - **Contraseñas en lotes futuros (T-6):** el texto resaltado de `Event/EventMessageDungeonGimmic03/1#127` y `#128`, y «Tutorial» en `Event/Mission/MissionLog#73`, coinciden con `Data/Camp/PswdData.mbb`; al traducirlos, se dejan en inglés.
+
+- [ ] `objetos-y-equipo-004` (T-3): quedan 11 avisos de renglones (`Item/ItemInfo#1395` y 10 nombres de `Item/ItemName`) → revisar en el juego.
+- [ ] `Item/ItemInfo#1238` (traductor, E-42): «Obtienes {8001}», sin dos puntos; el original no trae objeto → ver en el juego.
+- [ ] `Item/ItemInfo#1289`, `#1313`, `#1348`, `#1381` y `#1385` (traductor, T-6): parecen relleno → confirmar si se ven.
+- [ ] Sin fuente en el glosario (traductor, `objetos-y-equipo-004`): «magatama», sin artículo en `#1334` a `#1338`; «rockbridgeíta» en `#1343`; «Célula de demonio» en `#1289`.
+- [ ] `Item/ItemInfo#1396` (revisor y corrector): «Contador de madera» puede leerse como un medidor; el objeto se llama «Ábaco» en el glosario.
+
+### Lote objetos-y-equipo-005 (2026-12-22)
+
+- [ ] `Item/ItemName` (T-3): 24 nombres ocupan 2 renglones y `#207` se pasa de ancho (la lista, en `checks.jsonl` del lote) → revisar en el juego.
+- [ ] `Item/ItemName#79` (revisor): «Alerta cercana» se lee como que la alerta está cerca; el original es «Proximity Alert». Alternativa: «Alerta de proximidad».
+- [ ] `Item/ItemName#355` (revisor y corrector): «Anillo de nornas» → «Anillo de las nornas».
+- [ ] `Item/ItemName#114` (revisor): «Icono» en el nombre e «ícono» en la descripción → unificar.
+- [ ] `Item/ItemName#46` y `#126` a `#131` (revisor): el nombre y la descripción difieren («metralla» o «fragmentación»; la raza en minúscula o mayúscula, E-59).

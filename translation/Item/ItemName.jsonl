@@ -41,7 +41,254 @@
 {"key": "Item/ItemName#43", "es": "Piedra Mahama"}
 {"key": "Item/ItemName#44", "es": "Piedra Mamudo"}
 {"key": "Item/ItemName#45", "es": "Piedra Megido"}
+{"key": "Item/ItemName#46", "es": "Granada de metralla"}
+{"key": "Item/ItemName#47", "es": "Gas noqueador"}
+{"key": "Item/ItemName#48", "es": "Gas venenoso"}
+{"key": "Item/ItemName#49", "es": "Gas nervioso"}
+{"key": "Item/ItemName#50", "es": "Espejo ofensivo"}
+{"key": "Item/ItemName#51", "es": "Espejo mágico"}
+{"key": "Item/ItemName#52", "es": "Piedra Tetraja"}
+{"key": "Item/ItemName#53", "es": "Piedra Dekaja"}
+{"key": "Item/ItemName#54", "es": "Piedra Megidola"}
 {"key": "Item/ItemName#55", "es": "Sacrificio"}
+{"key": "Item/ItemName#56", "es": "Piedra Dekunda"}
+{"key": "Item/ItemName#60", "es": "Buscaenemigos A"}
+{"key": "Item/ItemName#62", "es": "Buscaenemigos B"}
+{"key": "Item/ItemName#64", "es": "Buscaenemigos C"}
+{"key": "Item/ItemName#65", "es": "Buscaformas A"}
+{"key": "Item/ItemName#67", "es": "Buscaformas B"}
+{"key": "Item/ItemName#69", "es": "Buscaformas C"}
+{"key": "Item/ItemName#70", "es": "Buscapuertas A"}
+{"key": "Item/ItemName#71", "es": "Buscapuertas B"}
+{"key": "Item/ItemName#72", "es": "Buscapuertas C"}
+{"key": "Item/ItemName#73", "es": "Buscapuertas D"}
+{"key": "Item/ItemName#74", "es": "Buscapuertas E"}
+{"key": "Item/ItemName#75", "es": "Visualizador A"}
+{"key": "Item/ItemName#76", "es": "Visualizador B"}
+{"key": "Item/ItemName#77", "es": "Visualizador C"}
+{"key": "Item/ItemName#79", "es": "Alerta cercana"}
+{"key": "Item/ItemName#81", "es": "Cumpleaños largo"}
+{"key": "Item/ItemName#82", "es": "Doble apuesta"}
+{"key": "Item/ItemName#85", "es": "Desfasador A"}
+{"key": "Item/ItemName#86", "es": "Desfasador B"}
+{"key": "Item/ItemName#87", "es": "Mano de 7 cartas"}
+{"key": "Item/ItemName#88", "es": "Nuevo MegaTen"}
+{"key": "Item/ItemName#89", "es": "Arrullo a enemigos"}
+{"key": "Item/ItemName#90", "es": "Reto a enemigos"}
+{"key": "Item/ItemName#91", "es": "Alfombra roja"}
+{"key": "Item/ItemName#92", "es": "Recuperar PS I"}
+{"key": "Item/ItemName#93", "es": "Regenerar PS I"}
+{"key": "Item/ItemName#94", "es": "Recuperar PM II"}
+{"key": "Item/ItemName#95", "es": "Desbloqueo A"}
+{"key": "Item/ItemName#96", "es": "Desbloqueo B"}
+{"key": "Item/ItemName#97", "es": "Desbloqueo C"}
+{"key": "Item/ItemName#98", "es": "Desbloqueo D"}
+{"key": "Item/ItemName#99", "es": "Desbloqueo E"}
+{"key": "Item/ItemName#100", "es": "Regenerar PM II"}
+{"key": "Item/ItemName#101", "es": "Enfermería"}
+{"key": "Item/ItemName#102", "es": "Adiós, enemigos"}
+{"key": "Item/ItemName#103", "es": "Hola, enemigos"}
+{"key": "Item/ItemName#106", "es": "Recuperar PS II"}
+{"key": "Item/ItemName#107", "es": "Regenerar PS II"}
+{"key": "Item/ItemName#108", "es": "Recuperar PM I"}
+{"key": "Item/ItemName#109", "es": "Regenerar PM I"}
+{"key": "Item/ItemName#110", "es": "Abeja"}
+{"key": "Item/ItemName#111", "es": "Escaneo cero"}
+{"key": "Item/ItemName#112", "es": "Equipo médico"}
+{"key": "Item/ItemName#114", "es": "Icono Frost"}
+{"key": "Item/ItemName#116", "es": "Hyakutaro"}
+{"key": "Item/ItemName#117", "es": "Emboscador"}
+{"key": "Item/ItemName#118", "es": "Ojos de Gibo"}
+{"key": "Item/ItemName#119", "es": "Hiroemon"}
+{"key": "Item/ItemName#120", "es": "Álbum blanco"}
+{"key": "Item/ItemName#121", "es": "Shusendo"}
+{"key": "Item/ItemName#126", "es": "Conversor a críptido"}
+{"key": "Item/ItemName#127", "es": "Conversor a oscuro"}
+{"key": "Item/ItemName#128", "es": "Conversor a enigma"}
+{"key": "Item/ItemName#129", "es": "Copérnico"}
+{"key": "Item/ItemName#130", "es": "Fracastoro"}
+{"key": "Item/ItemName#131", "es": "Invoca fanáticos"}
+{"key": "Item/ItemName#132", "es": "Laplace"}
+{"key": "Item/ItemName#133", "es": "Paracelso"}
+{"key": "Item/ItemName#136", "es": "Obsequiador"}
+{"key": "Item/ItemName#137", "es": "Apostador"}
+{"key": "Item/ItemName#138", "es": "Hércules"}
+{"key": "Item/ItemName#139", "es": "Orfeo"}
+{"key": "Item/ItemName#140", "es": "Orión"}
+{"key": "Item/ItemName#141", "es": "Aquiles"}
+{"key": "Item/ItemName#142", "es": "Teseo"}
+{"key": "Item/ItemName#145", "es": "Lunático"}
+{"key": "Item/ItemName#146", "es": "Hierba verde"}
+{"key": "Item/ItemName#147", "es": "Luz en el infierno"}
+{"key": "Item/ItemName#148", "es": "Espray relajante"}
+{"key": "Item/ItemName#149", "es": "Té de la amistad"}
+{"key": "Item/ItemName#150", "es": "Objeto extra"}
+{"key": "Item/ItemName#151", "es": "Macca extra"}
+{"key": "Item/ItemName#152", "es": "Objeto de regalo"}
+{"key": "Item/ItemName#153", "es": "Macca de regalo"}
+{"key": "Item/ItemName#154", "es": "Cura de regalo"}
+{"key": "Item/ItemName#155", "es": "Objeto de amigo"}
+{"key": "Item/ItemName#156", "es": "Macca de amigo"}
+{"key": "Item/ItemName#157", "es": "Cura de amigo"}
+{"key": "Item/ItemName#160", "es": "Cuchillo de combate"}
+{"key": "Item/ItemName#161", "es": "Cuchillo térmico"}
+{"key": "Item/ItemName#163", "es": "Lanza maldita"}
+{"key": "Item/ItemName#164", "es": "Espada Gankou"}
+{"key": "Item/ItemName#165", "es": "Cuchillo cortador"}
+{"key": "Item/ItemName#166", "es": "Cuchillo sónico"}
+{"key": "Item/ItemName#167", "es": "Harpe del sueño"}
+{"key": "Item/ItemName#168", "es": "Daga athame"}
+{"key": "Item/ItemName#170", "es": "Cuchillo de plasma"}
+{"key": "Item/ItemName#171", "es": "Cuchillo Phozon"}
+{"key": "Item/ItemName#172", "es": "Motosierra"}
+{"key": "Item/ItemName#173", "es": "Nihil"}
+{"key": "Item/ItemName#174", "es": "Yoshiyuki"}
+{"key": "Item/ItemName#175", "es": "Cuchillo lunar"}
+{"key": "Item/ItemName#176", "es": "Cuchillo traidor"}
+{"key": "Item/ItemName#177", "es": "Espada Kamudo"}
+{"key": "Item/ItemName#179", "es": "Cosecha pestilente"}
+{"key": "Item/ItemName#180", "es": "Cuchillo serpiente"}
+{"key": "Item/ItemName#181", "es": "Cuchillo Caliburn"}
+{"key": "Item/ItemName#182", "es": "Caladbolg"}
+{"key": "Item/ItemName#183", "es": "Lanza de espino"}
+{"key": "Item/ItemName#184", "es": "Onimaru"}
+{"key": "Item/ItemName#185", "es": "Cuchillo Fragarach"}
+{"key": "Item/ItemName#186", "es": "Cuchillo sagrado"}
+{"key": "Item/ItemName#188", "es": "Cazacabezas"}
+{"key": "Item/ItemName#190", "es": "Cuchillo mortal"}
+{"key": "Item/ItemName#191", "es": "Cuchillo Azathoth"}
+{"key": "Item/ItemName#192", "es": "Criticker"}
+{"key": "Item/ItemName#193", "es": "Clon de Murakumo"}
+{"key": "Item/ItemName#194", "es": "Espada de plasma"}
+{"key": "Item/ItemName#195", "es": "Cuchillo solar"}
+{"key": "Item/ItemName#196", "es": "Masamune"}
+{"key": "Item/ItemName#197", "es": "Vajra"}
+{"key": "Item/ItemName#198", "es": "Daimaen"}
+{"key": "Item/ItemName#199", "es": "Laevateinn"}
+{"key": "Item/ItemName#200", "es": "Colmillo de dragón"}
+{"key": "Item/ItemName#201", "es": "Muramasa"}
+{"key": "Item/ItemName#202", "es": "Dies Irae"}
+{"key": "Item/ItemName#203", "es": "Espada divina"}
+{"key": "Item/ItemName#204", "es": "Gae Bolg"}
+{"key": "Item/ItemName#205", "es": "Cuchillo de Pixie"}
+{"key": "Item/ItemName#206", "es": "Sarai maldito"}
+{"key": "Item/ItemName#207", "es": "Ame-no-murakumo"}
+{"key": "Item/ItemName#208", "es": "Espada Amanomi"}
+{"key": "Item/ItemName#209", "es": "Espada Kurikara"}
+{"key": "Item/ItemName#210", "es": "Rifle de asalto"}
+{"key": "Item/ItemName#211", "es": "Iperita"}
+{"key": "Item/ItemName#212", "es": "Calórico"}
+{"key": "Item/ItemName#213", "es": "Andersen"}
+{"key": "Item/ItemName#214", "es": "Revólver"}
+{"key": "Item/ItemName#215", "es": "Alabastro"}
+{"key": "Item/ItemName#216", "es": "Desonberi"}
+{"key": "Item/ItemName#219", "es": "Gazamazutsu"}
+{"key": "Item/ItemName#221", "es": "Bláster"}
+{"key": "Item/ItemName#222", "es": "Arma milagrosa"}
+{"key": "Item/ItemName#223", "es": "Puño de gato"}
+{"key": "Item/ItemName#224", "es": "Escáner"}
+{"key": "Item/ItemName#225", "es": "Manshonyaga"}
+{"key": "Item/ItemName#226", "es": "Randall"}
+{"key": "Item/ItemName#228", "es": "Chacal"}
+{"key": "Item/ItemName#231", "es": "Brionac"}
+{"key": "Item/ItemName#232", "es": "Pinlight"}
+{"key": "Item/ItemName#233", "es": "Abba Dingo"}
+{"key": "Item/ItemName#235", "es": "Matabúfalos"}
+{"key": "Item/ItemName#236", "es": "Ventisca"}
+{"key": "Item/ItemName#238", "es": "Pistola dorada"}
+{"key": "Item/ItemName#241", "es": "Colt del segador"}
+{"key": "Item/ItemName#242", "es": "Cromwell"}
+{"key": "Item/ItemName#243", "es": "Jestcost"}
+{"key": "Item/ItemName#245", "es": "Monopolo"}
+{"key": "Item/ItemName#246", "es": "Gigaimpacto"}
+{"key": "Item/ItemName#247", "es": "Pinaka"}
+{"key": "Item/ItemName#248", "es": "Arma hechicera"}
+{"key": "Item/ItemName#250", "es": "Lágrima de ébano"}
+{"key": "Item/ItemName#251", "es": "Dragón meteórico"}
+{"key": "Item/ItemName#255", "es": "Cañón Frost"}
+{"key": "Item/ItemName#256", "es": "Fuego Megido"}
+{"key": "Item/ItemName#257", "es": "Peacemaker"}
+{"key": "Item/ItemName#260", "es": "Chaleco táctico"}
+{"key": "Item/ItemName#261", "es": "Chaleco de supervivencia"}
+{"key": "Item/ItemName#262", "es": "Chaleco antiguo"}
+{"key": "Item/ItemName#265", "es": "Chaleco oscuro"}
+{"key": "Item/ItemName#266", "es": "Chaleco dorado"}
+{"key": "Item/ItemName#268", "es": "Chaleco verde"}
+{"key": "Item/ItemName#269", "es": "Chaleco Jet"}
+{"key": "Item/ItemName#270", "es": "Chaleco Gustible"}
+{"key": "Item/ItemName#271", "es": "Chaleco reciclado"}
+{"key": "Item/ItemName#273", "es": "Chaleco de hielo"}
+{"key": "Item/ItemName#275", "es": "Chaleco Ironman"}
+{"key": "Item/ItemName#276", "es": "Piel de demonio"}
+{"key": "Item/ItemName#278", "es": "Chaleco de roca"}
+{"key": "Item/ItemName#279", "es": "Chaleco Daruma"}
+{"key": "Item/ItemName#280", "es": "Chaleco Tsukikage"}
+{"key": "Item/ItemName#281", "es": "Chaleco blindado"}
+{"key": "Item/ItemName#282", "es": "Chaleco Tiotimo"}
+{"key": "Item/ItemName#285", "es": "Cableado"}
+{"key": "Item/ItemName#286", "es": "Chaleco vital"}
+{"key": "Item/ItemName#287", "es": "Chaleco de metal"}
+{"key": "Item/ItemName#290", "es": "Chaleco escáner"}
+{"key": "Item/ItemName#292", "es": "Chaleco Tenma"}
+{"key": "Item/ItemName#295", "es": "Malla de tierra"}
+{"key": "Item/ItemName#296", "es": "Chaleco antifuego"}
+{"key": "Item/ItemName#297", "es": "Chaleco antihielo"}
+{"key": "Item/ItemName#298", "es": "Chaleco antirrayos"}
+{"key": "Item/ItemName#299", "es": "Chaleco antiviento"}
+{"key": "Item/ItemName#300", "es": "Chaleco de dragón"}
+{"key": "Item/ItemName#301", "es": "Chaleco absoluto"}
+{"key": "Item/ItemName#302", "es": "Chaleco Mesotes"}
+{"key": "Item/ItemName#303", "es": "Chaleco Fimbul"}
+{"key": "Item/ItemName#304", "es": "Hábito clerical"}
+{"key": "Item/ItemName#305", "es": "Chaleco Rasetsu"}
+{"key": "Item/ItemName#306", "es": "Chaleco Belobog"}
+{"key": "Item/ItemName#307", "es": "Chaleco Chernobog"}
+{"key": "Item/ItemName#308", "es": "Armadura feérica"}
+{"key": "Item/ItemName#309", "es": "Chaleco de monarca"}
+{"key": "Item/ItemName#310", "es": "Anillo simple"}
+{"key": "Item/ItemName#311", "es": "Anillo corporal"}
+{"key": "Item/ItemName#312", "es": "Anillo mental"}
+{"key": "Item/ItemName#313", "es": "Anillo intrépido"}
+{"key": "Item/ItemName#314", "es": "Anillo de alerta"}
+{"key": "Item/ItemName#315", "es": "Anillo de músculo"}
+{"key": "Item/ItemName#316", "es": "Anillo de salud"}
+{"key": "Item/ItemName#317", "es": "Anillo de rapidez"}
+{"key": "Item/ItemName#318", "es": "Anillo de fortuna"}
+{"key": "Item/ItemName#319", "es": "Anillo de hechizos"}
+{"key": "Item/ItemName#320", "es": "Anillo antídoto"}
+{"key": "Item/ItemName#321", "es": "Anillo de venganza"}
+{"key": "Item/ItemName#322", "es": "Anillo de aguante"}
+{"key": "Item/ItemName#323", "es": "Anillo dinámico"}
+{"key": "Item/ItemName#324", "es": "Anillo de poder"}
+{"key": "Item/ItemName#325", "es": "Anillo estoico"}
+{"key": "Item/ItemName#326", "es": "Anillo de réplica"}
+{"key": "Item/ItemName#327", "es": "Anillo de firmeza"}
+{"key": "Item/ItemName#328", "es": "Anillo ilimitado"}
+{"key": "Item/ItemName#329", "es": "Anillo vital"}
+{"key": "Item/ItemName#330", "es": "Anillo flexible"}
+{"key": "Item/ItemName#331", "es": "Anillo de cohesión"}
+{"key": "Item/ItemName#332", "es": "Anillo impávido"}
+{"key": "Item/ItemName#333", "es": "Anillo de tanque"}
+{"key": "Item/ItemName#334", "es": "Anillo de mago"}
+{"key": "Item/ItemName#335", "es": "Anillo atlético"}
+{"key": "Item/ItemName#336", "es": "Anillo de presteza"}
+{"key": "Item/ItemName#337", "es": "Anillo del destino"}
+{"key": "Item/ItemName#338", "es": "Anillo ígneo"}
+{"key": "Item/ItemName#339", "es": "Anillo gélido"}
+{"key": "Item/ItemName#340", "es": "Anillo del trueno"}
+{"key": "Item/ItemName#341", "es": "Anillo de viento"}
+{"key": "Item/ItemName#342", "es": "Anillo de guerrero"}
+{"key": "Item/ItemName#343", "es": "Anillo de brujo"}
+{"key": "Item/ItemName#344", "es": "Anillo hechicero"}
+{"key": "Item/ItemName#345", "es": "Anillo de Laplace"}
+{"key": "Item/ItemName#349", "es": "Anillo de dragón"}
+{"key": "Item/ItemName#350", "es": "Anillo de Salomón"}
+{"key": "Item/ItemName#351", "es": "Anillo de Gea"}
+{"key": "Item/ItemName#352", "es": "Anillo divino"}
+{"key": "Item/ItemName#355", "es": "Anillo de nornas"}
+{"key": "Item/ItemName#356", "es": "Anillo de Odín"}
+{"key": "Item/ItemName#357", "es": "Anillo Yggdrasil"}
+{"key": "Item/ItemName#358", "es": "Anillo de Melchom"}
 {"key": "Item/ItemName#360", "es": "F. Serafín"}
 {"key": "Item/ItemName#361", "es": "F. Metatrón"}
 {"key": "Item/ItemName#362", "es": "F. Sraosha"}
@@ -360,3 +607,6 @@
 {"key": "Item/ItemName#756", "es": "F. Tiamat"}
 {"key": "Item/ItemName#757", "es": "F. Maya"}
 {"key": "Item/ItemName#758", "es": "F. Mastema"}
+{"key": "Item/ItemName#850", "es": "AT Antlita"}
+{"key": "Item/ItemName#851", "es": "AT Antlita II"}
+{"key": "Item/ItemName#852", "es": "AT Antlita III"}
