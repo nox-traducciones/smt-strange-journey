@@ -21,7 +21,6 @@ Se deciden al ver la pantalla.
 - [ ] `Event/EventMessageDeck/0` (perfilador, término): «demon chick» (unas 40 líneas) → falta una forma fija.
 - [ ] `Enemy/Talk/TalkToneHeehaw#255`, `Enemy/Talk/TalkToneBoy#255` (perfilador): «moon surface» y «Moon Phase» parecen el mismo juego → un solo nombre.
 - [ ] `Event/EventMessageDungeonGimmic05/9#41`, `Event/EventMessageControlRoom/1#77`, `Event/EventMessageDungeonGimmic04/2#301` (perfilador): la voz no suena a quien figura → comprobar en el juego quién habla.
-- [ ] `Item/ItemInfo#42` (terminólogo, error del original): dice «Elec» y la habilidad es de viento → «viento».
 - [ ] Estados «Strain» y «Fly»: «Fatiga» y «Mosca» no se pudieron confirmar en ningún texto → verlos en el juego.
 - [ ] Fichas de las voces: las risas, los vocativos y las fórmulas marcadas «propuesta» → confirmarlas con el piloto.
 
@@ -42,12 +41,9 @@ Se deciden al ver la pantalla.
 
 ### Lote item-iteminfo-001 (2026-12-22)
 
-- [ ] `Item/ItemInfo#42` (proofreader, sin regla): «fuerte ataque eléctrico» → «fuerte ataque de viento». Garula es de la familia Garu (viento, como «Magaru» en la línea anterior), pero aquí dice «eléctrico»; puede venir del original, lo decide el usuario.
 - [ ] `Item/ItemInfo#152` (editor, T-3): la frase completa ocupa 3 renglones (el inglés, 2) → revisar en el juego. Mirar también si se entiende «regalos» como categoría en `#152` a `#154`.
-- [ ] `Item/ItemInfo#15` a `#23`, `#172` a `#209`, `#216`, `#221` (traductor, E-59): los estados van con mayúscula a media frase → confirmar.
 - [ ] Términos sin fila en el glosario, en `Item/ItemInfo` (traductor): *locked doors* «puertas bloqueadas», *trap floors* «suelos trampa», *field* «campo», *silver/gold forma* «Formas plateadas/doradas», *Flame rounds/shells* «balas/cartuchos de llamas», *strikes* «golpes».
 - [ ] `Item/ItemInfo#155` a `#157`, `#164`, `#79`, `#82` (corrector): sentido o naturalidad dudosos → ver en el juego.
-- [ ] `Enemy/NKMLoreData#16` (traductor y revisor, error del original): llama «romana» a una equivalente de nombre griego → quedó fiel; decidir si se corrige.
 - [ ] `Enemy/NKMLoreData#51` (revisor, término): la nota sobre el nombre inglés «Harpy», cuando el jugador ve «Arpía».
 - [ ] `Enemy/NKMLoreData#36` (revisor, localización): la curiosidad del plural *cherubim* se pierde en «querubines».
 - [ ] `Enemy/NKMLoreData#26`, `#62` (editor, naturalidad): «su» y sujeto algo ambiguos.
@@ -78,7 +74,6 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 
 ### Lote interfaz-001 (2026-12-22)
 
-- [ ] `Camp/CampStrData/14#101` (proofreader, sin regla): «Ver datos de demonios enemigos.» → «Consulta los datos de los demonios enemigos.». Las ayudas de menú usan imperativo de tú y esta usa infinitivo; lo mismo pasa en Camp/CampStrData/24#100 y Cave/CaveStrData/1#200.
 - [ ] `interfaz-001` (traductor, T-3): quedan avisos de ancho y renglones en comandos, listas de elementos y estados, títulos de pantalla, medallas y logros → revisar en el juego.
 - [ ] `Keyboard/`, `Camp/CampStrData/18` a `20` y `27` (traductor, término): *password* y *PWD* quedaron como «clave».
 - [ ] `ClearDataSave/CDS_StrData#0` (traductor, término): *Clear Data file* «archivo de juego superado»; «tu hueste empezará en 12» suena literal.
@@ -87,7 +82,6 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Record/RecordMess/0#128`, `Battle/BattleMess/2#6` (traductor): frase cortada y variable `{806A}` sin documentar en T-1 → ver en el juego.
 - [ ] `Battle/BattleMess/1#4`, `0#9`, `Camp/CampStrData/0#200` (revisor, género): «Invocado» y «sellado» marcan masculino sin saber a quién.
 - [ ] `Record/RecordMess/0#46`, `#70`, `2#21` (revisor, E-10): «Ojeador», «Recadero», «plantar cara».
-- [ ] `Camp/CampStrData/14#101`, `24#100`, `Cave/CaveStrData/1#200` (revisor): las ayudas mezclan infinitivo e imperativo; no hay regla.
 - [ ] `Record/RecordMess/2#19`, `#20` (corrector, E-62): separador de millares sin regla.
 - [ ] `Dungeon/FloorNameData` (traductor y revisor, formato): las plantas quedan como en inglés (`1F`, `B1F`); no hay regla.
 - [ ] `Dungeon/FloorNameData#49` (traductor, término): *TOP* quedó «CIMA», provisional.

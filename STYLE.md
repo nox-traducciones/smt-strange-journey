@@ -120,6 +120,9 @@ Aquí no se agrega ninguna regla sin fuente.
 - **E-59** Lugares y términos comunes del juego van en minúscula a media frase. Llevan mayúscula al inicio de la oración, en las etiquetas de menú y mapa, y en los nombres propios. [THL]
 - **E-62** Separador decimal: punto, como el inglés («daño x2.5», «1.7 billones» por *1.7 trillion*). [IVA]
 - **E-63** Medidas en sistema métrico, aproximadas como el original («three feet» → «unos 90 centímetros»). [IVA]
+- **E-64** Las ayudas de menú (frases que explican una opción, como *Check...* o *Review...*) van en imperativo de *tú*: «Revisa el registro de misiones». Las opciones y botones (*Save*, *Move*) van en infinitivo. Cada texto conserva lo que dice; solo se iguala la forma. [DECISIONS 2026-12-22]
+- **E-65** Un error claro del original se corrige, solo si se comprueba dentro del juego o es un dato objetivo. Cada caso se anota en [DECISIONS.md](DECISIONS.md). [DECISIONS 2026-12-22]
+- **E-66** Los nombres de estados alterados van con mayúscula a media frase, como en el inglés. Es la excepción a E-59. [DECISIONS 2026-12-22]
 
 ## Método
 
