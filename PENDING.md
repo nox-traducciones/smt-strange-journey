@@ -115,3 +115,11 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Item/ItemInfo#360` a `#758` (corrector, naturalidad): «Datos cristalizados de X. No puede producirse…», en singular porque el sujeto es el objeto. Alternativa: «No pueden producirse».
 - [ ] `Item/ItemInfo#979`, `#1034` a `#1068` (traductor, T-6): parecen relleno → confirmar si se ven.
 - [ ] `Item/ItemInfo#349` (traductor, género): «al usuario», masculino genérico.
+
+### Lote objetos-y-equipo-004 (2026-12-22)
+
+- [ ] `Item/ItemInfo#1344` (delicadas, refrán, E-23): «Named for the proverb, "Finders keepers."» → «Le da nombre el refrán "Quien lo encuentra se lo queda"». Es lo que se dice en español en el mismo caso, y «encuentra» explica el nombre del objeto, «Encontrita», como *find* explica *Findite*. Cabe en 2 renglones, como el inglés. Alternativa: «Debe su nombre al refrán "Quien lo encuentra se lo queda"», que ocupa 3.
+- [ ] `Item/ItemInfo#1375` (delicadas, acertijo, E-23, T-6): «ELELOHIMELOHOELOHIMSEBAOTH-AMEN» → igual. Es una contraseña del Compendio: está entera, letra por letra, en `Camp/PswdData` (mensaje 3), que el juego compara con lo que escribe el jugador. Si se cambia solo aquí, deja de funcionar. Son nombres hebreos de Dios y un amén, que en español se reconocen igual. Alternativa: ninguna sin cambiar también la contraseña.
+- [ ] `Item/ItemInfo#1376` a `#1380` (delicadas, acertijo, E-23, T-6): «DNESTH», «TUESWE», «URSFRIS», «ATURDAY», «SUNMON» → iguales. Contesta la duda de «Del glosario y las fichas»: sí, el jugador escribe la respuesta. Los cinco trozos juntos son una contraseña de `Camp/PswdData` (mensaje 4), así que pasarlos al español solo aquí deja el acertijo sin solución. Además, los nombres de las páginas (dioses y la Luna) son los que dan nombre a los días en inglés, no en español. Alternativa: «ERCJU», «MARTMI», «EVVIERS», «ABADO», «DOMLUN», con los días en español; obliga a cambiar también la contraseña del juego (y T-6), a probarla en la ROM, y las guías en inglés dejarían de servir.
+
+- **Contraseñas en lotes futuros (T-6):** el texto resaltado de `Event/EventMessageDungeonGimmic03/1#127` y `#128`, y «Tutorial» en `Event/Mission/MissionLog#73`, coinciden con `Data/Camp/PswdData.mbb`; al traducirlos, se dejan en inglés.
