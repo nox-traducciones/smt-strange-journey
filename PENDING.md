@@ -90,3 +90,7 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `SaveLoad/ConfigMess/1#10` (traductor, término): *CONFIG* no está en el glosario → quedó «AJUSTES».
 - [ ] `Record/RecordMess/2#128` (traductor, formato): no se sabe qué inserta `{806D:0002}` → ver en el juego.
 - [ ] `Record/RecordMess/2#92` (traductor, término): *Fiends* quedó con el nombre de raza del glosario → confirmar que se refiere a ese grupo.
+
+### Lote objetos-y-equipo-001 (2026-12-22)
+
+- [ ] `objetos-y-equipo-001` (traductor, T-3): 7 nombres de `Camp/Unite/MaterialData` y 8 de `Skill/SkillStrData/0` ocupan 2 renglones (el inglés, 1) → revisar en el juego.
