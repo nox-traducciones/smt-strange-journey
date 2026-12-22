@@ -19,8 +19,8 @@ Cada fase cierra con su pull request (sin firma; lo fusiona el usuario). `loc.py
 ### Fase 0. Decisiones
 
 - [x] Cerrar las decisiones de arriba con el usuario.
-- [ ] Revisar con el usuario la base de STYLE.md: lo que no aplique se borra.
-- [ ] Repo en GitHub con las reglas comunes (`loc.py repo --apply --github`, REPO.md del kit).
+- [x] Revisar con el usuario la base de STYLE.md: lo que no aplique se borra.
+- [x] Repo en GitHub con las reglas comunes (`loc.py repo --apply --github`, REPO.md del kit).
 
 ### Fase 1. Prueba técnica
 
