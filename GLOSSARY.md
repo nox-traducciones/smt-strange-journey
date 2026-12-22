@@ -115,6 +115,7 @@ Por sección. *Oficial* (G-1), con el nombre de la fuente, o *decidido* por el u
 | Command Unit | unidad de mando | Decidido 2026-12-22 | Sigla: «UM». |
 | Strike Team | equipo de asalto | Decidido 2026-12-22 | Etiqueta: «Equipo de asalto». |
 | strike team | equipo de asalto | Decidido 2026-12-22 |  |
+| amphibious assault ship | nave de asalto anfibia | Decidido 2026-12-22 |  |
 | Crewman | tripulante | Decidido 2026-12-22 | No marca género. |
 | crewmen | tripulantes | Decidido 2026-12-22 |  |
 | First Lieutenant | teniente | Decidido 2026-12-22 | «La teniente Zelenin». |

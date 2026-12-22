@@ -18,3 +18,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-22** Las ocho apps eliminadas y las notas internas del inglés (*Same as above*, *For Old Visor*...) son relleno (T-6).
 - **2026-12-22** Lady trata de *usted* al jugador, siempre: lo pide *sir*. Una ficha puede apartarse del trato general cuando el inglés lo justifica (E-30).
 - **2026-12-22** Set de oro de 18 casos y método de los lotes del kit (`kit.lock.json`). Primera prueba, `oro-001`: 18 de 18.
+- **2026-12-22** El interlocutor del Proyecto Conjunto le habla de *usted* a Gore. *Amphibious assault ship* → «nave de asalto anfibia». El protagonista va en masculino, como lo nombra el original.
