@@ -294,20 +294,565 @@
 {"key": "Item/ItemInfo#318", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Suerte del usuario."}
 {"key": "Item/ItemInfo#319", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Magia del usuario."}
 {"key": "Item/ItemInfo#320", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Veneno."}
+{"key": "Item/ItemInfo#321", "es": "Anillo que puede activar medidas extremas de autodefensa al recibir un ataque."}
 {"key": "Item/ItemInfo#322", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PS adicionales."}
 {"key": "Item/ItemInfo#323", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PM adicionales."}
 {"key": "Item/ItemInfo#324", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Fuerza del usuario."}
+{"key": "Item/ItemInfo#325", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Encanto."}
+{"key": "Item/ItemInfo#326", "es": "Anillo que puede activar medidas de autodefensa al recibir un ataque."}
+{"key": "Item/ItemInfo#327", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Fatiga."}
+{"key": "Item/ItemInfo#328", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Mudez."}
+{"key": "Item/ItemInfo#329", "es": "Anillo que mejora el soporte vital de la Demonica para recuperar PS al caminar."}
+{"key": "Item/ItemInfo#330", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Petrificación."}
+{"key": "Item/ItemInfo#331", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Bomba."}
+{"key": "Item/ItemInfo#332", "es": "Anillo que se conecta a los sistemas de la Demonica para evitar el estado Parálisis."}
 {"key": "Item/ItemInfo#333", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PS adicionales."}
 {"key": "Item/ItemInfo#334", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PM adicionales."}
 {"key": "Item/ItemInfo#335", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Vitalidad del usuario."}
 {"key": "Item/ItemInfo#336", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Agilidad del usuario."}
 {"key": "Item/ItemInfo#337", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Suerte del usuario."}
+{"key": "Item/ItemInfo#338", "es": "Anillo que se conecta a las armas equipadas para aumentar el daño de fuego."}
+{"key": "Item/ItemInfo#339", "es": "Anillo que se conecta a las armas equipadas para aumentar el daño de hielo."}
+{"key": "Item/ItemInfo#340", "es": "Anillo que se conecta a las armas equipadas para aumentar el daño eléctrico."}
+{"key": "Item/ItemInfo#341", "es": "Anillo que se conecta a las armas equipadas para aumentar el daño de viento."}
 {"key": "Item/ItemInfo#342", "es": "Anillo que se conecta a los sistemas de la Demonica para dar PS adicionales."}
+{"key": "Item/ItemInfo#343", "es": "Anillo que se conecta a la Demonica para anular ataques de Expulsión y dar más PM."}
 {"key": "Item/ItemInfo#344", "es": "Anillo que se conecta a los sistemas de la Demonica para subir la Magia del usuario."}
+{"key": "Item/ItemInfo#345", "es": "Anillo con una pequeña terminal que reduce la eficacia de demonios analizados por completo."}
+{"key": "Item/ItemInfo#349", "es": "Mejora el soporte vital de la Demonica para reanimar al usuario una vez por combate."}
+{"key": "Item/ItemInfo#350", "es": "Mejora la defensa de la Demonica para reflejar magia y anular Expulsión y Maldición."}
+{"key": "Item/ItemInfo#351", "es": "Mejora la defensa de la Demonica para reflejar ataques físicos y de Disparo."}
+{"key": "Item/ItemInfo#352", "es": "Anillo conectado a los sistemas de la Demonica para mejorar mucho todas las estadísticas."}
+{"key": "Item/ItemInfo#355", "es": "Anillo que se conecta a los sistemas de la Demonica para mejorar todas las estadísticas."}
+{"key": "Item/ItemInfo#356", "es": "Anillo que mejora el soporte vital de la Demonica para recuperar PM al caminar."}
+{"key": "Item/ItemInfo#357", "es": "Se conecta a los sistemas de la Demonica para evitar el estado Veneno y subir los PS."}
+{"key": "Item/ItemInfo#358", "es": "Se conecta a los sistemas de la Demonica para evitar el estado Fatiga y subir los PM."}
+{"key": "Item/ItemInfo#360", "es": "Datos cristalizados de Heraldo Serafín. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#361", "es": "Datos cristalizados de Heraldo Metatrón. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#362", "es": "Datos cristalizados de Heraldo Sraosha. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#363", "es": "Datos cristalizados de Heraldo Azrael. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#364", "es": "Datos cristalizados de Heraldo Israfel. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#365", "es": "Datos cristalizados de Heraldo Victor.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#366", "es": "Datos cristalizados de Heraldo Aniel.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#367", "es": "Datos cristalizados de Heraldo Kazfiel. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#368", "es": "Datos cristalizados de Megami Amaterasu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#369", "es": "Datos cristalizados de Megami Laksmí. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#370", "es": "Datos cristalizados de Megami Norna.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#371", "es": "Datos cristalizados de Megami Tlazoltéotl. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#372", "es": "Datos cristalizados de Megami Palas Atenea. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#373", "es": "Datos cristalizados de Megami Scáthach. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#374", "es": "Datos cristalizados de Megami Parvati. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#375", "es": "Datos cristalizados de Megami Fortuna. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#376", "es": "Datos cristalizados de Megami Hathor. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#377", "es": "Datos cristalizados de Megami Ishtar. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#379", "es": "Datos cristalizados de Aviar Garuda.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#380", "es": "Datos cristalizados de Aviar Yatagarasu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#381", "es": "Datos cristalizados de Aviar Feng Huang. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#382", "es": "Datos cristalizados de Aviar Ave del trueno. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#383", "es": "Datos cristalizados de Aviar Fénix. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#384", "es": "Datos cristalizados de Aviar Suparna. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#385", "es": "Datos cristalizados de Aviar Hamsa.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#388", "es": "Datos cristalizados de Árbol Yggdrasil. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#389", "es": "Datos cristalizados de Árbol Haoma.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#390", "es": "Datos cristalizados de Árbol Kukunochi. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#391", "es": "Datos cristalizados de Árbol Mayahuel. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#392", "es": "Datos cristalizados de Árbol Dafne.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#395", "es": "Datos cristalizados de Divino Querubín. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#396", "es": "Datos cristalizados de Divino Trono. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#397", "es": "Datos cristalizados de Divino Dominio. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#398", "es": "Datos cristalizados de Divino Virtud.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#399", "es": "Datos cristalizados de Divino Potestad.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#400", "es": "Datos cristalizados de Divino Principado. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#401", "es": "Datos cristalizados de Divino Arcángel. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#402", "es": "Datos cristalizados de Divino Ángel.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#405", "es": "Datos cristalizados de Volador Da Peng. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#406", "es": "Datos cristalizados de Volador Rukh.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#407", "es": "Datos cristalizados de Volador Tangata Manu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#408", "es": "Datos cristalizados de Volador Caladrius. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#409", "es": "Datos cristalizados de Volador Gu Huo Niao. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#410", "es": "Datos cristalizados de Volador Arpía.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#411", "es": "Datos cristalizados de Volador Tuofei.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#414", "es": "Datos cristalizados de Yoma Ganesha. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#415", "es": "Datos cristalizados de Yoma Xiuhtecuhtli. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#416", "es": "Datos cristalizados de Yoma Valquiria. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#417", "es": "Datos cristalizados de Yoma Shiwanna. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#418", "es": "Datos cristalizados de Yoma Dís.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#419", "es": "Datos cristalizados de Yoma Karasu Tengu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#420", "es": "Datos cristalizados de Yoma Vodyanik. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#421", "es": "Datos cristalizados de Yoma Koppa Tengu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#424", "es": "Datos cristalizados de Ninfa Peri.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#425", "es": "Datos cristalizados de Ninfa Sarasvati. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#426", "es": "Datos cristalizados de Ninfa Senri.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#427", "es": "Datos cristalizados de Ninfa Ame-no-Uzume. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#428", "es": "Datos cristalizados de Ninfa Apsará. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#430", "es": "Datos cristalizados de Vil Demiurgo.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#431", "es": "Datos cristalizados de Vil Set.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#432", "es": "Datos cristalizados de Vil Samael.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#433", "es": "Datos cristalizados de Vil Pales.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#434", "es": "Datos cristalizados de Vil Taotie.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#435", "es": "Datos cristalizados de Vil Pachacamac. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#436", "es": "Datos cristalizados de Vil Mishaguji.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#437", "es": "Datos cristalizados de Vil Baphomet. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#438", "es": "Datos cristalizados de Vil Alciel.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#440", "es": "Datos cristalizados de Rapaz Hresvelgr. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#441", "es": "Datos cristalizados de Rapaz Huoniao.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#442", "es": "Datos cristalizados de Rapaz Anzu.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#443", "es": "Datos cristalizados de Rapaz Gurr.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#444", "es": "Datos cristalizados de Rapaz Zhen.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#445", "es": "Datos cristalizados de Rapaz Camazotz. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#446", "es": "Datos cristalizados de Rapaz Moh Shuvuu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#447", "es": "Datos cristalizados de Rapaz Itsumade. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#448", "es": "Datos cristalizados de Rapaz Onmoraki. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#451", "es": "Datos cristalizados de Silvano Erlkonig.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#452", "es": "Datos cristalizados de Silvano Alraune.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#453", "es": "Datos cristalizados de Silvano Zaccoum. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#454", "es": "Datos cristalizados de Silvano Skogsra.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#455", "es": "Datos cristalizados de Silvano Mandrágora. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#456", "es": "Datos cristalizados de Silvano Shan Xiao. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#459", "es": "Datos cristalizados de Deidad Vishnu.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#460", "es": "Datos cristalizados de Deidad Hachiman. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#461", "es": "Datos cristalizados de Deidad Odín.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#462", "es": "Datos cristalizados de Deidad Ometéotl. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#463", "es": "Datos cristalizados de Deidad Prometeo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#464", "es": "Datos cristalizados de Deidad Inti.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#465", "es": "Datos cristalizados de Deidad Tot.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#468", "es": "Datos cristalizados de Avatar Barong. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#469", "es": "Datos cristalizados de Avatar Anubis. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#470", "es": "Datos cristalizados de Avatar Quimera. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#471", "es": "Datos cristalizados de Avatar Kaiming Shou. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#472", "es": "Datos cristalizados de Avatar Makami. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#473", "es": "Datos cristalizados de Avatar Kamapua'a. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#474", "es": "Datos cristalizados de Avatar Shiisaa. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#477", "es": "Datos cristalizados de Sacra Esfinge.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#478", "es": "Datos cristalizados de Sacra Sleipnir.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#479", "es": "Datos cristalizados de Sacra Baihu.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#480", "es": "Datos cristalizados de Sacra Airavata. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#481", "es": "Datos cristalizados de Sacra Qing Niuguai. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#482", "es": "Datos cristalizados de Sacra Pabilsag.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#483", "es": "Datos cristalizados de Sacra Apis.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#484", "es": "Datos cristalizados de Sacra Heqet.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#487", "es": "Datos cristalizados de Genma Heimdall. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#488", "es": "Datos cristalizados de Genma Hánuman. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#489", "es": "Datos cristalizados de Genma Cú Chulainn. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#490", "es": "Datos cristalizados de Genma Kurama Tengu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#491", "es": "Datos cristalizados de Genma Tláloc.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#492", "es": "Datos cristalizados de Genma As Frost. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#493", "es": "Datos cristalizados de Genma Tam Lin. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#494", "es": "Datos cristalizados de Genma Kresnik. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#495", "es": "Datos cristalizados de Hada Demonee-ho. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#496", "es": "Datos cristalizados de Hada Titania.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#497", "es": "Datos cristalizados de Hada Oberón.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#498", "es": "Datos cristalizados de Hada Viviana.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#499", "es": "Datos cristalizados de Hada Spriggan. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#500", "es": "Datos cristalizados de Hada Silky.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#501", "es": "Datos cristalizados de Hada Pyro Jack. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#502", "es": "Datos cristalizados de Hada Gran Pixie. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#503", "es": "Datos cristalizados de Hada Jack Frost. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#504", "es": "Datos cristalizados de Hada Goblin.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#505", "es": "Datos cristalizados de Hada Pixie.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#506", "es": "Datos cristalizados de Hada Lorelei.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#508", "es": "Datos cristalizados de Bestia Cerbero. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#509", "es": "Datos cristalizados de Bestia Ammut.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#510", "es": "Datos cristalizados de Bestia Grifo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#511", "es": "Datos cristalizados de Bestia Ortro. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#512", "es": "Datos cristalizados de Bestia Hsing-Hsing. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#513", "es": "Datos cristalizados de Bestia Nekomata. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#514", "es": "Datos cristalizados de Bestia Inugami. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#515", "es": "Datos cristalizados de Bestia Katakirauwa. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#516", "es": "Datos cristalizados de Bestia Kaso.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#519", "es": "Datos cristalizados de Jirae Gogmagog. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#520", "es": "Datos cristalizados de Jirae Tlaltecuhtli. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#521", "es": "Datos cristalizados de Jirae Titán.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#522", "es": "Datos cristalizados de Jirae Kwancha. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#523", "es": "Datos cristalizados de Jirae Sudama.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#524", "es": "Datos cristalizados de Jirae Enano.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#525", "es": "Datos cristalizados de Jirae Hua Po.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#526", "es": "Datos cristalizados de Jirae Knocker. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#529", "es": "Datos cristalizados de Serpiente Ananta. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#530", "es": "Datos cristalizados de Serpiente Orochi.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#531", "es": "Datos cristalizados de Serpiente Gui Xian. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#532", "es": "Datos cristalizados de Serpiente Yurlungur. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#533", "es": "Datos cristalizados de Serpiente Vouivre. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#534", "es": "Datos cristalizados de Serpiente Nozuchi. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#535", "es": "Datos cristalizados de Serpiente Naga.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#538", "es": "Datos cristalizados de Segador Mot.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#539", "es": "Datos cristalizados de Segador Nergal. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#540", "es": "Datos cristalizados de Segador Guedhe. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#541", "es": "Datos cristalizados de Segador Perséfone. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#542", "es": "Datos cristalizados de Segador Hela.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#545", "es": "Datos cristalizados de Salvaje Fenrir.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#546", "es": "Datos cristalizados de Salvaje Cabracán. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#547", "es": "Datos cristalizados de Salvaje Catoblepas. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#548", "es": "Datos cristalizados de Salvaje Mantícora. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#549", "es": "Datos cristalizados de Salvaje Peallaidh. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#550", "es": "Datos cristalizados de Salvaje Nue.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#551", "es": "Datos cristalizados de Salvaje Raiju.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#552", "es": "Datos cristalizados de Salvaje Jueyuan. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#555", "es": "Datos cristalizados de Jaki Hecatónquiro. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#556", "es": "Datos cristalizados de Jaki Girimekhala. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#557", "es": "Datos cristalizados de Jaki Grendel.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#558", "es": "Datos cristalizados de Jaki Frost oscuro. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#559", "es": "Datos cristalizados de Jaki Ráksasa. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#560", "es": "Datos cristalizados de Jaki Wendigo.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#561", "es": "Datos cristalizados de Jaki Ippon-Datara. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#562", "es": "Datos cristalizados de Jaki Gremlin.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#565", "es": "Datos cristalizados de Alimaña Aracne. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#566", "es": "Datos cristalizados de Alimaña Hombre polilla. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#567", "es": "Datos cristalizados de Alimaña Myrmecolion. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#568", "es": "Datos cristalizados de Alimaña Okiku-Mushi. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#569", "es": "Datos cristalizados de Alimaña Ubu.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#572", "es": "Datos cristalizados de Furia Shiva.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#573", "es": "Datos cristalizados de Furia Susanoo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#574", "es": "Datos cristalizados de Furia Kartikeya. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#575", "es": "Datos cristalizados de Furia Wu Kong.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#576", "es": "Datos cristalizados de Furia Tonatiuh. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#577", "es": "Datos cristalizados de Furia Ares.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#580", "es": "Datos cristalizados de Dama Xi Wangmu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#581", "es": "Datos cristalizados de Dama Skadi.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#582", "es": "Datos cristalizados de Dama María Negra. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#583", "es": "Datos cristalizados de Dama Diana.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#584", "es": "Datos cristalizados de Dama Hariti.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#585", "es": "Datos cristalizados de Dama Sedna.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#586", "es": "Datos cristalizados de Dama Dzelarhons. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#587", "es": "Datos cristalizados de Dama Pele.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#590", "es": "Datos cristalizados de Dragón Huang Long. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#591", "es": "Datos cristalizados de Dragón Quetzalcóatl. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#592", "es": "Datos cristalizados de Dragón Zhu Yin. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#593", "es": "Datos cristalizados de Dragón Long.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#594", "es": "Datos cristalizados de Dragón Gucumatz. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#595", "es": "Datos cristalizados de Dragón Patrimpas. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#596", "es": "Datos cristalizados de Dragón Makara. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#599", "es": "Datos cristalizados de Kishin Thor.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#600", "es": "Datos cristalizados de Kishin Bishamonten. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#601", "es": "Datos cristalizados de Kishin Jikokuten. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#602", "es": "Datos cristalizados de Kishin Koumokuten. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#603", "es": "Datos cristalizados de Kishin Zouchouten. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#604", "es": "Datos cristalizados de Kishin Take-Minakata. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#607", "es": "Datos cristalizados de Caído Gemori.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#608", "es": "Datos cristalizados de Caído Decarabia. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#609", "es": "Datos cristalizados de Caído Ose.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#610", "es": "Datos cristalizados de Caído Dantalian. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#611", "es": "Datos cristalizados de Caído Orias.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#612", "es": "Datos cristalizados de Caído Halphas. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#613", "es": "Datos cristalizados de Caído Bifrons. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#614", "es": "Datos cristalizados de Caído Melchom. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#617", "es": "Datos cristalizados de Bruto Ongyo-Ki. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#618", "es": "Datos cristalizados de Bruto Berserker. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#619", "es": "Datos cristalizados de Bruto Fuu-Ki.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#620", "es": "Datos cristalizados de Bruto Sui-Ki.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#621", "es": "Datos cristalizados de Bruto Kin-Ki.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#622", "es": "Datos cristalizados de Bruto Momunofu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#623", "es": "Datos cristalizados de Bruto Yamawaro. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#624", "es": "Datos cristalizados de Bruto Azumi.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#625", "es": "Datos cristalizados de Bruto Oni.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#628", "es": "Datos cristalizados de Fémina Rangda. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#629", "es": "Datos cristalizados de Fémina Dakini.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#630", "es": "Datos cristalizados de Fémina Átropos. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#631", "es": "Datos cristalizados de Fémina Láquesis. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#632", "es": "Datos cristalizados de Fémina Cloto. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#633", "es": "Datos cristalizados de Fémina Yuki Jyorou. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#634", "es": "Datos cristalizados de Fémina Leanan Sidhe. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#635", "es": "Datos cristalizados de Fémina Acheri. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#638", "es": "Datos cristalizados de Nocturno Lilit.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#639", "es": "Datos cristalizados de Nocturno Cacería Salvaje. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#640", "es": "Datos cristalizados de Nocturno Súcubo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#641", "es": "Datos cristalizados de Nocturno Kaiwan.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#642", "es": "Datos cristalizados de Nocturno Íncubo.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#643", "es": "Datos cristalizados de Nocturno Fomoré.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#644", "es": "Datos cristalizados de Nocturno Lilim.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#645", "es": "Datos cristalizados de Nocturno Sandman. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#648", "es": "Datos cristalizados de Tirano Mara.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#649", "es": "Datos cristalizados de Tirano Surt.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#650", "es": "Datos cristalizados de Tirano Tzitzimitl. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#651", "es": "Datos cristalizados de Tirano Abadón. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#652", "es": "Datos cristalizados de Tirano Rey Frost. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#653", "es": "Datos cristalizados de Tirano Loki.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#654", "es": "Datos cristalizados de Tirano Balor.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#657", "es": "Datos cristalizados de Drake Fafnir.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#658", "es": "Datos cristalizados de Drake Nidhoggr. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#659", "es": "Datos cristalizados de Drake Mushussu. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#660", "es": "Datos cristalizados de Drake Kingu.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#661", "es": "Datos cristalizados de Drake Basilisco.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#662", "es": "Datos cristalizados de Drake Bai Suzhen. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#663", "es": "Datos cristalizados de Drake Zhu Tun She. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#666", "es": "Datos cristalizados de Espíritu Legión.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#667", "es": "Datos cristalizados de Espíritu Pisaca.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#668", "es": "Datos cristalizados de Espíritu Macabro. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#669", "es": "Datos cristalizados de Espíritu Inferno.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#670", "es": "Datos cristalizados de Espíritu Dybbuk.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#671", "es": "Datos cristalizados de Espíritu Poltergeist.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#674", "es": "Datos cristalizados de Fétido Doppelganger. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#675", "es": "Datos cristalizados de Fétido Limo.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#678", "es": "Datos cristalizados de Cazador Vetal.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#679", "es": "Datos cristalizados de Cazador Kudlak.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#680", "es": "Datos cristalizados de Cazador Strigoii.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#681", "es": "Datos cristalizados de Cazador Gul.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#682", "es": "Datos cristalizados de Cazador Churel.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#683", "es": "Datos cristalizados de Cazador Mou-Ryo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#684", "es": "Datos cristalizados de Cazador Preta.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#685", "es": "Datos cristalizados de Cazador Bagaboo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#686", "es": "Datos cristalizados de Cazador Bogaboo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#687", "es": "Datos cristalizados de Mitama Saki Mitama. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#688", "es": "Datos cristalizados de Mitama Kushi Mitama. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#689", "es": "Datos cristalizados de Mitama Nigi Mitama. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#690", "es": "Datos cristalizados de Mitama Ara Mitama. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#691", "es": "Datos cristalizados de Cazador Bugaboo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#692", "es": "Datos cristalizados de Falso Demonica. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#693", "es": "Datos cristalizados de Elemental Salamandra. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#694", "es": "Datos cristalizados de Elemental Ondina.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#695", "es": "Datos cristalizados de Elemental Sílfide.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#696", "es": "Datos cristalizados de Elemental Gnomo.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#697", "es": "Datos cristalizados de Elemental Flaemis.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#698", "es": "Datos cristalizados de Elemental Aquans.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#699", "es": "Datos cristalizados de Elemental Aeros.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#700", "es": "Datos cristalizados de Elemental Erthys.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#701", "es": "Datos cristalizados de Falso Demonica. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#702", "es": "Datos cristalizados de Falso Demonica. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#703", "es": "Datos cristalizados de Oscuro Ramera babilónica. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#704", "es": "Datos cristalizados de Oscuro Trompetista. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#705", "es": "Datos cristalizados de Oscuro Jinete pálido. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#706", "es": "Datos cristalizados de Oscuro Jinete negro. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#707", "es": "Datos cristalizados de Oscuro Jinete rojo. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#708", "es": "Datos cristalizados de Oscuro Jinete blanco. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#709", "es": "Datos cristalizados de Oscuro Alicia.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#710", "es": "Datos cristalizados de Oscuro Matador. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#711", "es": "Datos cristalizados de Oscuro David.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#714", "es": "Datos cristalizados de Enigma Kangiten. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#715", "es": "Datos cristalizados de Enigma Kama.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#716", "es": "Datos cristalizados de Enigma Kinmamon. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#717", "es": "Datos cristalizados de Enigma Futotama. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#718", "es": "Datos cristalizados de Enigma Kanbari. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#721", "es": "Datos cristalizados de Críptido Liebre de Inaba. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#722", "es": "Datos cristalizados de Críptido Kuda.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#723", "es": "Datos cristalizados de Críptido Chupacabra. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#724", "es": "Datos cristalizados de Críptido Mamedanuki. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#727", "es": "Datos cristalizados de Fanático Masakado. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#728", "es": "Datos cristalizados de Fanático Tezcatlipoca. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#729", "es": "Datos cristalizados de Fanático Atis.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#730", "es": "Datos cristalizados de Fanático Aramisaki. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#731", "es": "Datos cristalizados de Fanático Dioniso. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#732", "es": "Datos cristalizados de Fanático Ogun.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#734", "es": "Datos cristalizados de Espectro Alilat.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#747", "es": "Datos cristalizados de Tirano Morax. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#748", "es": "Datos cristalizados de Tirano Mitra.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#749", "es": "Datos cristalizados de Tirano Horkos. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#750", "es": "Datos cristalizados de Tirano Asura.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#751", "es": "Datos cristalizados de Tirano Uróboros. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#752", "es": "Datos cristalizados de Tirano Moloch. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#753", "es": "Datos cristalizados de Caído Mitras. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#754", "es": "Datos cristalizados de Segador Orco. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#755", "es": "Datos cristalizados de Dama Asherah. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#756", "es": "Datos cristalizados de Drake Tiamat.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#757", "es": "Datos cristalizados de Nocturno Maya.{8001}No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#758", "es": "Datos cristalizados de Heraldo Mastema. No puede producirse con la tecnología actual."}
+{"key": "Item/ItemInfo#850", "es": "Forma para producir armas. Se halla en el sector Antlia con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#851", "es": "Forma para producir armas. Se halla en el sector Antlia con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#852", "es": "Forma para producir armas. Se halla en el sector Antlia con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#853", "es": "Forma para producir equipo defensivo. Se halla en el sector Antlia con búsqueda tipo A."}
+{"key": "Item/ItemInfo#856", "es": "Forma para crear accesorios y objetos. Se halla en el sector Antlia con búsqueda tipo A."}
+{"key": "Item/ItemInfo#859", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#860", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#861", "es": "Forma para crear objetos curativos. Se halla en el sector Antlia con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#865", "es": "Forma para producir armas. Se halla en el sector Bootes con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#866", "es": "Forma para producir armas. Se halla en el sector Bootes con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#867", "es": "Forma para producir armas. Se halla en el sector Bootes con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#868", "es": "Forma para producir equipo defensivo. Se halla en el sector Bootes con búsqueda tipo A."}
+{"key": "Item/ItemInfo#869", "es": "Forma para producir equipo defensivo. Se halla en el sector Bootes con búsqueda tipo A."}
+{"key": "Item/ItemInfo#870", "es": "Forma para producir equipo defensivo. Se halla en el sector Bootes con búsqueda tipo B."}
+{"key": "Item/ItemInfo#871", "es": "Forma para crear accesorios y objetos. Se halla en el sector Bootes con búsqueda tipo A."}
+{"key": "Item/ItemInfo#872", "es": "Forma para crear accesorios y objetos. Se halla en el sector Bootes con búsqueda tipo A."}
+{"key": "Item/ItemInfo#873", "es": "Forma para crear accesorios y objetos. Se halla en el sector Bootes con búsqueda tipo B."}
+{"key": "Item/ItemInfo#874", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#875", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#876", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#877", "es": "Forma para crear objetos curativos. Se halla en el sector Bootes con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#880", "es": "Forma para producir armas. Se halla en el sector Carina con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#881", "es": "Forma para producir armas. Se halla en el sector Carina con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#882", "es": "Forma para producir armas. Se halla en el sector Carina con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#883", "es": "Forma para producir equipo defensivo. Se halla en el sector Carina con búsqueda tipo A."}
+{"key": "Item/ItemInfo#884", "es": "Forma para producir equipo defensivo. Se halla en el sector Carina con búsqueda tipo A."}
+{"key": "Item/ItemInfo#886", "es": "Forma para crear accesorios y objetos. Se halla en el sector Carina con búsqueda tipo A."}
+{"key": "Item/ItemInfo#887", "es": "Forma para crear accesorios y objetos. Se halla en el sector Carina con búsqueda tipo A."}
+{"key": "Item/ItemInfo#889", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#890", "es": "Forma para crear objetos curativos. Se halla en el sector Carina con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#892", "es": "Forma para producir armas. Se halla en el sector Carina con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#895", "es": "Forma para producir armas. Se halla en el sector Delphinus con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#896", "es": "Forma para producir armas. Se halla en el sector Delphinus con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#897", "es": "Forma para producir armas. Se halla en el sector Delphinus con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#898", "es": "Forma para hacer equipo defensivo. Se halla en el sector Delphinus con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#899", "es": "Forma para hacer equipo defensivo. Se halla en el sector Delphinus con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#900", "es": "Forma para hacer equipo defensivo. Se halla en el sector Delphinus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#901", "es": "Forma para crear accesorios y objetos. Se halla en el sector Delphinus con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#902", "es": "Forma para crear accesorios y objetos. Se halla en el sector Delphinus con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#903", "es": "Forma para crear accesorios y objetos. Se halla en el sector Delphinus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#904", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#905", "es": "Forma para crear objetos curativos. Se halla en el sector Delphinus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#910", "es": "Forma para producir armas. Se halla en el sector Eridanus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#911", "es": "Forma para producir armas. Se halla en el sector Eridanus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#912", "es": "Forma para producir armas. Se halla en el sector Eridanus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#913", "es": "Forma para hacer equipo defensivo. Se halla en el sector Eridanus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#914", "es": "Forma para hacer equipo defensivo. Se halla en el sector Eridanus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#916", "es": "Forma para crear accesorios y objetos. Se halla en el sector Eridanus con búsqueda de tipo A."}
+{"key": "Item/ItemInfo#917", "es": "Forma para crear accesorios y objetos. Se halla en el sector Eridanus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#920", "es": "Piedra brillante para forjar espadas. Se halla en el sector Eridanus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#921", "es": "Forma para crear objetos curativos. Se halla en el sector Eridanus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#925", "es": "Forma para producir armas. Se halla en el sector Fornax con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#926", "es": "Forma para producir armas. Se halla en el sector Fornax con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#927", "es": "Forma para producir armas. Se halla en el sector Fornax con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#928", "es": "Forma para producir equipo defensivo. Se halla en el sector Fornax con búsqueda tipo B."}
+{"key": "Item/ItemInfo#929", "es": "Forma para producir equipo defensivo. Se halla en el sector Fornax con búsqueda tipo B."}
+{"key": "Item/ItemInfo#931", "es": "Forma para crear accesorios y objetos. Se halla en el sector Fornax con búsqueda tipo B."}
+{"key": "Item/ItemInfo#932", "es": "Forma para crear accesorios y objetos. Se halla en el sector Fornax con búsqueda tipo B."}
+{"key": "Item/ItemInfo#934", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#940", "es": "Forma para producir armas. Se halla en el sector Grus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#941", "es": "Forma para producir armas. Se halla en el sector Grus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#942", "es": "Forma para producir armas. Se halla en el sector Grus con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#943", "es": "Forma para producir equipo defensivo. Se halla en el sector Grus con búsqueda tipo B."}
+{"key": "Item/ItemInfo#944", "es": "Forma para producir equipo defensivo. Se halla en el sector Grus con búsqueda tipo B."}
+{"key": "Item/ItemInfo#946", "es": "Forma para crear accesorios y objetos. Se halla en el sector Grus con búsqueda tipo B."}
+{"key": "Item/ItemInfo#947", "es": "Forma para crear accesorios y objetos. Se halla en el sector Grus con búsqueda tipo B."}
+{"key": "Item/ItemInfo#951", "es": "Piedra rara e inestable. Se halla en sectores posteriores a Grus con búsqueda tipo B."}
+{"key": "Item/ItemInfo#955", "es": "Forma para producir armas. Se halla en el sector Horologium con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#956", "es": "Forma para producir armas. Se halla en el sector Horologium con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#957", "es": "Forma para producir armas. Se halla en el sector Horologium con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#958", "es": "Forma para hacer equipo defensivo. Se halla en el sector Horologium con búsqueda tipo B."}
+{"key": "Item/ItemInfo#959", "es": "Forma para hacer equipo defensivo. Se halla en el sector Horologium con búsqueda tipo B."}
+{"key": "Item/ItemInfo#961", "es": "Forma para crear accesorios y objetos. Se halla en el sector Horologium con búsqueda de tipo B."}
+{"key": "Item/ItemInfo#970", "es": "Forma para producir armas. Se halla en el sector Antlia con búsqueda de tipo C."}
+{"key": "Item/ItemInfo#971", "es": "Forma para producir armas. Se halla en el sector Bootes con búsqueda de tipo C."}
+{"key": "Item/ItemInfo#972", "es": "Forma para producir equipo defensivo. Se halla en el sector Carina con búsqueda tipo C."}
+{"key": "Item/ItemInfo#973", "es": "Forma para producir armas. Se halla en el sector Delphinus con búsqueda de tipo C."}
+{"key": "Item/ItemInfo#974", "es": "Forma para hacer equipo defensivo. Se halla en el sector Eridanus con búsqueda de tipo C."}
+{"key": "Item/ItemInfo#975", "es": "Forma para producir armas. Se halla en el sector Fornax con búsqueda de tipo C."}
+{"key": "Item/ItemInfo#976", "es": "Forma para producir equipo defensivo. Se halla en el sector Grus con búsqueda tipo C."}
+{"key": "Item/ItemInfo#977", "es": "Forma para crear accesorios y objetos. Se halla en el sector Horologium con búsqueda de tipo C."}
+{"key": "Item/ItemInfo#978", "es": "Forma para crear objetos curativos. Se halla en todos los sectores con búsqueda de tipo C."}
+{"key": "Item/ItemInfo#979", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#980", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#981", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#982", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#983", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#984", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#985", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#986", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#987", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#988", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#989", "es": "Extra para zona oculta"}
+{"key": "Item/ItemInfo#1034", "es": "Material espacial 185"}
+{"key": "Item/ItemInfo#1035", "es": "Material espacial 186"}
+{"key": "Item/ItemInfo#1036", "es": "Material espacial 187"}
+{"key": "Item/ItemInfo#1037", "es": "Material espacial 188"}
+{"key": "Item/ItemInfo#1038", "es": "Material espacial 189"}
+{"key": "Item/ItemInfo#1039", "es": "Material espacial 190"}
+{"key": "Item/ItemInfo#1040", "es": "Material espacial 191"}
+{"key": "Item/ItemInfo#1041", "es": "Material espacial 192"}
+{"key": "Item/ItemInfo#1042", "es": "Material espacial 193"}
+{"key": "Item/ItemInfo#1043", "es": "Material espacial 194"}
+{"key": "Item/ItemInfo#1044", "es": "Material espacial 195"}
+{"key": "Item/ItemInfo#1045", "es": "Material espacial 196"}
+{"key": "Item/ItemInfo#1046", "es": "Material espacial 197"}
+{"key": "Item/ItemInfo#1047", "es": "Material espacial 198"}
+{"key": "Item/ItemInfo#1048", "es": "Material espacial 199"}
+{"key": "Item/ItemInfo#1049", "es": "Material espacial 200"}
+{"key": "Item/ItemInfo#1058", "es": "Material espacial 209"}
+{"key": "Item/ItemInfo#1059", "es": "Material espacial 210"}
+{"key": "Item/ItemInfo#1060", "es": "Material espacial 211"}
+{"key": "Item/ItemInfo#1061", "es": "Material espacial 212"}
+{"key": "Item/ItemInfo#1062", "es": "Material espacial 213"}
+{"key": "Item/ItemInfo#1063", "es": "Material espacial 214"}
+{"key": "Item/ItemInfo#1064", "es": "Material espacial 215"}
+{"key": "Item/ItemInfo#1065", "es": "Material espacial 216"}
+{"key": "Item/ItemInfo#1066", "es": "Material espacial 217"}
+{"key": "Item/ItemInfo#1067", "es": "Material espacial 218"}
+{"key": "Item/ItemInfo#1068", "es": "Material espacial 219"}
+{"key": "Item/ItemInfo#1069", "es": "Material espacial 220"}
+{"key": "Item/ItemInfo#1070", "es": "Se obtiene de {8069:0005+10} {8068:0024+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1071", "es": "Se obtiene de {8069:0005+10} {8068:0025+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1072", "es": "Se obtiene de {8069:0005+10} {8068:0026+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1073", "es": "Se obtiene de {8069:0005+10} {8068:0027+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1074", "es": "Se obtiene de {8069:0005+10} {8068:0028+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1075", "es": "Se obtiene de {8069:0005+10} {8068:0029+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1076", "es": "Se obtiene de {8069:0005+10} {8068:002A+14} y {8068:002B+14} en el sector Antlia."}
 {"key": "Item/ItemInfo#1077", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1078", "es": "Se obtiene de {8069:0006+10} {8068:002E+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1079", "es": "Se obtiene de {8069:0006+10} {8068:002F+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1080", "es": "Se obtiene de {8069:0006+10} {8068:0034+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1081", "es": "Se obtiene de {8069:0006+10} {8068:0031+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1082", "es": "Se obtiene de {8069:0006+10} {8068:0032+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1083", "es": "Se obtiene de {8069:0006+10} {8068:0033+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1084", "es": "Se obtiene de {8069:0006+10} {8068:0030+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1085", "es": "Se obtiene de {8069:0007+10} {8068:0037+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1086", "es": "Se obtiene de {8069:0007+10} {8068:0038+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1087", "es": "Se obtiene de {8069:0007+10} {8068:0039+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1088", "es": "Se obtiene de {8069:0007+10} {8068:003A+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1089", "es": "Se obtiene de {8069:0007+10} {8068:003B+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1090", "es": "Se obtiene de {8069:0007+10} {8068:003C+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1091", "es": "Se obtiene de {8069:0007+10} {8068:003D+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1092", "es": "Se obtiene de {8069:0007+10} {8068:003E+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1093", "es": "Se obtiene de {8069:0008+10} {8068:0041+14} y {8068:0042+14} en el sector Grus."}
 {"key": "Item/ItemInfo#1094", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1095", "es": "Se obtiene de {8069:0008+10} {8068:0043+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1096", "es": "Se obtiene de {8069:0008+10} {8068:0044+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1097", "es": "Se obtiene de {8069:0008+10} {8068:0045+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1098", "es": "Se obtiene de {8069:0009+10} {8068:0048+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1099", "es": "Se obtiene de {8069:0009+10} {8068:0049+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1100", "es": "Se obtiene de {8069:0009+10} {8068:004A+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1101", "es": "Se obtiene de {8069:0009+10} {8068:004B+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1102", "es": "Se obtiene de {8069:0009+10} {8068:004C+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1103", "es": "Se obtiene de {8069:0009+10} {8068:004D+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1104", "es": "Se obtiene de {8069:0009+10} {8068:004E+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1105", "es": "Se obtiene de {8069:000A+10} {8068:0051+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1106", "es": "Se obtiene de {8069:000A+10} {8068:0052+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1107", "es": "Se obtiene de {8069:000A+10} {8068:0053+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1108", "es": "Se obtiene de {8069:000A+10} {8068:0054+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1109", "es": "Se obtiene de {8069:000A+10} {8068:0055+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1110", "es": "Se obtiene de {8069:000A+10} {8068:0056+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1111", "es": "Se obtiene de {8069:000A+10} {8068:0057+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1112", "es": "Se obtiene de {8069:000A+10} {8068:0058+14} y {8068:0059+14} en el sector Antlia."}
 {"key": "Item/ItemInfo#1113", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1114", "es": "Se obtiene de {8069:000B+10} {8068:005C+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1115", "es": "Se obtiene de {8069:000B+10} {8068:005D+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1116", "es": "Se obtiene de {8069:000B+10} {8068:005E+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1117", "es": "Se obtiene de {8069:000B+10} {8068:005F+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1118", "es": "Se obtiene de {8069:000B+10} {8068:0060+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1119", "es": "Se obtiene de {8069:000B+10} {8068:0061+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1120", "es": "Se obtiene de {8069:0010+10} {8068:0089+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1121", "es": "Se obtiene de {8069:0010+10} {8068:008A+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1122", "es": "Se obtiene de {8069:0010+10} {8068:008B+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1123", "es": "Se obtiene de {8069:0010+10} {8068:008C+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1124", "es": "Se obtiene de {8069:0010+10} {8068:008D+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1125", "es": "Se obtiene de {8069:0010+10} {8068:008E+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1126", "es": "Se obtiene de {8069:0010+10} {8068:0090+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1127", "es": "Se obtiene de {8069:0010+10} {8068:0091+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1128", "es": "Se obtiene de {8069:0010+10} {8068:0092+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1129", "es": "Se obtiene de {8069:0011+10} {8068:0095+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1130", "es": "Se obtiene de {8069:0011+10} {8068:0096+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1131", "es": "Se obtiene de{8001}{8069:0011+10} {8068:0097+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1132", "es": "Se obtiene de {8069:0011+10} {8068:0098+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1133", "es": "Se obtiene de {8069:0011+10} {8068:0099+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1134", "es": "Se obtiene de {8069:0011+10} {8068:009A+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1135", "es": "Se obtiene de {8069:0011+10} {8068:009B+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1136", "es": "Se obtiene de {8069:0011+10} {8068:009C+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1137", "es": "Se obtiene de {8069:0011+10} {8068:009D+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1138", "es": "Se obtiene de {8069:0012+10} {8068:00A0+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1139", "es": "Se obtiene de {8069:0012+10} {8068:00A1+14} en el sector Fornax."}
+{"key": "Item/ItemInfo#1140", "es": "Se obtiene de {8069:0012+10} {8068:00A2+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1141", "es": "Se obtiene de {8069:0012+10} {8068:00A3+14} en el sector Delphinus."}
+{"key": "Item/ItemInfo#1142", "es": "Se obtiene de {8069:0012+10} {8068:00A4+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1143", "es": "Se obtiene de {8069:0012+10} {8068:00A5+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1144", "es": "Se obtiene de {8069:0012+10} {8068:00A6+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1145", "es": "Se obtiene de {8069:0012+10} {8068:00A7+14} en el sector Antlia."}
+{"key": "Item/ItemInfo#1146", "es": "Se obtiene de {8069:0013+10} {8068:00AA+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1147", "es": "Se obtiene de {8069:0013+10} {8068:00AB+14} en el sector Horologium."}
+{"key": "Item/ItemInfo#1148", "es": "Se obtiene de {8069:0013+10} {8068:00AC+14} en el sector Eridanus."}
+{"key": "Item/ItemInfo#1149", "es": "Se obtiene de {8069:0013+10} {8068:00AD+14} en el sector Eridanus."}
 {"key": "Item/ItemInfo#1150", "es": "Sin descripción"}
+{"key": "Item/ItemInfo#1151", "es": "Se obtiene de {8069:0013+10} {8068:00AF+14} en el sector Carina."}
+{"key": "Item/ItemInfo#1152", "es": "Se obtiene de {8069:0013+10} {8068:00B0+14} en el sector Bootes."}
+{"key": "Item/ItemInfo#1153", "es": "Se obtiene de {8069:0014+10} {8068:00B3+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1154", "es": "Se obtiene de {8069:0014+10} {8068:00B4+14} mediante Buscaenemigos."}
+{"key": "Item/ItemInfo#1155", "es": "Se obtiene de {8069:0014+10} {8068:00B5+14} en el sector Grus."}
+{"key": "Item/ItemInfo#1156", "es": "Se obtiene de {8069:0014+10} {8068:00B6+14} en el sector Grus."}
 {"key": "Item/ItemInfo#1161", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1180", "es": "Sin descripción"}
 {"key": "Item/ItemInfo#1201", "es": "Sin descripción"}

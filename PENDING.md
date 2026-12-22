@@ -106,3 +106,12 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Skill/SkillStrData/1#247`, `#255`, `#296`, `Item/ItemInfo#246` (revisor y corrector, naturalidad): frases poco claras que siguen al inglés → ver en el juego.
 - [ ] `Item/ItemInfo#315` a `#319` (traductor, género): «del usuario», masculino genérico.
 - [ ] `Skill/SkillStrData/1#0`, `Item/ItemInfo#263`, `#264` (traductor): parecen relleno → confirmar si se ven.
+
+### Lote objetos-y-equipo-003 (2026-12-22)
+
+- [ ] `Item/ItemInfo#709` (reviewer, sin regla): «de Oscuro Alicia» → «Sin cambio hasta que el usuario decida cómo concuerda el nombre de la raza con el del demonio.». La raza del glosario va en masculino o femenino fijo ante un nombre del otro género (también #398, #399, #478, #541, #542, #638, #692, #703, entre otras): choca E-40 con G-3 y ningún documento dice cuál manda.
+- [ ] `objetos-y-equipo-003` (T-3): quedan 9 avisos de renglones en `Item/ItemInfo` (3 renglones, el inglés tiene 2) → revisar en el juego.
+- [ ] `Item/ItemInfo#1070` a `#1156` (traductor, formato): se supone que `{8069}` inserta la raza y `{8068}` el nombre → ver en el juego cómo se lee con «de».
+- [ ] `Item/ItemInfo#360` a `#758` (corrector, naturalidad): «Datos cristalizados de X. No puede producirse…», en singular porque el sujeto es el objeto. Alternativa: «No pueden producirse».
+- [ ] `Item/ItemInfo#979`, `#1034` a `#1068` (traductor, T-6): parecen relleno → confirmar si se ven.
+- [ ] `Item/ItemInfo#349` (traductor, género): «al usuario», masculino genérico.
