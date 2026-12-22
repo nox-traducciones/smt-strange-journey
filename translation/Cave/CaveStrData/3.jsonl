@@ -1,0 +1,36 @@
+{"key": "Cave/CaveStrData/3#0", "es": "Laboratorio"}
+{"key": "Cave/CaveStrData/3#1", "es": "Tienes:"}
+{"key": "Cave/CaveStrData/3#2", "es": "Elige un objeto para fabricar."}
+{"key": "Cave/CaveStrData/3#3", "es": "Elige un objeto para desechar."}
+{"key": "Cave/CaveStrData/3#6", "es": "{8003:000B}Requiere Formas que no tienes.{8003:0006}"}
+{"key": "Cave/CaveStrData/3#7", "es": "{8003:0002}Solo requiere macca."}
+{"key": "Cave/CaveStrData/3#8", "es": "{8003:0002}Ya se fabricó."}
+{"key": "Cave/CaveStrData/3#9", "es": "Tamaño:"}
+{"key": "Cave/CaveStrData/3#10", "es": "Datos desconocidos. No tienes la Forma."}
+{"key": "Cave/CaveStrData/3#100", "es": "Fabricar"}
+{"key": "Cave/CaveStrData/3#101", "es": "Desechar"}
+{"key": "Cave/CaveStrData/3#102", "es": "Instalar subapps"}
+{"key": "Cave/CaveStrData/3#103", "es": "Hablar"}
+{"key": "Cave/CaveStrData/3#104", "es": "Mover"}
+{"key": "Cave/CaveStrData/3#110", "es": "Espadas"}
+{"key": "Cave/CaveStrData/3#111", "es": "Armas de fuego"}
+{"key": "Cave/CaveStrData/3#112", "es": "Armaduras"}
+{"key": "Cave/CaveStrData/3#113", "es": "Accesorios"}
+{"key": "Cave/CaveStrData/3#114", "es": "Subapps"}
+{"key": "Cave/CaveStrData/3#115", "es": "Objetos"}
+{"key": "Cave/CaveStrData/3#120", "es": "Objetos"}
+{"key": "Cave/CaveStrData/3#121", "es": "Forma"}
+{"key": "Cave/CaveStrData/3#200", "es": "Gasta macca para fabricar objetos."}
+{"key": "Cave/CaveStrData/3#201", "es": "Desecha objetos para ganar macca."}
+{"key": "Cave/CaveStrData/3#202", "es": "Equipa o quita subapps."}
+{"key": "Cave/CaveStrData/3#203", "es": "Habla con los presentes."}
+{"key": "Cave/CaveStrData/3#204", "es": "Ve a otra parte de la nave."}
+{"key": "Cave/CaveStrData/3#210", "es": "Desarrolla espadas."}
+{"key": "Cave/CaveStrData/3#211", "es": "Desarrolla armas de fuego."}
+{"key": "Cave/CaveStrData/3#212", "es": "Desarrolla armaduras."}
+{"key": "Cave/CaveStrData/3#213", "es": "Desarrolla accesorios."}
+{"key": "Cave/CaveStrData/3#214", "es": "Desarrolla subapps."}
+{"key": "Cave/CaveStrData/3#215", "es": "Desarrolla objetos."}
+{"key": "Cave/CaveStrData/3#220", "es": "Desecha armas, armaduras, accesorios y objetos."}
+{"key": "Cave/CaveStrData/3#221", "es": "Desecha Formas."}
+{"key": "Cave/CaveStrData/3#250", "es": "Mira las subapps que tienes."}

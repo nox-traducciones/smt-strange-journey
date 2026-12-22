@@ -4,18 +4,18 @@
  "stage": "Prueba técnica",
  "version": null,
  "lines": 16456,
- "done": 532,
+ "done": 1163,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 746,
-   "done": 0,
+   "done": 615,
    "common": true
   },
   {
    "name": "Objetos y equipo",
    "lines": 3169,
-   "done": 257,
+   "done": 262,
    "common": true
   },
   {
@@ -39,7 +39,7 @@
   {
    "name": "Secundarias",
    "lines": 431,
-   "done": 40,
+   "done": 51,
    "common": true
   },
   {
@@ -90,7 +90,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "3,2 %"
+   "note": "7,1 %"
   },
   {
    "n": 7,

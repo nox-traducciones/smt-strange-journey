@@ -55,3 +55,37 @@ Se deciden al ver la pantalla.
 - [ ] Términos sin fila en el glosario, en `Event/Mission/MissionLog` (traductor y revisor): *Shibboleth*, *Horkos Buster* «Antihorkos», *Madman's Stone* «Piedra del loco», *MK Gun* «pistola MK», *Clement Bell* «Campana de clemencia», *Nuke Warhead* «ojiva nuclear», *+Control Pad* «Cruceta +», *Sidestep* «paso lateral», *Client* «cliente», *warp* «teletransporte» → fijarlos antes de traducir los nombres de objetos.
 - [ ] `Event/Mission/MissionLog#35` (traductor, error del original): texto marcado como eliminado y con un «XX» sin completar → ver si aparece en el juego.
 - [ ] `Event/Mission/MissionLog#8`, `#39` (traductor, término): *Dark* como alineamiento quedó «Oscuridad» y suena raro.
+
+### Lote interfaz-001 (2026-12-22)
+
+Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un renglón (140 px).
+
+- [ ] `Record/RecordMess/0#3` (delicadas, frase hecha, E-23): «Mutual Admiration Society» → «Club de admiración mutua». Se entiende como la frase hecha y cabe; «Sociedad de admiración mutua» mide 148 px. Alternativa: «Sociedad de elogios mutuos», también hecha, pero el texto de la medalla habla de regalos, no de elogios.
+- [ ] `Record/RecordMess/0#5` (delicadas, eslogan, E-23): «Say it with Flowers» → «Dilo con flores». Es el eslogan de las florerías, que existe en español; va de *tú* (E-30). Alternativa: «Dígalo con flores», la forma clásica del anuncio.
+- [ ] `Record/RecordMess/0#9` (delicadas, juego de palabras, E-23): «Sunset Capote» → «El ocaso del capote». «Ocaso» es la puesta de sol y también el final de algo, que es lo que sugiere el título con el torero. Alternativa: «Capote del ocaso», más literal.
+- [ ] `Record/RecordMess/0#10` (delicadas, referencia musical, E-23): «Dirge in G» → «Elegía en sol». Suena a título de una pieza para cuerdas. No se usa «Réquiem», que en el glosario es una habilidad. *Dirge* vuelve a salir en `Enemy/EGrowUnite#23`: conviene la misma palabra. Alternativa: «Marcha fúnebre en sol».
+- [ ] `Record/RecordMess/0#11` (delicadas, referencia, E-23): «Nighty Night, Alice» → «Dulces sueños, Alicia». Es lo que se le dice a un niño al acostarlo y sirve con ironía, como el original. Alternativa: «A dormir, Alicia».
+- [ ] `Record/RecordMess/0#17` (delicadas, referencia bíblica, E-23): «The Fallen Golden Goblet» → «El cáliz de oro caído». «Cáliz de oro» es la expresión de las Biblias en español y coincide con «Cáliz de Babilonia» del glosario. Alternativa: «La caída del cáliz de oro», que recuerda a «la caída de Babilonia».
+- [ ] `Record/RecordMess/0#23` (delicadas, referencia, E-23): «Road Runner» → «Correcaminos». Es el ave y el nombre del dibujo animado en español; el texto de la medalla repite el título (`Record/RecordMess/2#23`). Alternativa: «El Correcaminos», si se quiere apuntar solo al personaje.
+- [ ] `Record/RecordMess/0#35` (delicadas, referencia literaria, E-23): «Through the Looking Glass» → «A través del espejo». Es el título en español del libro de Carroll y sirve para la función de atravesar paredes falsas. Alternativa: «Al otro lado del espejo».
+- [ ] `Record/RecordMess/0#36` (delicadas, referencia, E-23): «Open Sesame» → «Ábrete, sésamo». Es la fórmula del cuento en español. Alternativa: «¡Ábrete, sésamo!», con los signos que el inglés no pone.
+- [ ] `Record/RecordMess/0#43` (delicadas, humor, E-23): «Such Tempting Pits» → «¡Qué fosos tan tentadores!». Mantiene «foso», como `#42` y `#44`; el «qué» exclamativo pide los signos (E-52). Alternativa: «Caer en la tentación», que juega con caer en el foso, pero pierde la palabra.
+- [ ] `Record/RecordMess/0#44` (delicadas, referencia literaria, E-23): «O Brave New Pit!» → «¡Oh, un foso feliz!». *Brave New World* se conoce en español como *Un mundo feliz*: con «un» se reconoce el título. Si en `Record/RecordMess/2#44` *whatever makes you happy* se traduce con «feliz», el chiste se completa. Alternativa: «¡Oh, maravilloso foso nuevo!», más cerca de la frase de Shakespeare.
+- [ ] `Record/RecordMess/0#55` (delicadas, posible referencia, E-23): «Wall Street Kid» → «El chico de Wall Street». Es también el título de un juego de NES sobre la bolsa; la frase se entiende sin conocerlo. Alternativa: dejar «Wall Street Kid», como título.
+- [ ] `Record/RecordMess/0#60` (delicadas, dicho, E-23): «Accidents Will Happen» → «Accidentes que pasan». Juega con «cosas que pasan», el dicho equivalente, y conserva «accidente», que une `#60` con `#62`. Alternativas: «Son cosas que pasan», el dicho tal cual; «Un accidente lo tiene cualquiera», el más natural, pero mide 159 px.
+- [ ] `Record/RecordMess/0#61` (delicadas, juego de palabras, E-23): «Accidentally on Purpose» → «Sin querer queriendo». Es la expresión en español con la misma contradicción, conocida en toda América. Alternativa: «Accidente a propósito», que conserva la palabra «accidente».
+- [ ] `Camp/CampStrData/27#23` (delicadas, referencia al título de la serie, E-23): «Starting New Megami Tensei (tentative title)» → «Se iniciará Nuevo Megami Tensei (título provisional)». En inglés, *New* se entiende y suena a título sin terminar; traducido hace lo mismo, y el nombre de la serie queda intacto. Alternativa: «New Megami Tensei», todo como título.
+
+### Lote interfaz-001 (2026-12-22)
+
+- [ ] `Camp/CampStrData/14#101` (proofreader, sin regla): «Ver datos de demonios enemigos.» → «Consulta los datos de los demonios enemigos.». Las ayudas de menú usan imperativo de tú y esta usa infinitivo; lo mismo pasa en Camp/CampStrData/24#100 y Cave/CaveStrData/1#200.
+- [ ] `interfaz-001` (traductor, T-3): quedan avisos de ancho y renglones en comandos, listas de elementos y estados, títulos de pantalla, medallas y logros → revisar en el juego.
+- [ ] `Keyboard/`, `Camp/CampStrData/18` a `20` y `27` (traductor, término): *password* y *PWD* quedaron como «clave».
+- [ ] `ClearDataSave/CDS_StrData#0` (traductor, término): *Clear Data file* «archivo de juego superado»; «tu hueste empezará en 12» suena literal.
+- [ ] `Record/RecordMess/0#12` a `#15`, `RecordMess/2#13` a `#15` (traductor): *knight* quedó «caballero», no «Jinete».
+- [ ] `Record/RecordMess/0` y `2` (traductor, género): los logros sobre el jugador van en masculino.
+- [ ] `Record/RecordMess/0#128`, `Battle/BattleMess/2#6` (traductor): frase cortada y variable `{806A}` sin documentar en T-1 → ver en el juego.
+- [ ] `Battle/BattleMess/1#4`, `0#9`, `Camp/CampStrData/0#200` (revisor, género): «Invocado» y «sellado» marcan masculino sin saber a quién.
+- [ ] `Record/RecordMess/0#46`, `#70`, `2#21` (revisor, E-10): «Ojeador», «Recadero», «plantar cara».
+- [ ] `Camp/CampStrData/14#101`, `24#100`, `Cave/CaveStrData/1#200` (revisor): las ayudas mezclan infinitivo e imperativo; no hay regla.
+- [ ] `Record/RecordMess/2#19`, `#20` (corrector, E-62): separador de millares sin regla.

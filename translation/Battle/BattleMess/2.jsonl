@@ -1,0 +1,13 @@
+{"key": "Battle/BattleMess/2#0", "es": "{8003:0002}¡{8003:0003}{806C:0001+6}{8003:0002} más de {8003:0003}Fuerza{8003:0002}!"}
+{"key": "Battle/BattleMess/2#1", "es": "{8003:0002}¡{8003:0003}{806C:0002+6}{8003:0002} más de {8003:0003}Magia{8003:0002}!"}
+{"key": "Battle/BattleMess/2#2", "es": "{8003:0002}¡{8003:0003}{806C:0003+6}{8003:0002} más de {8003:0003}Agilidad{8003:0002}!"}
+{"key": "Battle/BattleMess/2#3", "es": "{8003:0002}¡{8003:0003}{806C:0004+6}{8003:0002} más de {8003:0003}Vitalidad{8003:0002}!"}
+{"key": "Battle/BattleMess/2#4", "es": "{8003:0002}¡{8003:0003}{806C:0005+6}{8003:0002} más de {8003:0003}Suerte{8003:0002}!"}
+{"key": "Battle/BattleMess/2#5", "es": "{8003:0002}{8098} ¿Permitir que {8068}{8006+14} cambie una habilidad? (Revisa las descripciones de las habilidades con el {8003:0003}botón Y{8003:0002}.){8001}"}
+{"key": "Battle/BattleMess/2#6", "es": "{8003:0002}{8098} ¡{806A}{8006+14} cambió a {8003:0003}{806D:0001+22}{8003:0002}! (Revisa las descripciones de las habilidades con el {8003:0003}botón Y{8003:0002}.){8001}"}
+{"key": "Battle/BattleMess/2#7", "es": "{8003:0002}{8098} Recibiste {8003:0003}{8067}{8006+14}{8003:0002} de {8068}{8006+14}.{8001}"}
+{"key": "Battle/BattleMess/2#8", "es": "{8003:0002}{8098} ¡Análisis completo: {8003:0003}{8069}{8006+10} {8068}{8006+14}{8003:0002}!{8004:005A}{8001}"}
+{"key": "Battle/BattleMess/2#9", "es": "{8003:0002}¡Subida de nivel!"}
+{"key": "Battle/BattleMess/2#10", "es": "{8003:0002}{8098} {8068}{8006+14} pone cara de decepción..."}
+{"key": "Battle/BattleMess/2#11", "es": "{8003:0002}{8098} ¡Obtienes: {8003:0003}Forma desconocida{8003:0002}!"}
+{"key": "Battle/BattleMess/2#12", "es": "{8003:0002}¡Tu {8003:0003}Demonica{8003:0002} subió de nivel!"}

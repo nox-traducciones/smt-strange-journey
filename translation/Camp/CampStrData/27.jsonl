@@ -1,0 +1,33 @@
+{"key": "Camp/CampStrData/27#0", "es": "{8006:0001}¿Vas a eliminar a {8068}{8006+14}?{8001}"}
+{"key": "Camp/CampStrData/27#1", "es": "{8006:0001}¿Quitar todas las subapps equipadas?{8001}"}
+{"key": "Camp/CampStrData/27#2", "es": "{8006:0001}¿Continuar con esta fusión?{8001}"}
+{"key": "Camp/CampStrData/27#3", "es": "{8006:0001}Fusión exitosa.{8001}Ya puedes invocar a {8068}{8006+14}.{8001}"}
+{"key": "Camp/CampStrData/27#4", "es": "{8006:0001}Ocurrió un accidente de fusión. Ya puedes invocar a {8068}{8006+14}.{8001}"}
+{"key": "Camp/CampStrData/27#5", "es": "{8006:0001}Error: el material no se puede fusionar en su estado actual.{8001}"}
+{"key": "Camp/CampStrData/27#6", "es": "{8006:0001}Error: nivel insuficiente para continuar con esta fusión.{8001}"}
+{"key": "Camp/CampStrData/27#7", "es": "{8006:0001}¿Vas a registrar a {8068}{8006+14}?{8001}"}
+{"key": "Camp/CampStrData/27#8", "es": "{8006:0001}¿Vas a registrar todos los demonios?{8001}"}
+{"key": "Camp/CampStrData/27#9", "es": "{8006:0001}¿Qué quieres hacer?{8001}{8005}Invocar{8001}{8005}Generar clave{8001}{8005}Cancelar{8001}"}
+{"key": "Camp/CampStrData/27#10", "es": "{8006:0001}¿Vas a invocar a {8068}{8006+14}? {8003:0003}Costo: {8097:0001+6} macca. Tienes: {806C:0002+6} macca{8001}"}
+{"key": "Camp/CampStrData/27#11", "es": "{8006:0001}Error: no tienes macca suficiente para invocar a este demonio.{8001}"}
+{"key": "Camp/CampStrData/27#12", "es": "{8006:0001}Error: este demonio ya está en tu hueste.{8001}"}
+{"key": "Camp/CampStrData/27#13", "es": "{8006:0001}Error: no hay espacios disponibles.{8001}"}
+{"key": "Camp/CampStrData/27#14", "es": "{8006:0001}Se invocó a {8068}{8006+14}.{8001}"}
+{"key": "Camp/CampStrData/27#15", "es": "{8006:0001}Ocurrió un accidente de fusión.{8001}"}
+{"key": "Camp/CampStrData/27#16", "es": "{8006:0001}{8003:0001}Clave:{8003:0003}{8001}"}
+{"key": "Camp/CampStrData/27#17", "es": "{8006:0001}Error: tu nivel es inferior al del demonio.{8001}"}
+{"key": "Camp/CampStrData/27#18", "es": "{8006:0001}¿Ingresar una clave en este espacio?{8001}"}
+{"key": "Camp/CampStrData/27#19", "es": "{8006:0001}¿Continuar y sobrescribir?{8001}"}
+{"key": "Camp/CampStrData/27#20", "es": "{8006:0001}¿Continuar con el registro?{8001}"}
+{"key": "Camp/CampStrData/27#21", "es": "{8006:0001}Error: clave no válida.{8001}"}
+{"key": "Camp/CampStrData/27#22", "es": "{8006:0001}Error: faltan dos o más materiales.{8001}"}
+{"key": "Camp/CampStrData/27#23", "es": "{8006:0001}Se iniciará Nuevo Megami Tensei (título provisional). ¿Continuar?{8001}"}
+{"key": "Camp/CampStrData/27#24", "es": "{8006:0001}Error: datos no autorizados.{8001}"}
+{"key": "Camp/CampStrData/27#25", "es": "{8006:0001}Error: memoria insuficiente.{8001}"}
+{"key": "Camp/CampStrData/27#26", "es": "{8006:0001}Error: falló la carga.{8001}"}
+{"key": "Camp/CampStrData/27#27", "es": "{8006:0001}Error: los datos están dañados.{8001}"}
+{"key": "Camp/CampStrData/27#28", "es": "{8006:0001}Error: falló la certificación.{8001}"}
+{"key": "Camp/CampStrData/27#29", "es": "{8006:0001}Error: no se encontró el disco.{8001}"}
+{"key": "Camp/CampStrData/27#30", "es": "{8006:0001}Error: señal demasiado débil.{8001}"}
+{"key": "Camp/CampStrData/27#31", "es": "{8006:0001}Error: versión de SO incompatible.{8001}"}
+{"key": "Camp/CampStrData/27#32", "es": "{8006:0001}Gracias por comprar este título. Esperamos que estés disfrutando Shin Megami Tensei: Strange Journey.{8001}"}

@@ -15,12 +15,12 @@ Todavía no hay una versión para descargar.
 <!-- loc:progress -->
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Interfaz | 746 | 0 | 0,0 % |
-| Objetos y equipo | 3.169 | 257 | 8,1 % |
+| Interfaz | 746 | 615 | 82,4 % |
+| Objetos y equipo | 3.169 | 262 | 8,3 % |
 | Criaturas | 793 | 60 | 7,6 % |
 | Lugares | 69 | 0 | 0,0 % |
 | Historia | 7.672 | 55 | 0,7 % |
-| Secundarias | 431 | 40 | 9,3 % |
+| Secundarias | 431 | 51 | 11,8 % |
 
 **Propio de este juego**
 
