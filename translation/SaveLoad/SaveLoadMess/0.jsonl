@@ -1,0 +1,21 @@
+{"key": "SaveLoad/SaveLoadMess/0#0", "es": "No se pudo acceder a los datos.{8001}Apaga la consola y vuelve a insertar la tarjeta DS.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#1", "es": "No se pudo acceder a los datos. Apaga la consola y vuelve a insertar la tarjeta DS.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#2", "es": "Cargando los datos de juego.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#3", "es": "Carga exitosa.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#4", "es": "No se pudo cargar.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#5", "es": "No hay datos de juego.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#6", "es": "Guardando los datos de juego.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#7", "es": "Guardado exitoso.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#8", "es": "No se pudo guardar.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#9", "es": "Borrando los datos de juego.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#10", "es": "Borrado exitoso.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#11", "es": "No se pudo borrar.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#12", "es": "Los datos de opciones estaban dañados.{8001}Datos borrados.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#13", "es": "Los datos de juego {806C:0001+6} estaban dañados. Se borrarán los datos.{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#14", "es": "Se sobrescribirán los datos. ¿Continuar?{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#15", "es": "El juego terminará sin guardar. ¿Continuar?{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#16", "es": "¿Terminar el juego y volver a la pantalla de título?{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#17", "es": "¿Cargar estos datos de juego?{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#18", "es": "¿Borrar estos datos de juego?{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#19", "es": "Los datos borrados no se pueden recuperar. ¿Borrar estos datos de juego?{8001}"}
+{"key": "SaveLoad/SaveLoadMess/0#20", "es": "¿Cargar este archivo de juego superado y empezar una partida nueva?{8001}"}

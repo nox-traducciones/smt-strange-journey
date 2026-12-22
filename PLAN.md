@@ -76,7 +76,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 - [x] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
-- [ ] Interfaz
+- [x] Interfaz
 - [ ] Objetos y equipo
 - [ ] Criaturas
 - [x] Lugares
