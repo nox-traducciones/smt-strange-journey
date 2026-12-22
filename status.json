@@ -4,7 +4,7 @@
  "stage": "Prueba técnica",
  "version": null,
  "lines": 16456,
- "done": 4171,
+ "done": 4274,
  "sections": [
   {
    "name": "Interfaz",
@@ -15,7 +15,7 @@
   {
    "name": "Objetos y equipo",
    "lines": 3169,
-   "done": 3066,
+   "done": 3169,
    "common": true
   },
   {
@@ -90,7 +90,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "25,3 %"
+   "note": "26,0 %"
   },
   {
    "n": 7,
