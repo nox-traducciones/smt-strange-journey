@@ -15,7 +15,7 @@ Todavía no hay una versión para descargar.
 <!-- loc:progress -->
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Interfaz | 746 | 624 | 83,6 % |
+| Interfaz | 746 | 746 | 100,0 % |
 | Objetos y equipo | 3.169 | 262 | 8,3 % |
 | Criaturas | 793 | 60 | 7,6 % |
 | Lugares | 69 | 69 | 100,0 % |
