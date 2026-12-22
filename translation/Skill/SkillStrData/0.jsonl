@@ -1,5 +1,383 @@
+{"key": "Skill/SkillStrData/0#1", "es": "Agi"}
+{"key": "Skill/SkillStrData/0#2", "es": "Agilao"}
+{"key": "Skill/SkillStrData/0#3", "es": "Agidyne"}
+{"key": "Skill/SkillStrData/0#4", "es": "Maragi"}
+{"key": "Skill/SkillStrData/0#5", "es": "Maragion"}
+{"key": "Skill/SkillStrData/0#6", "es": "Maragidyne"}
+{"key": "Skill/SkillStrData/0#7", "es": "Aliento ígneo"}
+{"key": "Skill/SkillStrData/0#8", "es": "Trisagion"}
+{"key": "Skill/SkillStrData/0#9", "es": "Ragnarok"}
+{"key": "Skill/SkillStrData/0#10", "es": "Bufu"}
+{"key": "Skill/SkillStrData/0#11", "es": "Bufula"}
+{"key": "Skill/SkillStrData/0#12", "es": "Bufudyne"}
+{"key": "Skill/SkillStrData/0#13", "es": "Mabufu"}
+{"key": "Skill/SkillStrData/0#14", "es": "Mabufula"}
+{"key": "Skill/SkillStrData/0#15", "es": "Mabufudyne"}
+{"key": "Skill/SkillStrData/0#16", "es": "Aliento helado"}
+{"key": "Skill/SkillStrData/0#17", "es": "Estallido glacial"}
+{"key": "Skill/SkillStrData/0#18", "es": "Mundo frío"}
+{"key": "Skill/SkillStrData/0#19", "es": "Zio"}
+{"key": "Skill/SkillStrData/0#20", "es": "Zionga"}
+{"key": "Skill/SkillStrData/0#21", "es": "Ziodyne"}
+{"key": "Skill/SkillStrData/0#22", "es": "Mazio"}
+{"key": "Skill/SkillStrData/0#23", "es": "Mazionga"}
+{"key": "Skill/SkillStrData/0#24", "es": "Maziodyne"}
+{"key": "Skill/SkillStrData/0#25", "es": "Descarga"}
+{"key": "Skill/SkillStrData/0#26", "es": "Reino del trueno"}
+{"key": "Skill/SkillStrData/0#27", "es": "Rayo encantador"}
+{"key": "Skill/SkillStrData/0#28", "es": "Garu"}
+{"key": "Skill/SkillStrData/0#29", "es": "Garula"}
+{"key": "Skill/SkillStrData/0#30", "es": "Garudyne"}
+{"key": "Skill/SkillStrData/0#31", "es": "Magaru"}
+{"key": "Skill/SkillStrData/0#32", "es": "Magarula"}
+{"key": "Skill/SkillStrData/0#33", "es": "Magarudyne"}
+{"key": "Skill/SkillStrData/0#34", "es": "Aliento del viento"}
+{"key": "Skill/SkillStrData/0#35", "es": "Viento asesino"}
+{"key": "Skill/SkillStrData/0#36", "es": "Ráfaga floral"}
+{"key": "Skill/SkillStrData/0#37", "es": "Megido"}
+{"key": "Skill/SkillStrData/0#38", "es": "Megidola"}
+{"key": "Skill/SkillStrData/0#39", "es": "Megidolaon"}
+{"key": "Skill/SkillStrData/0#40", "es": "Big bang"}
+{"key": "Skill/SkillStrData/0#41", "es": "Jihad"}
+{"key": "Skill/SkillStrData/0#42", "es": "Cáliz de Babilonia"}
+{"key": "Skill/SkillStrData/0#43", "es": "Ira divina"}
+{"key": "Skill/SkillStrData/0#44", "es": "Juicio"}
+{"key": "Skill/SkillStrData/0#45", "es": "Mar del caos"}
+{"key": "Skill/SkillStrData/0#46", "es": "Kamikaze"}
+{"key": "Skill/SkillStrData/0#47", "es": "Último recurso"}
+{"key": "Skill/SkillStrData/0#48", "es": "Absorción vital"}
+{"key": "Skill/SkillStrData/0#49", "es": "Absor. de maná"}
+{"key": "Skill/SkillStrData/0#50", "es": "Absorción de energía"}
+{"key": "Skill/SkillStrData/0#51", "es": "Cuerno del destino"}
+{"key": "Skill/SkillStrData/0#52", "es": "Descanso eterno"}
+{"key": "Skill/SkillStrData/0#53", "es": "Mudo"}
+{"key": "Skill/SkillStrData/0#54", "es": "Mudoon"}
+{"key": "Skill/SkillStrData/0#55", "es": "Mamudo"}
+{"key": "Skill/SkillStrData/0#56", "es": "Mamudoon"}
+{"key": "Skill/SkillStrData/0#57", "es": "¡Muere por mí!"}
+{"key": "Skill/SkillStrData/0#58", "es": "Hama"}
+{"key": "Skill/SkillStrData/0#59", "es": "Hamaon"}
+{"key": "Skill/SkillStrData/0#60", "es": "Mahama"}
+{"key": "Skill/SkillStrData/0#61", "es": "Mahamaon"}
+{"key": "Skill/SkillStrData/0#62", "es": "Luz justiciera"}
+{"key": "Skill/SkillStrData/0#63", "es": "Dormina"}
+{"key": "Skill/SkillStrData/0#64", "es": "Canción de cuna"}
+{"key": "Skill/SkillStrData/0#65", "es": "Venema"}
+{"key": "Skill/SkillStrData/0#66", "es": "Nube tóxica"}
+{"key": "Skill/SkillStrData/0#67", "es": "Shibaboo"}
+{"key": "Skill/SkillStrData/0#68", "es": "Llanto atador"}
+{"key": "Skill/SkillStrData/0#69", "es": "Marin Karin"}
+{"key": "Skill/SkillStrData/0#70", "es": "Retozar"}
+{"key": "Skill/SkillStrData/0#71", "es": "Maldición de piedra"}
+{"key": "Skill/SkillStrData/0#72", "es": "Aliento de piedra"}
+{"key": "Skill/SkillStrData/0#73", "es": "Bobasma"}
+{"key": "Skill/SkillStrData/0#74", "es": "Mirada intimidante"}
+{"key": "Skill/SkillStrData/0#75", "es": "Makajama"}
+{"key": "Skill/SkillStrData/0#76", "es": "Danza engañosa"}
+{"key": "Skill/SkillStrData/0#77", "es": "Fatigoma"}
+{"key": "Skill/SkillStrData/0#78", "es": "Mar seco"}
+{"key": "Skill/SkillStrData/0#79", "es": "Muerde el polvo"}
+{"key": "Skill/SkillStrData/0#80", "es": "Barajar"}
+{"key": "Skill/SkillStrData/0#81", "es": "Maldición antigua"}
+{"key": "Skill/SkillStrData/0#82", "es": "Terror hostil"}
+{"key": "Skill/SkillStrData/0#83", "es": "Rayo extraño"}
+{"key": "Skill/SkillStrData/0#84", "es": "Rayo enigmático"}
+{"key": "Skill/SkillStrData/0#85", "es": "Rayo de macca"}
+{"key": "Skill/SkillStrData/0#86", "es": "Rayo derrochador"}
+{"key": "Skill/SkillStrData/0#87", "es": "Onda aplastante"}
+{"key": "Skill/SkillStrData/0#101", "es": "Dia"}
+{"key": "Skill/SkillStrData/0#102", "es": "Diarama"}
+{"key": "Skill/SkillStrData/0#103", "es": "Diarahan"}
+{"key": "Skill/SkillStrData/0#104", "es": "Media"}
+{"key": "Skill/SkillStrData/0#105", "es": "Mediarama"}
+{"key": "Skill/SkillStrData/0#106", "es": "Mediarahan"}
+{"key": "Skill/SkillStrData/0#107", "es": "Salvación"}
+{"key": "Skill/SkillStrData/0#108", "es": "Patra"}
+{"key": "Skill/SkillStrData/0#109", "es": "Me Patra"}
+{"key": "Skill/SkillStrData/0#110", "es": "Posumudi"}
+{"key": "Skill/SkillStrData/0#111", "es": "Paraladi"}
+{"key": "Skill/SkillStrData/0#112", "es": "Charmdi"}
+{"key": "Skill/SkillStrData/0#113", "es": "Petradi"}
+{"key": "Skill/SkillStrData/0#114", "es": "Mutudi"}
+{"key": "Skill/SkillStrData/0#115", "es": "Strandi"}
+{"key": "Skill/SkillStrData/0#116", "es": "Bomdi"}
+{"key": "Skill/SkillStrData/0#117", "es": "Amrita"}
+{"key": "Skill/SkillStrData/0#118", "es": "Recarm"}
+{"key": "Skill/SkillStrData/0#119", "es": "Samarecarm"}
+{"key": "Skill/SkillStrData/0#120", "es": "Recarmdra"}
+{"key": "Skill/SkillStrData/0#121", "es": "Tarukaja"}
+{"key": "Skill/SkillStrData/0#122", "es": "Sukukaja"}
+{"key": "Skill/SkillStrData/0#123", "es": "Rakukaja"}
+{"key": "Skill/SkillStrData/0#124", "es": "Caramelo brillante"}
+{"key": "Skill/SkillStrData/0#125", "es": "Dekaja"}
+{"key": "Skill/SkillStrData/0#126", "es": "Tarunda"}
+{"key": "Skill/SkillStrData/0#127", "es": "Sukunda"}
+{"key": "Skill/SkillStrData/0#128", "es": "Rakunda"}
+{"key": "Skill/SkillStrData/0#129", "es": "Debilitar"}
+{"key": "Skill/SkillStrData/0#130", "es": "Dekunda"}
+{"key": "Skill/SkillStrData/0#131", "es": "Plegaria silenciosa"}
+{"key": "Skill/SkillStrData/0#133", "es": "Grito de guerra"}
+{"key": "Skill/SkillStrData/0#134", "es": "Aliento neblinoso"}
+{"key": "Skill/SkillStrData/0#135", "es": "Aliento ácido"}
+{"key": "Skill/SkillStrData/0#136", "es": "Provocar"}
+{"key": "Skill/SkillStrData/0#137", "es": "Vuelco"}
+{"key": "Skill/SkillStrData/0#138", "es": "Alma ofrendada"}
+{"key": "Skill/SkillStrData/0#139", "es": "Tetrakarn"}
+{"key": "Skill/SkillStrData/0#140", "es": "Makarakarn"}
+{"key": "Skill/SkillStrData/0#141", "es": "Tetraja"}
+{"key": "Skill/SkillStrData/0#142", "es": "Carga"}
+{"key": "Skill/SkillStrData/0#143", "es": "Concentrar"}
+{"key": "Skill/SkillStrData/0#144", "es": "Ritual de sangre"}
+{"key": "Skill/SkillStrData/0#145", "es": "Palabra perdida"}
+{"key": "Skill/SkillStrData/0#146", "es": "Sabbatma"}
+{"key": "Skill/SkillStrData/0#147", "es": "Invitación"}
+{"key": "Skill/SkillStrData/0#151", "es": "Acometida"}
+{"key": "Skill/SkillStrData/0#152", "es": "Puño explosivo"}
+{"key": "Skill/SkillStrData/0#153", "es": "Jihad mortal"}
+{"key": "Skill/SkillStrData/0#154", "es": "Furia"}
+{"key": "Skill/SkillStrData/0#155", "es": "Megatón de presión"}
+{"key": "Skill/SkillStrData/0#156", "es": "Golpe de locura"}
+{"key": "Skill/SkillStrData/0#157", "es": "Corte de media luna"}
+{"key": "Skill/SkillStrData/0#158", "es": "Lobotomía auténtica"}
+{"key": "Skill/SkillStrData/0#159", "es": "Dios frenético"}
+{"key": "Skill/SkillStrData/0#160", "es": "Ola de calor"}
+{"key": "Skill/SkillStrData/0#161", "es": "Portamuerte"}
+{"key": "Skill/SkillStrData/0#162", "es": "Estallido de Hades"}
+{"key": "Skill/SkillStrData/0#163", "es": "Garra salvaje"}
+{"key": "Skill/SkillStrData/0#164", "es": "Megagarra"}
+{"key": "Skill/SkillStrData/0#165", "es": "Garra nihil"}
+{"key": "Skill/SkillStrData/0#166", "es": "Corte gigante"}
+{"key": "Skill/SkillStrData/0#167", "es": "Garra axel"}
+{"key": "Skill/SkillStrData/0#168", "es": "Garras de locura"}
+{"key": "Skill/SkillStrData/0#169", "es": "Rompecolmillos"}
+{"key": "Skill/SkillStrData/0#170", "es": "Puño onírico"}
+{"key": "Skill/SkillStrData/0#171", "es": "Tiranía"}
+{"key": "Skill/SkillStrData/0#172", "es": "Puño bomba"}
+{"key": "Skill/SkillStrData/0#173", "es": "Emboscada"}
+{"key": "Skill/SkillStrData/0#174", "es": "Getsu-ei"}
+{"key": "Skill/SkillStrData/0#175", "es": "Zan-ei"}
+{"key": "Skill/SkillStrData/0#176", "es": "Plaga"}
+{"key": "Skill/SkillStrData/0#177", "es": "Destello ocultista"}
+{"key": "Skill/SkillStrData/0#178", "es": "Garra aturdidora"}
+{"key": "Skill/SkillStrData/0#179", "es": "Garra venenosa"}
+{"key": "Skill/SkillStrData/0#180", "es": "Acom. de agujas"}
+{"key": "Skill/SkillStrData/0#181", "es": "Envite infernal"}
+{"key": "Skill/SkillStrData/0#182", "es": "Gran embestida"}
+{"key": "Skill/SkillStrData/0#183", "es": "Arma antimotines"}
+{"key": "Skill/SkillStrData/0#184", "es": "Asalto de agujas"}
+{"key": "Skill/SkillStrData/0#185", "es": "Lluvia de flechas"}
+{"key": "Skill/SkillStrData/0#186", "es": "Arco celestial"}
+{"key": "Skill/SkillStrData/0#187", "es": "Aguja onírica"}
+{"key": "Skill/SkillStrData/0#188", "es": "Aguja tóxica"}
+{"key": "Skill/SkillStrData/0#189", "es": "Trabalenguas"}
+{"key": "Skill/SkillStrData/0#190", "es": "Ataque encantador"}
+{"key": "Skill/SkillStrData/0#191", "es": "Tiroteo"}
+{"key": "Skill/SkillStrData/0#192", "es": "Lluvia fugaz"}
+{"key": "Skill/SkillStrData/0#201", "es": "Tiro ígneo"}
+{"key": "Skill/SkillStrData/0#202", "es": "Tiro de llamas"}
+{"key": "Skill/SkillStrData/0#203", "es": "Tiro infernal"}
+{"key": "Skill/SkillStrData/0#204", "es": "Ráfaga ígnea"}
+{"key": "Skill/SkillStrData/0#205", "es": "Ráfaga de llamas"}
+{"key": "Skill/SkillStrData/0#206", "es": "Ráfaga infernal"}
+{"key": "Skill/SkillStrData/0#207", "es": "Tiro helado"}
+{"key": "Skill/SkillStrData/0#208", "es": "Tiro de escarcha"}
+{"key": "Skill/SkillStrData/0#209", "es": "Tiro gélido"}
+{"key": "Skill/SkillStrData/0#210", "es": "Ráfaga helada"}
+{"key": "Skill/SkillStrData/0#211", "es": "Ráfaga de escarcha"}
+{"key": "Skill/SkillStrData/0#212", "es": "Ráfaga gélida"}
+{"key": "Skill/SkillStrData/0#213", "es": "Tiro eléctrico"}
+{"key": "Skill/SkillStrData/0#214", "es": "Tiro de rayo"}
+{"key": "Skill/SkillStrData/0#215", "es": "Tiro de descarga"}
+{"key": "Skill/SkillStrData/0#216", "es": "Ráfaga eléctrica"}
+{"key": "Skill/SkillStrData/0#217", "es": "Ráfaga de rayos"}
+{"key": "Skill/SkillStrData/0#218", "es": "Ráfaga de descargas"}
+{"key": "Skill/SkillStrData/0#219", "es": "Tiro de viento"}
+{"key": "Skill/SkillStrData/0#220", "es": "Tiro de vendaval"}
+{"key": "Skill/SkillStrData/0#221", "es": "Tiro de tormenta"}
+{"key": "Skill/SkillStrData/0#222", "es": "Ráfaga de viento"}
+{"key": "Skill/SkillStrData/0#223", "es": "Ráfaga de vendaval"}
+{"key": "Skill/SkillStrData/0#224", "es": "Ráfaga de tormenta"}
+{"key": "Skill/SkillStrData/0#225", "es": "Copia antimotines"}
+{"key": "Skill/SkillStrData/0#226", "es": "Freischutz"}
+{"key": "Skill/SkillStrData/0#227", "es": "Bala gimiente"}
+{"key": "Skill/SkillStrData/0#228", "es": "Tiro de precisión"}
+{"key": "Skill/SkillStrData/0#229", "es": "Tiro al punto débil"}
+{"key": "Skill/SkillStrData/0#230", "es": "Gratitud"}
+{"key": "Skill/SkillStrData/0#231", "es": "Ataque aéreo"}
+{"key": "Skill/SkillStrData/0#232", "es": "Fuego cruzado"}
+{"key": "Skill/SkillStrData/0#233", "es": "Desperado"}
+{"key": "Skill/SkillStrData/0#234", "es": "Tiro BQ"}
+{"key": "Skill/SkillStrData/0#235", "es": "Tiro lascivo"}
+{"key": "Skill/SkillStrData/0#236", "es": "Atadura de sombra"}
+{"key": "Skill/SkillStrData/0#237", "es": "Bala de roca"}
+{"key": "Skill/SkillStrData/0#238", "es": "Di buenas noches"}
+{"key": "Skill/SkillStrData/0#239", "es": "Tiro de calor"}
+{"key": "Skill/SkillStrData/0#240", "es": "Tiro a la cabeza"}
+{"key": "Skill/SkillStrData/0#241", "es": "Tiro a la pierna"}
+{"key": "Skill/SkillStrData/0#242", "es": "Lisiar"}
+{"key": "Skill/SkillStrData/0#243", "es": "Tiro al brazo"}
+{"key": "Skill/SkillStrData/0#244", "es": "Rayo de luz terrestre"}
+{"key": "Skill/SkillStrData/0#245", "es": "Rayo de luz lunar"}
+{"key": "Skill/SkillStrData/0#246", "es": "Puñetazo felino"}
+{"key": "Skill/SkillStrData/0#247", "es": "Escáner de almas"}
+{"key": "Skill/SkillStrData/0#248", "es": "Invocar aliados"}
+{"key": "Skill/SkillStrData/0#251", "es": "Gehena"}
+{"key": "Skill/SkillStrData/0#252", "es": "Furia de cuernos"}
+{"key": "Skill/SkillStrData/0#253", "es": "Ensueño"}
+{"key": "Skill/SkillStrData/0#254", "es": "Luz del orden"}
+{"key": "Skill/SkillStrData/0#255", "es": "Atracón"}
+{"key": "Skill/SkillStrData/0#256", "es": "Ir de compras"}
+{"key": "Skill/SkillStrData/0#257", "es": "Picada aérea"}
+{"key": "Skill/SkillStrData/0#258", "es": "Mordisco"}
+{"key": "Skill/SkillStrData/0#259", "es": "Asura Roga"}
+{"key": "Skill/SkillStrData/0#260", "es": "Ashura"}
+{"key": "Skill/SkillStrData/0#261", "es": "Llama negra"}
+{"key": "Skill/SkillStrData/0#262", "es": "Ciclo de desastres"}
+{"key": "Skill/SkillStrData/0#263", "es": "Rayo salvaje"}
+{"key": "Skill/SkillStrData/0#264", "es": "Onda infecciosa"}
+{"key": "Skill/SkillStrData/0#265", "es": "Tiro único"}
+{"key": "Skill/SkillStrData/0#266", "es": "Tiro a la cabeza"}
+{"key": "Skill/SkillStrData/0#267", "es": "Ataque aéreo"}
+{"key": "Skill/SkillStrData/0#268", "es": "Madre Tierra"}
+{"key": "Skill/SkillStrData/0#269", "es": "Azul puro"}
+{"key": "Skill/SkillStrData/0#270", "es": "Melodía del ocaso"}
+{"key": "Skill/SkillStrData/0#271", "es": "Ritual ilusorio"}
+{"key": "Skill/SkillStrData/0#272", "es": "Vórtice maligno"}
+{"key": "Skill/SkillStrData/0#273", "es": "Ultraviolencia"}
+{"key": "Skill/SkillStrData/0#274", "es": "Laberinto"}
+{"key": "Skill/SkillStrData/0#275", "es": "Hachazo"}
+{"key": "Skill/SkillStrData/0#276", "es": "Sueño de Cleophys"}
+{"key": "Skill/SkillStrData/0#277", "es": "Luz de despedida"}
+{"key": "Skill/SkillStrData/0#278", "es": "Banquete del terror"}
+{"key": "Skill/SkillStrData/0#279", "es": "Asalto al refrigerador"}
+{"key": "Skill/SkillStrData/0#280", "es": "Picada aérea"}
+{"key": "Skill/SkillStrData/0#281", "es": "Mordisco"}
+{"key": "Skill/SkillStrData/0#282", "es": "Asura Roga"}
+{"key": "Skill/SkillStrData/0#283", "es": "Ashura"}
+{"key": "Skill/SkillStrData/0#284", "es": "Llama negra"}
+{"key": "Skill/SkillStrData/0#285", "es": "Ataque celestial"}
+{"key": "Skill/SkillStrData/0#286", "es": "Ataque de lluvia"}
+{"key": "Skill/SkillStrData/0#287", "es": "Abnegación"}
+{"key": "Skill/SkillStrData/0#288", "es": "Viento inmaculado"}
+{"key": "Skill/SkillStrData/0#289", "es": "Gran lamento"}
+{"key": "Skill/SkillStrData/0#290", "es": "Juicio"}
+{"key": "Skill/SkillStrData/0#291", "es": "Mel Faize"}
+{"key": "Skill/SkillStrData/0#292", "es": "Canto del pecador"}
+{"key": "Skill/SkillStrData/0#293", "es": "Tormenta megido"}
+{"key": "Skill/SkillStrData/0#294", "es": "Mano derecha"}
+{"key": "Skill/SkillStrData/0#295", "es": "Flecha celestial"}
+{"key": "Skill/SkillStrData/0#296", "es": "Réquiem"}
+{"key": "Skill/SkillStrData/0#297", "es": "Fuego del averno"}
+{"key": "Skill/SkillStrData/0#298", "es": "Mano izquierda"}
+{"key": "Skill/SkillStrData/0#299", "es": "Embestida del caos"}
+{"key": "Skill/SkillStrData/0#300", "es": "Sueño de locura"}
 {"key": "Skill/SkillStrData/0#301", "es": "MAG"}
+{"key": "Skill/SkillStrData/0#302", "es": "Inicio de la razón"}
+{"key": "Skill/SkillStrData/0#303", "es": "Gran diluvio"}
+{"key": "Skill/SkillStrData/0#304", "es": "Beso de la madre"}
+{"key": "Skill/SkillStrData/0#305", "es": "Mem Aleph"}
+{"key": "Skill/SkillStrData/0#306", "es": "Mem Aleph"}
+{"key": "Skill/SkillStrData/0#307", "es": "Mem Aleph"}
+{"key": "Skill/SkillStrData/0#308", "es": "Onda de muerte"}
+{"key": "Skill/SkillStrData/0#309", "es": "Asura Roga"}
+{"key": "Skill/SkillStrData/0#310", "es": "E.N.D."}
+{"key": "Skill/SkillStrData/0#311", "es": "Ataque de sombra"}
+{"key": "Skill/SkillStrData/0#312", "es": "Adaptación"}
+{"key": "Skill/SkillStrData/0#313", "es": "Puerta Agi"}
+{"key": "Skill/SkillStrData/0#314", "es": "Puerta Bufu"}
+{"key": "Skill/SkillStrData/0#315", "es": "Puerta Zio"}
+{"key": "Skill/SkillStrData/0#316", "es": "Puerta Garu"}
+{"key": "Skill/SkillStrData/0#317", "es": "Materia oscura"}
+{"key": "Skill/SkillStrData/0#318", "es": "Barajar"}
 {"key": "Skill/SkillStrData/0#319", "es": "Fuego"}
 {"key": "Skill/SkillStrData/0#320", "es": "Hielo"}
+{"key": "Skill/SkillStrData/0#321", "es": "Rayo"}
 {"key": "Skill/SkillStrData/0#322", "es": "Viento"}
 {"key": "Skill/SkillStrData/0#323", "es": "Luz"}
+{"key": "Skill/SkillStrData/0#324", "es": "Oscuridad"}
+{"key": "Skill/SkillStrData/0#325", "es": "Tormenta megido"}
+{"key": "Skill/SkillStrData/0#326", "es": "Canto del pecador"}
+{"key": "Skill/SkillStrData/0#327", "es": "Puerta Agi"}
+{"key": "Skill/SkillStrData/0#328", "es": "Puerta Bufu"}
+{"key": "Skill/SkillStrData/0#329", "es": "Puerta Zio"}
+{"key": "Skill/SkillStrData/0#330", "es": "Puerta Garu"}
+{"key": "Skill/SkillStrData/0#331", "es": "Beso de la madre"}
+{"key": "Skill/SkillStrData/0#332", "es": "Jihad"}
+{"key": "Skill/SkillStrData/0#333", "es": "Diarama"}
+{"key": "Skill/SkillStrData/0#334", "es": "Ataque celestial"}
+{"key": "Skill/SkillStrData/0#335", "es": "Mamudoon"}
+{"key": "Skill/SkillStrData/0#336", "es": "Mahamaon"}
+{"key": "Skill/SkillStrData/0#337", "es": "Ciclo de desastres"}
+{"key": "Skill/SkillStrData/0#338", "es": "Big bang"}
+{"key": "Skill/SkillStrData/0#339", "es": "Caramelo brillante"}
+{"key": "Skill/SkillStrData/0#340", "es": "Juicio de hierro"}
+{"key": "Skill/SkillStrData/0#341", "es": "Golpe desesperado"}
+{"key": "Skill/SkillStrData/0#342", "es": "Aliento"}
+{"key": "Skill/SkillStrData/0#351", "es": "Resistir físico"}
+{"key": "Skill/SkillStrData/0#352", "es": "Anular físico"}
+{"key": "Skill/SkillStrData/0#353", "es": "Repeler físico"}
+{"key": "Skill/SkillStrData/0#354", "es": "Absorber físico"}
+{"key": "Skill/SkillStrData/0#355", "es": "Resistir disparo"}
+{"key": "Skill/SkillStrData/0#356", "es": "Anular disparo"}
+{"key": "Skill/SkillStrData/0#357", "es": "Repeler disparo"}
+{"key": "Skill/SkillStrData/0#358", "es": "Absorber disparo"}
+{"key": "Skill/SkillStrData/0#359", "es": "Resistir fuego"}
+{"key": "Skill/SkillStrData/0#360", "es": "Anular fuego"}
+{"key": "Skill/SkillStrData/0#361", "es": "Repeler fuego"}
+{"key": "Skill/SkillStrData/0#362", "es": "Absorber fuego"}
+{"key": "Skill/SkillStrData/0#363", "es": "Resistir hielo"}
+{"key": "Skill/SkillStrData/0#364", "es": "Anular hielo"}
+{"key": "Skill/SkillStrData/0#365", "es": "Repeler hielo"}
+{"key": "Skill/SkillStrData/0#366", "es": "Absorber hielo"}
+{"key": "Skill/SkillStrData/0#367", "es": "Resistir electricidad"}
+{"key": "Skill/SkillStrData/0#368", "es": "Anular electricidad"}
+{"key": "Skill/SkillStrData/0#369", "es": "Repeler electricidad"}
+{"key": "Skill/SkillStrData/0#370", "es": "Absorber electricidad"}
+{"key": "Skill/SkillStrData/0#371", "es": "Resistir viento"}
+{"key": "Skill/SkillStrData/0#372", "es": "Anular viento"}
+{"key": "Skill/SkillStrData/0#373", "es": "Repeler viento"}
+{"key": "Skill/SkillStrData/0#374", "es": "Absorber viento"}
+{"key": "Skill/SkillStrData/0#375", "es": "Resistir maldición"}
+{"key": "Skill/SkillStrData/0#376", "es": "Anular maldición"}
+{"key": "Skill/SkillStrData/0#377", "es": "Resistir expulsión"}
+{"key": "Skill/SkillStrData/0#378", "es": "Anular expulsión"}
+{"key": "Skill/SkillStrData/0#379", "es": "Anular mente"}
+{"key": "Skill/SkillStrData/0#380", "es": "Anular nervios"}
+{"key": "Skill/SkillStrData/0#381", "es": "Poten. de fuego"}
+{"key": "Skill/SkillStrData/0#382", "es": "Ampl. de fuego"}
+{"key": "Skill/SkillStrData/0#383", "es": "Poten. de hielo"}
+{"key": "Skill/SkillStrData/0#384", "es": "Ampl. de hielo"}
+{"key": "Skill/SkillStrData/0#385", "es": "Poten. electric."}
+{"key": "Skill/SkillStrData/0#386", "es": "Ampl. eléctrica"}
+{"key": "Skill/SkillStrData/0#387", "es": "Poten. de viento"}
+{"key": "Skill/SkillStrData/0#388", "es": "Ampl. de viento"}
+{"key": "Skill/SkillStrData/0#389", "es": "Último aliento"}
+{"key": "Skill/SkillStrData/0#390", "es": "Alma inmortal"}
+{"key": "Skill/SkillStrData/0#391", "es": "Contrataque"}
+{"key": "Skill/SkillStrData/0#392", "es": "Represalia"}
+{"key": "Skill/SkillStrData/0#393", "es": "Ayuda vital"}
+{"key": "Skill/SkillStrData/0#394", "es": "Ayuda de maná"}
+{"key": "Skill/SkillStrData/0#395", "es": "Grito victorioso"}
+{"key": "Skill/SkillStrData/0#396", "es": "Manantial de vida"}
+{"key": "Skill/SkillStrData/0#397", "es": "Paso de chakra"}
+{"key": "Skill/SkillStrData/0#398", "es": "Avizor"}
+{"key": "Skill/SkillStrData/0#399", "es": "Vigilante"}
+{"key": "Skill/SkillStrData/0#400", "es": "Sonambulismo"}
+{"key": "Skill/SkillStrData/0#401", "es": "Maldición de Laplace"}
+{"key": "Skill/SkillStrData/0#402", "es": "Preparación"}
+{"key": "Skill/SkillStrData/0#403", "es": "Ampl. de disparo"}
+{"key": "Skill/SkillStrData/0#405", "es": "Autorrecuperación"}
+{"key": "Skill/SkillStrData/0#406", "es": "Autodaño"}
+{"key": "Skill/SkillStrData/0#407", "es": "Pecado eterno"}
+{"key": "Skill/SkillStrData/0#408", "es": "Imbatible"}
+{"key": "Skill/SkillStrData/0#409", "es": "Poten. física"}
+{"key": "Skill/SkillStrData/0#410", "es": "Ampl. física"}
+{"key": "Skill/SkillStrData/0#411", "es": "Poten. de disparo"}
+{"key": "Skill/SkillStrData/0#412", "es": "Poten. de cura"}
+{"key": "Skill/SkillStrData/0#413", "es": "Ampl. de cura"}
+{"key": "Skill/SkillStrData/0#414", "es": "Extra de vida"}
+{"key": "Skill/SkillStrData/0#415", "es": "Aumento de vida"}
+{"key": "Skill/SkillStrData/0#416", "es": "Fuente de vida"}
+{"key": "Skill/SkillStrData/0#417", "es": "Extra de maná"}
+{"key": "Skill/SkillStrData/0#418", "es": "Aumento de maná"}
+{"key": "Skill/SkillStrData/0#419", "es": "Fuente de maná"}
