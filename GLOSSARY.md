@@ -59,7 +59,7 @@ Por sección. *Oficial* (G-1), con el nombre de la fuente, o *decidido* por el u
 | Extra Missions | misiones extra | Decidido 2026-12-22 |  |
 | Sub App | subapp | Decidido 2026-12-22 | Femenino: «una subapp». |
 | Main App | app principal | Decidido 2026-12-22 |  |
-| automap | automapa | Decidido 2026-12-22 |  |
+| automap | mapa automático | Nocturne HD (*Auto Map*) | Como *Automap* (G-1). |
 | Action Window | ventana de acción | Decidido 2026-12-22 |  |
 | demoness | diablesa | Decidido 2026-12-22 |  |
 | hee-human | hu-jii-mano | Decidido 2026-12-22 |  |
@@ -219,7 +219,6 @@ Por sección. *Oficial* (G-1), con el nombre de la fuente, o *decidido* por el u
 | Enigma | Enigma | SMT V (raza) | Raza. |
 | UMA | Críptido | SMT V (raza) | Raza. |
 | Zealot | Fanático | glosario de SMT IV:A (raza) | Raza. Nocturne HD tiene la misma palabra, pero es un título del protagonista; coincide en el español. |
-| Human | Humano | SMT V (raza) | Raza. También «el humano» en general. |
 | Cyber | Ciber | glosario de SMT IV:A (raza) | Raza. No se vio ningún demonio de esta raza. |
 | Meta | Meta | SMT V (raza) | Raza. No se vio ningún demonio de esta raza. |
 
@@ -1548,6 +1547,7 @@ También son palabras corrientes, así que no se fijan: `loc.py` no lee esta tab
 
 | Palabra | Español | Fuente | Nota |
 |---|---|---|---|
+| Human | Humano | SMT V (raza) | Raza. También «el humano» en general. |
 | Formless | Sin forma | Decidido 2026-12-22 | Demonio. |
 | Sergeant | Sargento | Decidido 2026-12-22 | Demonio. |
 | Crew | Tripulante | Decidido 2026-12-22 | Etiqueta: «Tripulante A». |
