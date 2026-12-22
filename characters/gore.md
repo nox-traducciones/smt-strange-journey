@@ -1,0 +1,45 @@
+# Gore
+
+Es el comandante de la misión (*Commander Gore*, `Opening/0#21`). Las claves van sin el prefijo `Event/EventMessage`, salvo las de `Battle/`. El juego le pone dos nombres, «Commander Gore» y «Gore»: son la misma persona, y la ficha vale para los dos.
+
+- **Género:** masculino. Lo marca el juego: *The commander leading a field op himself* (`ControlRoom/0#308`), *too dangerous for him* (`ControlRoom/0#345`).
+- **Trato (aprobado 2026-12-22):** *tú* a cada tripulante y *ustedes* a cualquier grupo. Es igual en los dos registros (E-30).
+  - **Con el protagonista:** *tú*. Es su superior, pero cercano: bromea con que le hayan dicho que no se tome confianzas (`Opening/0#50`) y le habla de forma personal (`DungeonGimmic07/4#202`). Lo llama siempre con `{8065:0003+15}`, solo o con *Crewman* (`Opening/0#46`, `ControlRoom/7#105`), y también *soldier* (`Mission003/0#0`). Esas fórmulas no cambian el trato.
+  - **Con los demás tripulantes, incluido Jimenez:** *tú*, también en las órdenes y los regaños (`ControlRoom/0#105`, `ControlRoom/0#139`, `Deck/0#10`). Casi siempre habla al grupo: *ustedes* (`ControlRoom/0#102`, `Deck/0#36`).
+  - **Con Zelenin:** *usted*. La nombra por el rango y le agradece con más formalidad (`Opening/0#32`), y ella también le habla de usted. Cuando les habla a ella y a Jimenez a la vez, *ustedes* (`Deck/0#42`).
+  - **Con Arthur:** *tú*, por el nombre, como a un miembro más del equipo (`ControlRoom/0#77`, `ControlRoom/7#91`). Arthur le contesta de *usted*.
+  - **Con el Proyecto Conjunto, que está por encima de él:** *usted*; habla en nombre del equipo, en *nosotros* (`Opening/0#22`).
+  - **Con los demonios:** *tú*, y *ustedes* a varios (`Battle/Event/BtlEvent01#0`).
+  - **Cómo le hablan a él:** la tripulación, con *Sir* y *Commander* (`ControlRoom/0#104`, `ControlRoom/0#130`): *usted*, por proponer en la ficha de cada uno. Jimenez es la excepción, de *tú*.
+  - Alternativa: *usted* con todos, más militar. Se pierde la cercanía, y se parecería a Arthur, que es el frío.
+- **Registro A** (`speaker` «Commander Gore», códigos `{801E:0259}` y `{801E:02A9}`: `Opening/0`, `Deck/0`, `ControlRoom/0`, `DungeonGimmic01/2`, `Hospital/0`, `DungeonGimmic07/4#178` a `#196`...): militar, directo y enérgico.
+  - En las órdenes, imperativos y frases cortas, con muchas exclamaciones: *Analysis and report!* (`ControlRoom/0#63`), *You two, fall back!* (`DungeonGimmic01/2#52`). En español, imperativo directo, sin rodeos ni cortesía añadida.
+  - En las exposiciones, frases completas, claras y ordenadas, sin tecnicismos de más (`Opening/0#24`, `Deck/0#0`, `Deck/0#51`).
+  - En las arengas, sube el tono y habla en *nosotros*: es sincero, no pomposo (`ControlRoom/0#102`, `Deck/0#36`).
+  - Se preocupa por su gente: felicita, agradece y pregunta cómo están (`ControlRoom/0#127`, `ControlRoom/0#143`, `DungeonGimmic01/2#55`).
+  - Humor seco y breve (`ControlRoom/0#107`, `Deck/0#10`). Se ríe una sola vez (`Opening/0#50`).
+  - Lo inesperado lo indigna más que lo asusta: *This is ludicrous...!* (`ControlRoom/0#65`), *Preposterous* (`ControlRoom/0#137`).
+  - `DungeonGimmic07/4#178` a `#187`: la misma voz de mando, más dura y grandilocuente. No se suaviza.
+- **Registro B** (`speaker` «Gore», código `{801E:0263}`: `Battle/Event/BtlEvent04`, `DungeonGimmic04/2`, `DungeonGimmic05/9`, `DungeonGimmic06/0`, `DungeonGimmic07/4#198` a `#207`, `DungeonGimmic08/0`, `ControlRoom/7`): pausado, grave y reflexivo. Casi no exclama, y los puntos suspensivos cortan casi todas las líneas. Vocabulario más elevado, pero moderno: no es el registro de época de E-32. Tiene dos matices:
+  - **B1** (`Battle/Event/BtlEvent04#0`, `DungeonGimmic04/2#163` a `#179`, `DungeonGimmic05/9#47` a `#88`, `DungeonGimmic06/0#16`): distante, sin calidez ni fórmulas militares. Unas líneas son sentencias seguras y casi sin contracciones (`DungeonGimmic04/2#167`); otras, preguntas y frases a medias (`DungeonGimmic05/9#88`). La persona gramatical se deja como está en el original, aunque extrañe (`DungeonGimmic04/2#165`, `#169`).
+  - **B2** (`DungeonGimmic07/4#198` a `#207`, `DungeonGimmic08/0`, `ControlRoom/7`): solemne, pero cálido y personal, con el *nosotros* de A y algunas contracciones. Pide y explica más de lo que ordena (`ControlRoom/7#96`, `ControlRoom/7#99`). Los avisos por radio son llanos y prácticos (`DungeonGimmic07/4#206`, `#207`): no se elevan.
+- **Muletillas y tics:**
+  - Llama la atención del grupo antes de hablar: *Strike team...*, *All right...*, *Attention, all hands* (`ControlRoom/0#102`, `ControlRoom/0#137`, `ControlRoom/0#150`).
+  - Lema de la misión, con variantes: el destino de la Tierra o del mundo depende de nosotros, o está en nuestros hombros (`ControlRoom/0#57`, `#154`, `#175`; `DungeonGimmic01/2#90`; en B, `DungeonGimmic07/4#203`). Conviene que se reconozca como la misma idea.
+  - *I'm counting on you*, *We're counting on you* (`Opening/0#50`, `ControlRoom/0#122`).
+  - Felicita corto: *Excellent work*, *Well done*, *Good job* (`ControlRoom/0#152`, `Deck/0#83`).
+  - Jerga de radio y de mando: *Copy that*, *do you read?*, *Talk to me!*, *ASAP*, *on the double* (`ControlRoom/0#103`, `#105`, `#111`, `#121`). Solo en A.
+  - Llama *men* y *soldier* a su gente (`ControlRoom/0#124`, `#139`). En la tripulación hay mujeres, y él mismo dice *ladies and gentlemen* (`ControlRoom/0#102`): *men* es un genérico, no un grupo de hombres.
+  - En B2 repite fórmulas de una escena a otra: *Then I have no choice*, *In this Schwarzwelt... As well as on Earth...* (`ControlRoom/7#102`, `#108`, `#109`). Se traducen igual cada vez.
+  - No tartamudea. Cuando el original corta la frase con puntos suspensivos, los cortes se conservan (`DungeonGimmic01/2#66`, `ControlRoom/7#141`).
+- **Groserías:** muy pocas y suaves, solo en A y bajo presión: *Damn!* (`ControlRoom/0#77`), *Dammit!* (`DungeonGimmic01/2#59`), *Get your asses to sickbay!* (`ControlRoom/0#142`, la más fuerte) y *Why in God's name...?* (`ControlRoom/0#113`). En B, ninguna. No insulta a su gente.
+- **Ejemplos:**
+  - A, arenga: `ControlRoom/0#102`, *We have to get ourselves out of this jam.*
+  - A, orden: `ControlRoom/0#121`, *Get to the deck, on the double!*
+  - A, cercano: `Opening/0#50`, *Were you warned not to get too friendly with me...? Hahaha...*
+  - B1: `DungeonGimmic06/0#16`. B2: `DungeonGimmic08/0#10`.
+- **Al traducir:**
+  - `ControlRoom/7#103`, `#106`, `#110`, `#113`, `#116`, `#121`, `#124` y `DungeonGimmic04/2#170`, `#171` traen dentro las opciones del jugador (después de `{8005}`): esas no son la voz de Gore.
+  - Textos repetidos: `Deck/0#42` y `#45` están también en `Hospital/0#2` y `#5` y en `Labo/0#2` y `#5`. `Mission003/0` y `Mission012/0` son casi iguales, y varias de `ControlRoom/7#102` a `#126` se repiten entre sí.
+  - Llevan el nombre «Voice», pero por la escena parecen suyas: `DungeonGimmic07/4#176` (A), `DungeonGimmic05/9#45` y `#87` (B1) y `ControlRoom/7#76` (B2, confirmada por `ControlRoom/7#77`).
+- **Fuente:** sus 176 líneas (105 «Commander Gore» y 71 «Gore», 160 textos distintos), leídas completas, en `Battle/Event/BtlEvent01` y `04`, y en los `Event/EventMessage*` de `ControlRoom`, `Deck`, `DungeonGimmic01`, `04`, `05`, `06`, `07` y `08`, `Hospital`, `Labo`, `Mission003`, `Mission012` y `Opening`; más las líneas vecinas y las que lo nombran.

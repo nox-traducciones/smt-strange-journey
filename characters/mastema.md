@@ -1,0 +1,43 @@
+# Mastema
+
+Las claves van sin el prefijo `Event/EventMessage`; `DG02` a `DG08` abrevia `DungeonGimmic02` a `DungeonGimmic08`.
+
+- **Género:** masculino. Lo marca el narrador, con *his* y *he* (`DG02/3#82`, `DG03/1#45`, `DG07/4#81`), y los demás lo nombran con *he* y *him* (Zelenin, `DG02/3#85`; Kato, `ControlRoom/2#176`). Él no habla de su género. Es un ángel: *angel* y *herald* también van en masculino.
+- **Trato (aprobado 2026-12-22):** *tú* con cada persona y *ustedes* con cualquier grupo, igual en los dos registros (E-30).
+  - **Con el protagonista: tú.** Habla como un mensajero divino a un ser humano: desde arriba, aunque con cortesía. Lo llama siempre con `{8065:0002+15}`, sin rango, o *human* (`DG03/1#12`) y *son of man* (`DG07/4#68`).
+  - **Con Zelenin: tú.** Es atento y paternal con ella (`DG07/4#41`). La llama por su nombre, sin rango ni título, y una vez *daughter of man* (`DG07/4#37`). Que ella le hable de usted encaja: ella pide consejo y agradece, y él guía. El trato desigual es intencional.
+  - **Con Jimenez: tú.** Mantiene la cortesía, con ironía, aunque el otro lo insulte (`DG03/0#37` a `#47`).
+  - **Con los demás:** *tú* a uno solo (`DG08/4#7`) y *ustedes* a la tripulación o a los humanos en general (`DG07/4#33`, `DG03/1#31`). Si le habla a su Señor, *tú*, como en una oración; en `DG07/4#74` solo lo invoca.
+  - **Motivo del tú:** el original no usa *sir*, *ma'am* ni rangos con nadie, y el *tú* conserva el tono bíblico. La cortesía se marca con el vocabulario y la sintaxis, no con *usted*. Alternativa: *usted* con los humanos lo haría más diplomático, pero sonaría forzado en el registro B.
+- **Registro A** (`DG02`, `DG03`, `DG07/4`, `DG08/0`, `DG08/4#1`; casi todas sus líneas): solemne, sereno y persuasivo, de predicador culto. Se aplica E-32: elevado, pero moderno.
+  - Frases completas y pausadas, casi sin contracciones en inglés, con *shall*, *let us*, *I know not* (`DG02/0#79`) y *given unto me* (`DG07/4#58`). No usa *thou* ni *thee*: es menos arcaico que otros ángeles.
+  - Alterna frases breves con explicaciones largas, a modo de sermón (`DG03/1#19`, `DG07/4#60`).
+  - Vocabulario religioso constante: *Lord*, *Holy Spirit*, *messengers*, *sons of man*, *repent*.
+  - Aconseja, advierte y sugiere más de lo que ordena. Deja que el otro decida, pero orienta la respuesta (`DG02/3#76`, `DG03/1#28`).
+  - Hay condescendencia y superioridad bajo la cortesía (`DG02/0#71`, `DG02/0#75`, `DG07/4#52`). Se conservan tan sutiles como en el original: ni se suavizan ni se subrayan.
+  - Su ironía es fina (`DG03/0#39` a `#43`, `DG02/7#50`). Se ríe poco: *Hahaha...*, *Hah!* (`DG03/0#41`, `DG03/0#47`).
+  - Exclama rara vez, casi siempre por júbilo, sorpresa o esfuerzo (`DG08/0#100`, `DG07/4#66`, `DG02/3#83`).
+  - Las pocas líneas más llanas y con contracciones no se elevan de más (`DG03/0#59`, `DG03/1#27`).
+- **Registro B** (`DG08/4#2` a `#11`): violento y directo, sin cortesía.
+  - Gritos, gruñidos alargados (*Urrrrrrrrgh!*), preguntas airadas e insultos (`DG08/4#3`). En `#4` a `#11`, además, frases cortadas con puntos suspensivos: los cortes se conservan (E-22).
+  - El vocabulario sigue siendo culto y de resonancia bíblica: no pasa a lo coloquial ni a la jerga. El trato no cambia.
+- **Muletillas y tics:**
+  - Puntos suspensivos en unas dos de cada tres líneas: abren la frase, hacen una pausa medida o dejan una insinuación. «......» es un silencio.
+  - Se despide con bendiciones y buenos deseos: *God be with you* (`DG02/0#49`), *May the Lord be with you* (`DG03/1#35`), *May the Lord's protection be with you...* (`DG03/0#59`).
+  - Pide prudencia: *Be safe*, *Be careful*, *take care that...* (`DG02/0#46`, `DG02/0#73`, `DG07/4#20`).
+  - Cierra con preguntas que buscan asentimiento: *no?*, *correct?*, *yes?* (`DG02/7#50`, `DG03/1#48`, `DG07/4#52`). En español conviene variarlas y no copiar el «, ¿sí?», que recuerda a Zelenin.
+  - Interjecciones contenidas: *Hm...*, *Ahh*, *My, my* (`DG07/4#23`), *Oho!* (`DG07/4#66`), *Hohohh!* (`DG07/4#70`).
+  - Nombra lugares y cosas con rodeos en vez del término técnico: *land of blight*, *land of leisure*, *iron ship* (`DG02/0#65`, `DG03/1#14`, `DG07/4#33`).
+  - Declara sus emociones con palabras elevadas: *I lament...*, *I am gladdened...* (`DG02/0#69`, `DG03/1#16`).
+- **Groserías:** ninguna. Sus insultos son cultos: *loathsome*, *unsightly* (`DG03/1#28`, `DG03/1#24`); en el registro B, *paltry*, *wretched* (`DG08/4#2`, `DG08/4#3`). No se cambian por groserías.
+- **Ejemplos:**
+  - `DG02/0#48`, cortesía solemne: *Our situation is shared. It is natural that we help each other.*
+  - `DG03/0#43`, ironía: *I think you and I can get along splendidly.*
+  - `DG02/0#75`, reproche suave: *...Human nature in action. Are you not being a bit too rebellious?*
+  - `DG08/4#3`, registro B.
+- **Al traducir:**
+  - `DG02/0#72`, `DG03/1#15`, `DG03/1#41`, `DG07/4#64` y `DG07/4#67` traen dentro las opciones del jugador (tras `{8005}`): esas no son su voz.
+  - Repiten el mismo texto, en todo o en parte: `DG03/1#16` y `#37`, `#17` y `#38`, `#18` y `#39`, `#19` y `#32` (en `#32`, *it is long been* es una errata por *it has long been*).
+  - *Son of man*, *daughter of man* y *sons of man* también los dicen otros personajes: van como en el glosario.
+  - Son suyas, aunque figuren con otro `speaker`: `DG02/0#62`, `DG02/7#48`, `DG03/0#35`, `DG03/1#10`, `DG07/4#18` y `DG08/4#0` (`Voice`), `DG02/3#73` (`???`), y `DG02/3#70` y `#72` (`Crew`). Van con esta ficha.
+- **Fuente:** las 129 líneas con `speaker` «Mastema», leídas completas (`DG02`, `DG03`, `DG07` y `DG08`), las nueve anteriores, las vecinas de cada escena y las de otros que lo nombran.

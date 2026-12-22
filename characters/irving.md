@@ -1,0 +1,56 @@
+# Irving
+
+Es el científico que dirige el laboratorio y el equipo de suministros de la nave. Las claves van sin el prefijo `Event/EventMessage`, salvo las que empiezan por `Mission` (`Event/Mission/`) y `RecordMess` (`Record/`).
+
+- **Género:** masculino. Lo marcan los demás, con *he* y *him*: Gore (`ControlRoom/0#147`), Zelenin (`DungeonGimmic03/1#107`), Chen (`Labo/0#385`) y el equipo de asalto (`DungeonGimmic01/0#31`). Él dice *I'm yer man* (`Labo/0#387`).
+- **Trato (aprobado 2026-12-22):** *tú* con cada persona y *ustedes* con cualquier grupo (*y'all*, *you guys*, *you boys*). Es igual en los tres registros (E-30).
+  - **Con el protagonista: tú.** Es campechano y afectuoso desde el principio, también cuando lo apura o lo regaña (`Labo/0#186`, `Labo/0#192`). Lo llama por el nombre, sin rango, o con apelativos: *cowboy*, *partner*, *pardner*, *boy*, *darlin'* (`DungeonGimmic02/0#6`, `Labo/0#170`, `Labo/0#25`, `DungeonGimmic01/2#122`). En `ControlRoom/0#199` lo nombra en masculino (*he*, *his*).
+  - **Con Arthur: tú.** Lo llama por el nombre, bromea y le habla con toda confianza (`ControlRoom/0#201`, `ControlRoom/0#234`). Arthur le contesta de *usted*.
+  - **Con Gore: usted**, como el resto de la tripulación. Es una previsión: ninguna de sus líneas va dirigida a Gore. Al hablar de él dice *Commander Gore* o *the Commander*.
+  - **Con Zelenin: tú.** No usa su rango: *little lady*, y la consuela con franqueza (`Labo/0#64`, `Labo/0#66`).
+  - **Con Chen, su aprendiz: tú,** de maestro a alumna, con cariño y bromas (`Labo/0#86`, `Labo/0#128`).
+  - **Con Jimenez y los demás tripulantes: tú** (`ControlRoom/4#128`, *Listen, friend*).
+  - **En la oración: tú** (`Labo/0#132`, `Labo/0#158`).
+  - **Motivo:** el original no usa *sir*, *ma'am* ni fórmulas de respeto con nadie. Alternativa: *usted* de campo, muy vaquero, pero suena regional, y con el protagonista se perdería la cercanía.
+- **Acento:** es su rasgo más visible: el inglés rural del sur de Estados Unidos, de vaquero. Está en casi todas las líneas.
+  - Pronunciación: *ya* y *yer*, sin la *g* final (*gettin'*), *fer*, *git*, *li'l*, *mah*, *mebbe*, *awright*, *outta*, *'bout*.
+  - Gramática: *ain't*, *them demons*, *this here's*, dobles negaciones (`Labo/0#192`, `Labo/0#228`).
+  - Vocabulario: *howdy*, *y'all*, *reckon*, *varmint*, *critter*, *rustle up*, *fixin' to*, *plumb*, *mighty*, *anyhoo*, *doohickey*.
+  - Reglas que lo cubren: la voz, la jerga y los tics se conservan (E-21, E-22) y los modismos llevan un equivalente natural (E-20), sin regionalismos marcados de ningún país (E-10, E-13).
+  - **Decidido 2026-12-22:** el acento se nota en el vocabulario, los modismos y el ritmo; no se escribe (nada de *pa'* ni *na'*).
+- **Registro A, el habitual** (todas las líneas que no están en B ni en C): casual, ruidoso y entusiasta.
+  - Es un científico que habla como un ranchero: explica lo técnico con palabras de todos los días y se salta los detalles y la jerga técnica (`Labo/0#28`, `ControlRoom/0#234`). Sabe de lo que habla: el contraste es la gracia, no la ignorancia.
+  - Comparaciones de campo y de animales, a menudo como chiste: *like shootin' fish in a barrel* (`Labo/0#32`), *happier'n a pig in its wallow* (`Labo/0#53`), *lower'n a rattlesnake's belly* (`Labo/0#212`), el potro (`Labo/0#210`). También frases hechas y refranes (`Labo/0#44`, `Labo/0#84`, `Labo/0#222`).
+  - Presume de su trabajo con humor (`Labo/0#90`, `Labo/0#156`) y habla de sus inventos con ternura: *beaut*, *puppy*, *baby* (`Labo/0#46`, `Labo/0#72`, `Labo/0#99`).
+  - Tiene ideas chapadas a la antigua sobre lo que es «un hombre de verdad» (`Labo/0#210`, `Labo/0#215`, `Labo/0#379`). Se conservan como en el original.
+  - En los momentos serios baja el volumen y es llano, sincero y preocupado, sin perder el acento (`Labo/0#62`, `Labo/0#188`, `Labo/0#190`, `Labo/0#250` a `#255`). Con rabia, frases cortas y groserías (`Labo/0#178`).
+- **Registro B** (`Labo/0#100`, `#102`, `#103`, `#105`, `#119`, `#130`, `#139`, `#238`, `#240`, `#242`, `#337`, `#340`, `#344`, `#348`, `#353`, `#374`): febril y ansioso.
+  - Frases entrecortadas con puntos suspensivos, repeticiones y gritos: *Gimme... Gimme...!* (`Labo/0#344`), *More! MORE!* (`Labo/0#238`), un jadeo escrito (`Labo/0#353`). Los cortes se conservan (E-22).
+  - Mantiene el acento, pero casi sin chistes de campo. A ratos se pone grandilocuente (`Labo/0#100`, `Labo/0#130`).
+- **Registro C** (`Labo/0#106`, `#108`, `#109`, `#111`, `#120`, `#132`, `#140`, `#158`, `#244`, `#246`, `#336`, `#339`, `#343`, `#347`, `#352`, `#373`): solemne, sereno y ceremonioso, según E-32.
+  - Vocabulario religioso (*Lord*, *grace*), *Let us...*, *we shall...*, casi sin contracciones, y habla en *nosotros*. Llama *Brother* + nombre al protagonista (`Labo/0#109`, `Labo/0#120`, `Labo/0#140`, `Labo/0#244`): no cambia el trato.
+  - Nada de humor, modismos ni groserías. Del acento queda un resto suelto (*ya*, *yer*, *developin'*: `Labo/0#109`, `Labo/0#111`, `Labo/0#244`), y otras líneas no tienen ninguno (`Labo/0#108`, `Labo/0#246`, `Labo/0#343`). Ese resto no se refleja en la ortografía.
+- **Muletillas y tics:**
+  - Saluda con *Howdy* (8 veces: `ControlRoom/0#232`, `Labo/0#74`) y se despide a su manera: *Happy trails!* (`DungeonGimmic02/0#9`).
+  - Remata con *y'hear?* (`DungeonGimmic01/2#46`, `Labo/0#33`, `Labo/0#234`) y refuerza con *I tell ya* (`Labo/0#60`, `Labo/0#202`).
+  - Vive pendiente de la *forma*: la pide, la elogia y vuelve al tema en cualquier conversación. La llama *juicy*, *sweet*, *li'l* (`Labo/0#37`, `Labo/0#90`, `Labo/0#342`).
+  - Manda a la gente a trabajar: *Go get 'em!*, *Now git!* (`Labo/0#44`, `Labo/0#117`, `Labo/0#236`).
+  - Gritos y risas propias: *Yeeeeeeee-hawww!*, *Whoo!*, *Woo-ha!*, *Hawhawhaw!* (`Labo/0#15`, `Labo/0#27`, `Labo/0#372`, `Labo/0#202`).
+  - Se le escapa algo y se corrige o se disculpa: *Lucky fer--I mean, a dang shame* (`Labo/0#32`); también `Labo/0#15` y `Labo/0#28`.
+- **Groserías:** suaves y frecuentes en A. Lo normal es el eufemismo, *dang* y *dern* (13 veces: `Labo/0#28`, `Labo/0#32`), y *tarnation* (`Labo/0#176`). Más fuertes, pero pocas: *hell* (`Labo/0#60`, `Labo/0#215`, `Labo/0#218`, `Labo/0#248`), *damn* (`Labo/0#90`), *Dammit!* (`Labo/0#178`), *piss* (`Labo/0#41`) y *work our butts off* (`Labo/0#390`). En B, *Hell yeah!* (`Labo/0#103`), *Kick some ass!* (`Labo/0#340`) y *kickass* (`Labo/0#344`). En C, ninguna.
+  - La diferencia entre *dang* y *damn* se conserva (E-22). Con *hell* se aplica E-24.
+- **Ejemplos:**
+  - A: `Labo/0#53`, *This is great! I'm happier'n a pig in its wallow! Uh, no pun intended.*
+  - A: `Labo/0#90`, *Think I'll have me a cup of joe and marvel at how damn good I am...*
+  - A, serio: `Labo/0#190`.
+  - B: `Labo/0#344`, *Gimme... Gimme...! Awright... Let's go!*
+  - C: `Labo/0#108`, *I will hone my skills. [...] Let us support one another's efforts...*
+- **Al traducir:**
+  - Bromas delicadas (E-23): el cerdo y el tocino (`Labo/0#53`, `Labo/0#182`) y la rana (`Labo/0#41`).
+  - *boys*, *men* y *you guys* son genéricos: en el equipo hay mujeres. Chen es mujer (*little lady*, *gal*: `Labo/0#33`, `Labo/0#166`).
+  - `Labo/0#201`, `#251` y `#254` traen dentro las opciones del jugador (tras `{8005}`): esas no son su voz.
+  - No son diálogo, sino notas internas: `Labo/0#172` (*Same as above*) y el comienzo de `Labo/0#377` (*Temporary message...*).
+  - Erratas del original, que no son acento: *prepatory* (`Labo/0#12`), *standing'* (`DungeonGimmic02/0#6`), *expermentin'* (`Labo/0#176`), *high- caliber* y *tire- lessly* (`Labo/0#244`), *we're work* (`Labo/0#390`).
+  - Repiten el mismo texto en parte: `Labo/0#166` y `#168`, `#350` y `#380`, `#351` y `#377`, `#162` y `#387`.
+  - Son suyas, aunque no lleven su nombre: `DungeonGimmic01/2#44` (`Voice`) y `#45` (`Crew`), la nota `MissionLog#6` y las citas firmadas *-Irving* de `RecordMess/2#73` a `#90` y `#103` a `#105`. Van con esta ficha, en registro A; el resto del texto de esos récords no es su voz.
+- **Fuente:** las 162 líneas con `speaker` «Irving», leídas completas (`ControlRoom`, `DungeonGimmic01`, `DungeonGimmic02` y `Labo`), las citadas en el punto anterior, las vecinas y las de otros que le hablan o lo nombran.

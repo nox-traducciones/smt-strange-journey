@@ -9,3 +9,10 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-22** Pruebas en melonDS.
 - **2026-12-22** STYLE.md: se deja la base completa del kit y se suman dos reglas de *SMT IV: Apocalypse*: las exclamaciones con «demonios» (E-24) y el registro de época (E-32).
 - **2026-12-22** GitHub: las mismas reglas que las demás traducciones.
+- **2026-12-22** Glosario aprobado: las filas oficiales, los patrones por familia y lo propio del juego. *Blight* no sigue a la fuente oficial («Plaga»), porque aquí envenena; *Haunt* → «Cazador» y *Mute* → «Mudez» sí la siguen.
+- **2026-12-22** *Demon Source*: «F.» y el nombre del demonio en las listas («F. Metatrón»); en frases, «la fuente de Metatrón».
+- **2026-12-22** Los nombres que no caben van completos hasta verlos en melonDS; entonces se abrevian.
+- **2026-12-22** Género y trato aprobados en las 23 fichas. Kato e Irving tutean a Arthur; Williams, Chen, Zoe, Anthony y Zelenin le hablan de *usted*. Las voces de negociación tutean al jugador, salvo Gentle (*usted*). El jugador tutea a los demonios.
+- **2026-12-22** Voces de negociación: se marca el género de quien habla solo donde lo marca el inglés (E-41).
+- **2026-12-22** El acento de Irving se nota en el vocabulario y el ritmo, sin escribirlo. Las palabras en español de Jimenez se conservan, salvo *vatos*. *Retard* (`Enemy/Talk/TalkToneYoung#116`) → «imbécil».
+- **2026-12-22** Las ocho apps eliminadas y las notas internas del inglés (*Same as above*, *For Old Visor*...) son relleno (T-6).

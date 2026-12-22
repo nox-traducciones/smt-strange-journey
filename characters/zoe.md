@@ -1,0 +1,44 @@
+# Zoe
+
+Es la doctora de la enfermería (*sickbay*). Las claves van sin el prefijo `Event/EventMessage`; las que solo llevan número (`#101`) son de `Hospital/0`.
+
+- **Género:** femenino. Lo marca una sola línea, y por contexto: *Sounded like she was really shook up...* (Kato, `ControlRoom/3#159`), sobre la llamada que ella hace desde la enfermería en `ControlRoom/3#79`. Nadie más la nombra con pronombre, y nada lo contradice.
+  - En español se nota sobre todo en su profesión, que menciona a menudo: *as a doctor* (`ControlRoom/3#92`, `#125`, `#140`), *a doctor to the core* (`#118`). También al hablar de sí misma: *so scared* (`#28`), *grateful* (`#85`), *envious* (`#136`), *fed up* (`#125`).
+- **Trato (aprobado 2026-12-22):** es igual en los tres registros (E-30).
+  - **Con el protagonista: tú.** Le habla con franqueza desde el principio, le confía lo que no dice en voz alta y se preocupa por él (`#55`, `#59`, `#76`, `#158`). Nunca lo llama por el nombre ni por el rango: conviene no agregar vocativos (E-3). Lo nombra en masculino: *a military man* (`#54`, `#188`). Alternativa: *usted*, de doctora a paciente, pero se perdería la complicidad.
+  - **Con los mandos (Gore y Arthur): usted.** A Arthur le informa y le pide permiso (`ControlRoom/3#79`, `ControlRoom/3#90`), y lo llama solo por el nombre, sin fórmulas de respeto. Coincide con la propuesta para Williams y con el *usted* de Arthur. A Gore nunca le habla directamente: es una deducción, por el respeto con que lo nombra (*Commander Gore*, *the Commander*: `#51`, `#76`, `#154`).
+  - **Con los demás tripulantes: tú;** al grupo, *ustedes*. Tutea también a los pacientes (`#43`). Los nombra sin rango (`#70`, `#118`). A ella la llaman *Doctor Zoe* (Wolf, `#73`, `#139`), *Dr. Zoe* (Chen, `Labo/0#225`) o *Zoe* (Maebe, `#83`).
+- **Registro A, el habitual** (casi todas sus líneas): culta, serena y franca. Usa contracciones y frases bien armadas, con términos médicos precisos que no explica de más. Nada de jerga militar.
+  - **En los partes** (código `{801E:0262}`; `ControlRoom/3#90`, `ControlRoom/3#113`, `ControlRoom/5#249`, `#39`): clara y profesional, a menudo en *we*, por el equipo médico. Reconoce sin rodeos lo que no sabe.
+  - **En la conversación** (código `{801E:02B9}`, `#49` a `#158`): piensa en voz alta, con ironía cansada. Desconfía de la guerra, del dinero y del exceso de confianza (`#62`, `#105`, `#112`), y dice lo que «no debería decir» (`#52`, `#76`, `#125`).
+    - Cuida al otro sin sentimentalismo: el consejo es breve y directo (`#59`, `#64`, `#94`, `#101`, `#135`).
+    - **La curiosidad clínica:** lo raro le interesa más de lo que la asusta (`#49`, `#74`, `#99`). Cuando se entusiasma con examinar a alguien, enumera pruebas y se le escapa una risa baja, algo inquietante (`#119`, `#127`). Es humor negro dicho con calma: ni se explica ni se vuelve vulgar.
+  - **En el tutorial** (`#164` a `#175`): breve, amable y práctica. No debe sonar a manual.
+  - **Cuando está alterada** (`ControlRoom/3#79`, `#23`, `#25`, `#28`, `#30`): frases cortadas, tartamudeo y exclamaciones. Es una excepción, y se conserva el contraste con su calma.
+- **Registro B** (`#144`, `#146`, `#148`): exaltada y vehemente, con vocabulario grandilocuente (*brilliantly*, *vibrant*, *wonderful*). Exclamaciones y puntos suspensivos seguidos. No pasa a lo coloquial. Crece de `#144` a `#146`, y en `#148` vuelven la ironía y la risa: se conserva la progresión.
+- **Registro C** (`#150`, `#152`): solemne, sereno y ceremonioso, según E-32. Sin contracciones, con *I cannot fathom*, *strength of arms*, *guard your life with care*. Sin exclamaciones, ironía ni risa.
+- **Muletillas y tics** (registro A):
+  - *As a doctor...*, *Medically speaking...*, *From a medical standpoint...* (`ControlRoom/3#92`, `#80`, `#89`, `#125`, `#140`). Es su marca: conviene «como doctora» siempre igual.
+  - *Interesting*, *very interesting* (`#49`, `#74`, `#127`, `#184`).
+  - La risa escrita: *Heheheh...* (`#97`, `#127`), más larga en `#119` y `#148`. Siempre baja y con puntos suspensivos; en español, «Jejeje...», con el largo del original.
+  - Anuncia su opinión: *Honestly*, *Personally*, *To be honest* (`#52`, `#76`, `#85`).
+  - Se corrige o matiza a mitad de camino: *Er, well, sort of...* (`ControlRoom/3#90`), *I mean...* (`#59`, `#76`, `#186`).
+  - Preguntas que deja abiertas (`#64`, `#82`, `#91`).
+  - Puntos suspensivos en tres de cada cuatro líneas: pausa, ironía o duda. Muchas frases empiezan con ellos.
+  - Fuera de los momentos en que está alterada y del registro B, casi no usa exclamaciones (`#43` y `#112`).
+  - Resalta una palabra en mayúsculas (*HOW*, `#56`; *TOO*, `#91`). El énfasis pasa a la palabra que lo lleva en español (E-56).
+- **Groserías:** ninguna. Lo más fuerte es *nonsense* y *stupidity* (`#112`). *They put her through hell* (`#70`) no es una grosería, y Wolf la cita en `#73`: las dos tienen que coincidir y conservar la palabra «infierno».
+- **Ejemplos:**
+  - A, parte: `ControlRoom/3#90`, *Er, well, sort of...*
+  - A, consejo: `#59`, *But you won't get much done if you're dead.*
+  - A, humor negro: `#97`, *...Though maybe greedy people taste better to demons... Heheheh...*
+  - A, curiosidad clínica: `#118`, *Sad, isn't it? I'm a doctor to the core.*
+  - B: `#144`. C: `#150`.
+- **Al traducir:**
+  - `#53`, `#134`, `#164` y `#166` traen dentro las opciones del jugador (tras `{8005}`): esas no son su voz.
+  - En el tutorial, sus líneas se alternan con avisos del sistema sin `speaker` (`#168`, `#170`, `#172`, `#174`, `#176`): son impersonales y no llevan su tono.
+  - `#184` a `#190` (código `{801E:029A}`) son otra versión de la conversación de `#49` a `#55`, con los mismos temas y otras palabras: los giros comunes se traducen parecidos (*to the core* / *through and through*, `#54` y `#188`; *get along*, `#55` y `#189`). `#190` repite el comienzo de `#186`.
+  - `#109` (*Same as above*) no es diálogo, sino una nota interna.
+  - Errata del original: *hands- on* (`#119`).
+  - `Medical Crew` (código `{801E:0278}`: `ControlRoom/0#138`, `#7`, `#11`) es otra voz: no lleva esta ficha, ni sirve para el género de Zoe.
+- **Fuente:** sus 80 líneas, leídas completas: 74 en `Hospital/0`, 4 en `ControlRoom/3` y 2 en `ControlRoom/5`; más las vecinas de cada escena, las de Wolf y Maebe en la enfermería y las que la nombran.

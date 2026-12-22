@@ -18,4 +18,4 @@ Una ficha por personaje que habla (`nombre.md`). Si el juego tiene líneas que d
 
 ## Voces compartidas
 
-Si una misma línea la dicen personajes de distinto género (STYLE E-41), la ficha de esa voz describe el registro, las muletillas y cómo trata al jugador, y nunca marca el género de quien habla.
+Si una misma línea la dicen personajes de distinto género (STYLE E-41), la ficha de esa voz describe el registro, las muletillas y cómo trata al jugador, y solo marca el género de quien habla en las líneas donde lo marca el inglés.

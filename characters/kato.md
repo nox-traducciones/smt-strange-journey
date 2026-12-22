@@ -1,0 +1,45 @@
+# Kato
+
+Las claves van sin el prefijo `Event/EventMessage`; `DG03`, `DG05` y `DG09` abrevian `DungeonGimmic03`, `05` y `09`. Los demás lo nombran con `{8066:028C+14}`.
+
+- **Género:** masculino. Lo marca el narrador, dos veces: *his right hand* (`ControlRoom/7#262`) y *with his left* (`ControlRoom/7#264`). Nadie más lo nombra con pronombre, y nada lo contradice.
+  - En español se nota al hablar de sí mismo: *so mad at myself* (`ControlRoom/0#316`), *so awed* (`ControlRoom/0#345`), *military officer* (`ControlRoom/3#164`), *a failure as a soldier* (`ControlRoom/6#256`).
+- **Trato (aprobado 2026-12-22):** es igual en los tres registros (E-30).
+  - **Con el protagonista: tú.** Le habla de compañero a compañero: le confía sus dudas, le pide opinión y le desea suerte (`ControlRoom/0#343`, `ControlRoom/0#346`, `ControlRoom/7#260`). Lo llama con `{8065:0003+15}`, sin rango; solo en el registro B usa `{8065:0002+15}` (`ControlRoom/7#236`). *An uptight guy* (`ControlRoom/7#263`) lo nombra en masculino.
+  - **Con Gore: usted.** Le dice *Sir* y *Commander*, y contesta como en un parte (`ControlRoom/0#125`, `ControlRoom/0#146`, `ControlRoom/0#158`). Encaja con la ficha de Gore, que lo tutea.
+  - **Con Arthur: tú.** Es lo menos claro. Le informa y le pide instrucciones (`DG03/4#31`), pero sin fórmulas de respeto, y cuando le habla de forma directa lo hace con confianza: *C'mon... Hurry it up already...!* (`ControlRoom/5#59`), *Answer me!* (`ControlRoom/6#172`), también `ControlRoom/7#225`. Arthur le contesta de *usted*. Alternativa: *usted*, como se propone para Williams, su compañera de puesto; esas tres líneas perderían naturalidad.
+  - **Con los demás tripulantes: tú;** al grupo y al equipo de asalto, *ustedes* (`ControlRoom/7#79`, `ControlRoom/7#213`, `DG03/4#72`). Nombra a todos por el apellido, sin rango, también a Zelenin (`ControlRoom/6#256`). La única excepción es el tratamiento de `ControlRoom/7#242` (registro C), que se conserva.
+  - **Con gente de fuera del equipo: ustedes,** al grupo, sin cortesía (`ControlRoom/5#183`).
+- **Registro A, el habitual** (casi todas sus líneas): es militar del equipo de operaciones (*Ops*, `ControlRoom/3#164`, `ControlRoom/7#246`), pero de escritorio. Competente con las máquinas, y humano y dubitativo en lo demás. Tiene dos tonos.
+  - **En el puente** (código `{801E:028C}`): partes breves, con términos técnicos y de radio, a menudo en *we* (`ControlRoom/1#52`, `DG03/4#18`).
+    - En una emergencia, frases cortas con exclamación; se altera con facilidad (`ControlRoom/2#69`, `ControlRoom/4#114`, `ControlRoom/5#54`).
+    - Explica lo técnico con comparaciones sencillas: polos magnéticos (`ControlRoom/0#263`), una escalera infinita (`ControlRoom/3#153`), autos modificados (`DG03/4#74`).
+  - **En la conversación** (código `{801E:02B6}`, y también `ControlRoom/0#304` a `#316` y `#348`): franco, cercano y reflexivo, con contracciones y vocabulario corriente. Piensa en voz alta, ve los dos lados y muchas veces no llega a una conclusión (`ControlRoom/1#147`, `ControlRoom/6#260`).
+    - Admite sin vergüenza el miedo, la duda y la culpa (`ControlRoom/3#164`, `ControlRoom/4#179`, `ControlRoom/6#256`).
+    - Respeta las reglas, pero le cuesta plantarse ante un superior (`ControlRoom/0#308` a `#311`, `ControlRoom/0#345` a `#348`).
+    - Se indigna con lo que le parece injusto o cruel (`ControlRoom/0#355`, `ControlRoom/5#265`).
+    - Humor escaso y amable, sin sarcasmo (`ControlRoom/7#263`, `ControlRoom/7#264`).
+  - Se distingue de Williams, que es más tranquila, seca y desconfiada: Kato es más emotivo y espontáneo.
+- **Registro B** (`ControlRoom/7#236`, `#238`, `#240`): eufórico, desinhibido y desafiante, sin rastro de duda. Jerga suelta (*Yo*, *man*, *gonna*), risa (*Heh heh*) y muchas exclamaciones. Se conserva el contraste (E-22), sin regionalismos (E-13).
+- **Registro C** (`ControlRoom/7#242`, `#244`): solemne, sereno y ceremonioso, según E-32. Sin contracciones, con *must* y vocabulario religioso. Nada de coloquialismos, dudas ni humor. No usa exclamaciones ni puntos suspensivos, salvo uno.
+- **Muletillas y tics** (registro A):
+  - Puntos suspensivos en unas tres de cada cuatro líneas: dudan, dejan la idea en el aire o preparan un «pero». Se conservan.
+  - Empieza por lo que no esperaba: *To think...*, *I didn't think...*, *I never figured...* (`ControlRoom/0#340`, `ControlRoom/2#178`, `ControlRoom/4#185`). En español conviene una forma que se reconozca, sin repetirla palabra por palabra.
+  - Concede y luego matiza: *Don't get me wrong... But...*, *Still, though...*, *I mean..., but...* (`ControlRoom/3#169`, `ControlRoom/4#185`, `ControlRoom/5#262`).
+  - Hace preguntas que quedan abiertas (`ControlRoom/2#176`, `ControlRoom/3#172`, `ControlRoom/5#259`).
+  - Reconoce que no entiende: *I don't get it*, *I just don't know anymore* (`ControlRoom/5#268`, `ControlRoom/6#260`).
+  - Se anima y anima a los demás al cerrar: *Let's...*, *I'm counting on you* (`ControlRoom/0#343`, `ControlRoom/6#253`, `ControlRoom/7#269`).
+  - En el puente: *Roger that* (`ControlRoom/0#125`, `ControlRoom/2#72`), y sorpresa con *Hm?*, *Whoa*, *What the...?* (`ControlRoom/0#131`, `ControlRoom/2#69`, `ControlRoom/2#75`).
+  - Tartamudea muy poco, solo alterado: *I... I can't!*, *P-Please!*, *Y-Yeah...* (`ControlRoom/0#114`, `#304`, `#311`). Un grito alargado (`ControlRoom/4#150`).
+- **Groserías:** pocas y de intensidad media, con enojo o frustración. *Asshole* es la más fuerte, siempre para Jimenez (`ControlRoom/0#316`, `ControlRoom/0#355`). También *Dammit* (`ControlRoom/1#147`, `ControlRoom/5#54`) y *damned lucky* (`ControlRoom/0#357`). Insulta a un demonio con *fat pig* (`ControlRoom/2#165`). En B, *asses* (`ControlRoom/7#240`); en C, ninguna.
+- **Ejemplos:**
+  - A, puente: `ControlRoom/0#125`, *Roger that, Sir.*
+  - A, explicación: `DG03/4#74`, *they're the same model car, but one's had some serious aftermarket tuning done.*
+  - A, conversación: `ControlRoom/6#256`, *If that makes me a failure as a soldier, then oh well.*
+  - B: `ControlRoom/7#240`. C: `ControlRoom/7#242`.
+- **Al traducir:**
+  - `ControlRoom/0#346` y `ControlRoom/7#249` traen dentro las opciones del jugador (tras `{8005}`), y `ControlRoom/7#263` y `#264` terminan con texto del narrador (tras `{801E:0000}`): esas partes no son su voz.
+  - *Extraordinary situations demand extraordinary action* está en `ControlRoom/0#311` y `#348`: se traduce igual. También las opciones *Rules are rules* y *There are exceptions* (`ControlRoom/0#309` y `#346`).
+  - `ControlRoom/7#259` y `#266` empiezan igual, y `ControlRoom/7#242` y `#244` terminan igual. *May the Lord be with you* lo dice también Mastema (`DG03/1#35`): conviene la misma forma.
+  - *Four men* (`ControlRoom/0#146`) cuenta miembros de la tripulación: no prueba que todos sean hombres.
+- **Fuente:** sus 135 líneas, todas distintas y leídas completas (128 en `ControlRoom/0` a `7`, 4 en `DG03/4`, 2 en `DG05/0` y 1 en `DG09/1`), las vecinas de cada escena y las que lo nombran.

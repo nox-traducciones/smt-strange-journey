@@ -7,6 +7,7 @@ Python 3, sin dependencias. Se corren desde la raíz del proyecto; los archivos 
 | `nds.py` | Lee la ROM, extrae sus archivos y la arma con otros |
 | `mtbl.py` | Lee y escribe los mensajes. `roundtrip` comprueba la ida y vuelta |
 | `adapter.py` | `export` pasa el inglés al formato del kit; `build` arma la ROM con `translation/`, o la de prueba con `--pseudo` |
+| `terms.py` | Cruza los nombres del juego con las traducciones oficiales de la serie y saca los candidatos del glosario |
 | `layout.py` | Mide los renglones en píxeles y los parte |
 | `letters.py` | Las letras de la fuente y su código |
 | `font.py` | El ancho de cada letra |
