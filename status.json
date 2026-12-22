@@ -4,12 +4,12 @@
  "stage": "Prueba técnica",
  "version": null,
  "lines": 16456,
- "done": 1163,
+ "done": 1241,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 746,
-   "done": 615,
+   "done": 624,
    "common": true
   },
   {
@@ -27,7 +27,7 @@
   {
    "name": "Lugares",
    "lines": 69,
-   "done": 0,
+   "done": 69,
    "common": true
   },
   {
@@ -83,14 +83,14 @@
   {
    "n": 5,
    "name": "Piloto",
-   "state": "pending",
+   "state": "in_progress",
    "note": null
   },
   {
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "7,1 %"
+   "note": "7,5 %"
   },
   {
    "n": 7,

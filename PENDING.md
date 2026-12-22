@@ -89,3 +89,6 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Record/RecordMess/0#46`, `#70`, `2#21` (revisor, E-10): «Ojeador», «Recadero», «plantar cara».
 - [ ] `Camp/CampStrData/14#101`, `24#100`, `Cave/CaveStrData/1#200` (revisor): las ayudas mezclan infinitivo e imperativo; no hay regla.
 - [ ] `Record/RecordMess/2#19`, `#20` (corrector, E-62): separador de millares sin regla.
+- [ ] `Dungeon/FloorNameData` (traductor y revisor, formato): las plantas quedan como en inglés (`1F`, `B1F`); no hay regla.
+- [ ] `Dungeon/FloorNameData#49` (traductor, término): *TOP* quedó «CIMA», provisional.
+- [ ] `Dungeon/AreaNameData#8`, `FloorNameData#49` (T-3): se pasan por poco → ver en el juego.
