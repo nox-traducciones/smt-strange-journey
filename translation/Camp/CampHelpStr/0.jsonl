@@ -1,0 +1,12 @@
+{"key": "Camp/CampHelpStr/0#0", "es": "Esp:{806D:0001+22}/{806C:0001+6}/{806D:0002+22}/{806D:0003+22}"}
+{"key": "Camp/CampHelpStr/0#1", "es": "Esp:{806D:0001+22}/{806C:0001+6}-{806C:0002+6}/{806D:0002+22}/{806D:0003+22}"}
+{"key": "Camp/CampHelpStr/0#2", "es": "Disp:{806D:0004+22}/{806C:0003+6}/{806D:0005+22}/{806D:0006+22}"}
+{"key": "Camp/CampHelpStr/0#3", "es": "Disp:{806D:0004+22}/{806C:0003+6}-{806C:0004+6}/{806D:0005+22}/{806D:0006+22}"}
+{"key": "Camp/CampHelpStr/0#4", "es": "{806D:0004+22}-{806D:0005+22}{8001}Atq:{806D:0001+22}/{806C:0001+6}/{806D:0002+22}/{806D:0003+22}"}
+{"key": "Camp/CampHelpStr/0#5", "es": "{806D:0004+22}-{806D:0005+22}{8001}Atq:{806D:0001+22}/{806C:0001+6}-{806C:0002+6}/{806D:0002+22}/{806D:0003+22}"}
+{"key": "Camp/CampHelpStr/0#6", "es": "Habilidad extra: ninguna"}
+{"key": "Camp/CampHelpStr/0#7", "es": "Habilidad extra: {806A}{8006+14}"}
+{"key": "Camp/CampHelpStr/0#8", "es": "Combinación de fusión imposible."}
+{"key": "Camp/CampHelpStr/0#9", "es": "Espacio libre."}
+{"key": "Camp/CampHelpStr/0#10", "es": "No hay datos registrados."}
+{"key": "Camp/CampHelpStr/0#11", "es": "Habilidad extra: ninguna{8001}(No tienes la fuente de demonio)"}
