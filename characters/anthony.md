@@ -37,7 +37,7 @@ Las claves van sin el prefijo `Event/EventMessage`; `DG04` abrevia `DungeonGimmi
   - `Deck/0#426` a `#537` y `DG04/2#192` a `#302` son dos versiones de las mismas conversaciones. Muchas líneas son idénticas y deben quedar iguales; otras cambian (`Deck/0#426` y `DG04/2#192`, `Deck/0#460` y `DG04/2#225`), y cada una se traduce según lo que dice.
   - Entre esas dos versiones cambia la intensidad: `Deck/0#458` deja cortada una frase que `DG04/2#224` termina con una palabra más fuerte. Se conserva la diferencia: ni se completa una ni se corta la otra.
   - Juegos de palabras y referencias, para E-23: `Deck/0#426` y `DG04/2#192` (la broma con su nombre), `Deck/0#446`, `Deck/0#476` (*ice queen*), `Deck/0#488` y `#489` (doble sentido con las armas).
-  - *Demon chick* sale en unas 40 líneas: necesita una forma fija (**pendiente**, glosario).
+  - *Demon chick* sale en unas 40 líneas: va como «chica demonio» (GLOSSARY.md).
   - `Deck/0#428`, `#436`, `#474`, `#506`, `#513` y `#528` (y las equivalentes de `DG04/2`) traen dentro las opciones del jugador, tras `{8005}`: esas no son su voz.
   - Son suyas, aunque figuren sin `speaker`, las partes que empiezan con `{801E:02F1}` en `DG04/2#211`, `#224`, `#239`, `#255`, `#271` y `#291`.
   - `DG04/2#301` figura con `speaker` «Demonio», pero casi repite `Deck/0#536`, que es de Anthony. **Pendiente** comprobar quién la dice en el juego.

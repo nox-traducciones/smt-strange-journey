@@ -18,7 +18,6 @@ Se deciden al ver la pantalla.
 
 - [ ] `Item/ItemInfo#1375` a `#1380` (terminólogo, acertijo, E-23): los días de la semana en inglés, uno por página, con nombres de dioses → rehacerlo con los días en español. Ver antes si el jugador escribe la respuesta.
 - [ ] `Event/EventMessageDeck/0#15` (terminólogo, sigla, E-23): la expansión de *Demonica* resalta sus letras → dejarla en inglés.
-- [ ] `Event/EventMessageDeck/0` (perfilador, término): «demon chick» (unas 40 líneas) → falta una forma fija.
 - [ ] `Enemy/Talk/TalkToneHeehaw#255`, `Enemy/Talk/TalkToneBoy#255` (perfilador): «moon surface» y «Moon Phase» parecen el mismo juego → un solo nombre.
 - [ ] `Event/EventMessageDungeonGimmic05/9#41`, `Event/EventMessageControlRoom/1#77`, `Event/EventMessageDungeonGimmic04/2#301` (perfilador): la voz no suena a quien figura → comprobar en el juego quién habla.
 - [ ] Estados «Strain» y «Fly»: «Fatiga» y «Mosca» no se pudieron confirmar en ningún texto → verlos en el juego.
@@ -27,7 +26,6 @@ Se deciden al ver la pantalla.
 ## De los lotes
 
 - [ ] `Event/EventMessageOpening/0#21`, `#23` (traductor, trato): ninguna ficha dice cómo le habla a Gore su interlocutor del Proyecto Conjunto → quedó *usted*.
-- [ ] `Event/EventMessageOpening/0#35`, `#36`, `#38` (traductor, término): *amphibious assault ship* → «nave de asalto anfibia»; fijarlo en el glosario.
 - [ ] `Event/EventMessageOpening/0#44` (traductor, género): el protagonista quedó en masculino, como lo nombra el original; no tiene ficha.
 - [ ] `Event/EventMessageOpening/0#24` (corrector, sentido): «los servicios» puede sonar ambiguo → confirmar si son las fuerzas armadas.
 - [ ] `Enemy/Talk/TalkToneYoung#71` (delicadas, refrán, E-23): «wipe the whole slate clean [...] you can't make an omelet without breakin' a few eggs» → «hacer borrón y cuenta nueva [...] no se puede hacer una tortilla sin romper unos cuantos huevos». Los dos dichos existen en español con el mismo sentido; «unos cuantos» evita «romper los huevos», que en el Río de la Plata es grosero. Alternativa: «Supongo que no hay cambio sin destrozos», sin refrán.
@@ -42,13 +40,10 @@ Se deciden al ver la pantalla.
 ### Lote item-iteminfo-001 (2026-12-22)
 
 - [ ] `Item/ItemInfo#152` (editor, T-3): la frase completa ocupa 3 renglones (el inglés, 2) → revisar en el juego. Mirar también si se entiende «regalos» como categoría en `#152` a `#154`.
-- [ ] Términos sin fila en el glosario, en `Item/ItemInfo` (traductor): *locked doors* «puertas bloqueadas», *trap floors* «suelos trampa», *field* «campo», *silver/gold forma* «Formas plateadas/doradas», *Flame rounds/shells* «balas/cartuchos de llamas», *strikes* «golpes».
 - [ ] `Item/ItemInfo#155` a `#157`, `#164`, `#79`, `#82` (corrector): sentido o naturalidad dudosos → ver en el juego.
 - [ ] `Enemy/NKMLoreData#51` (revisor, término): la nota sobre el nombre inglés «Harpy», cuando el jugador ve «Arpía».
 - [ ] `Enemy/NKMLoreData#36` (revisor, localización): la curiosidad del plural *cherubim* se pierde en «querubines».
 - [ ] `Enemy/NKMLoreData#26`, `#62` (editor, naturalidad): «su» y sujeto algo ambiguos.
-- [ ] Términos sin fila en el glosario, en `Enemy/NKMLoreData` (traductor): «Voz de Dios», «Ángel de los Contratos», «Tierra de las Sombras», «Reina del Cielo», «Cuatro Bestias Sagradas», «elfos de la luz», «Los Resplandecientes», Aelo, Ocípete, Celeno, «nueve coros de ángeles».
-- [ ] Términos sin fila en el glosario, en `Event/Mission/MissionLog` (traductor y revisor): *Shibboleth*, *Horkos Buster* «Antihorkos», *Madman's Stone* «Piedra del loco», *MK Gun* «pistola MK», *Clement Bell* «Campana de clemencia», *Nuke Warhead* «ojiva nuclear», *+Control Pad* «Cruceta +», *Sidestep* «paso lateral», *Client* «cliente», *warp* «teletransporte» → fijarlos antes de traducir los nombres de objetos.
 - [ ] `Event/Mission/MissionLog#35` (traductor, error del original): texto marcado como eliminado y con un «XX» sin completar → ver si aparece en el juego.
 - [ ] `Event/Mission/MissionLog#8`, `#39` (traductor, término): *Dark* como alineamiento quedó «Oscuridad» y suena raro.
 
@@ -75,8 +70,7 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 ### Lote interfaz-001 (2026-12-22)
 
 - [ ] `interfaz-001` (traductor, T-3): quedan avisos de ancho y renglones en comandos, listas de elementos y estados, títulos de pantalla, medallas y logros → revisar en el juego.
-- [ ] `Keyboard/`, `Camp/CampStrData/18` a `20` y `27` (traductor, término): *password* y *PWD* quedaron como «clave».
-- [ ] `ClearDataSave/CDS_StrData#0` (traductor, término): *Clear Data file* «archivo de juego superado»; «tu hueste empezará en 12» suena literal.
+- [ ] `ClearDataSave/CDS_StrData#0` (traductor, término): «tu hueste empezará en 12» suena literal.
 - [ ] `Record/RecordMess/0#12` a `#15`, `RecordMess/2#13` a `#15` (traductor): *knight* quedó «caballero», no «Jinete».
 - [ ] `Record/RecordMess/0` y `2` (traductor, género): los logros sobre el jugador van en masculino.
 - [ ] `Record/RecordMess/0#128`, `Battle/BattleMess/2#6` (traductor): frase cortada y variable `{806A}` sin documentar en T-1 → ver en el juego.
@@ -84,5 +78,4 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Record/RecordMess/0#46`, `#70`, `2#21` (revisor, E-10): «Ojeador», «Recadero», «plantar cara».
 - [ ] `Record/RecordMess/2#19`, `#20` (corrector, E-62): separador de millares sin regla.
 - [ ] `Dungeon/FloorNameData` (traductor y revisor, formato): las plantas quedan como en inglés (`1F`, `B1F`); no hay regla.
-- [ ] `Dungeon/FloorNameData#49` (traductor, término): *TOP* quedó «CIMA», provisional.
 - [ ] `Dungeon/AreaNameData#8`, `FloorNameData#49` (T-3): se pasan por poco → ver en el juego.
