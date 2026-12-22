@@ -16,17 +16,17 @@ Todavía no hay una versión para descargar.
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
 | Interfaz | 746 | 0 | 0,0 % |
-| Objetos y equipo | 3.306 | 0 | 0,0 % |
+| Objetos y equipo | 3.169 | 0 | 0,0 % |
 | Criaturas | 793 | 0 | 0,0 % |
 | Lugares | 69 | 0 | 0,0 % |
-| Historia | 7.678 | 0 | 0,0 % |
+| Historia | 7.672 | 0 | 0,0 % |
 | Secundarias | 431 | 0 | 0,0 % |
 
 **Propio de este juego**
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Negociaciones | 3.577 | 0 | 0,0 % |
+| Negociaciones | 3.576 | 0 | 0,0 % |
 <!-- /loc:progress -->
 
 ## Documentación

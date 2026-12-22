@@ -103,7 +103,7 @@ Aquí no se agrega ninguna regla sin fuente.
   - Si hay duda, la línea queda pendiente.
 
   [Encargo §4]
-- **E-41** Si una misma línea la dicen personajes de distinto género, no puede marcar el género de quien habla: *¡Qué cansancio!*, no *Estoy cansado*. [IVA]
+- **E-41** Si una misma línea la dicen personajes de distinto género, no puede marcar el género de quien habla: *¡Qué cansancio!*, no *Estoy cansado*. En las voces de negociación, si el inglés lo marca (*old man*, *a girl like me*), se conserva en esa línea y no se suma en las demás. [IVA] [DECISIONS 2026-12-22]
 - **E-42** Los nombres que el juego inserta (personaje, objeto, cantidad) van sin artículo ni participios con género, con fórmulas como *Obtienes: X*. [IVA]
 
 ## Gramática y formato

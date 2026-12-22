@@ -42,6 +42,9 @@ FILLER = re.compile("|".join((
     r"(un)?successful reaction to answer \d", r"question \d+ from demon( answer \d)+",
     r"test text!", r"page break test[.]", r"this forma became unused[.]",
     r"crystallized data from \w+ dummy[.] can't be produced with current technology[.]",
+    r"(no )?unsuccessful reaction", r"same as above[.]?", r"[(]deleted[)]", r"extra( frame|: uma)?", r"key item 96",
+    r"for old (visor|visor x|application|map)", r"material 2(1\d|20)", r"this application has been deleted[.]",
+    r"normalizer|jewel box|specialist|[em] search boost|sixth sense|mtm|g[.] dead",
     r"description for a dummy skill[.] if you see this for real, find an adult!")), re.I)
 LEFT = re.compile(r"\{0[0-9A-F]{3}")     # palabras sueltas: japonés que quedó en el archivo
 

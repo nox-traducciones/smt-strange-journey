@@ -3,7 +3,7 @@
  "status": "preparation",
  "stage": "Prueba técnica",
  "version": null,
- "lines": 16600,
+ "lines": 16456,
  "done": 0,
  "sections": [
   {
@@ -14,7 +14,7 @@
   },
   {
    "name": "Objetos y equipo",
-   "lines": 3306,
+   "lines": 3169,
    "done": 0,
    "common": true
   },
@@ -32,7 +32,7 @@
   },
   {
    "name": "Historia",
-   "lines": 7678,
+   "lines": 7672,
    "done": 0,
    "common": true
   },
@@ -44,7 +44,7 @@
   },
   {
    "name": "Negociaciones",
-   "lines": 3577,
+   "lines": 3576,
    "done": 0,
    "common": false
   }
@@ -66,12 +66,12 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "16.600 líneas"
+   "note": "16.456 líneas"
   },
   {
    "n": 3,
    "name": "Glosario y fichas",
-   "state": "pending",
+   "state": "done",
    "note": null
   },
   {

@@ -42,3 +42,27 @@ Lo que el juego necesita para que el texto no se rompa. Cada regla tiene un núm
 - **Ancho:** la letra avanza el ancho de la celda menos sus dos márgenes, guardados en el ejecutable ([tools/font.py](tools/font.py)).
 - **ROM:** quedan unos 3,6 MB libres al final. Un archivo que crece y no cabe en su lugar se mueve ahí.
 - **Imágenes:** hay texto dibujado en `Data/Tex`; falta revisarlo.
+
+### Voz de cada demonio
+
+`Data/Enemy/NKMBaseTable.tbb`, primera tabla (registros de 100 bytes, en el orden de `Enemy/NKMBaseData/1`), byte 98. Los nombres de las voces se dedujeron por los demonios de cada grupo; no se comprobó en el juego.
+
+| Byte | Voz | Ejemplos |
+|---:|---|---|
+| 0 | Sin voz de negociación (jefes, eventos) | Mastema |
+| 1 | Nakigoe | Thunderbird, Gremlin |
+| 3 | Young | Oni, Loki |
+| 5 | Gentle | Throne, Vishnu |
+| 7 | Ijin | Shiva, Thor |
+| 9 | Oldman | Thoth, Dwarf |
+| 11 | Girl | Pixie, Alice |
+| 13 | Gal | Nekomata, Lilim |
+| 15 | Lady | Titania, Scathach |
+| 17 | Oldwoman | Hel, Dakini |
+| 19 | Beast | Cerberus, Orthrus |
+| 21 | Heehaw | Jack Frost, Pyro Jack |
+| 23 | Info | Mothman, Legion |
+| 25 | Unarigoe | Fenrir, Nue |
+| 27 | Unknown | Slime, Ghoul |
+
+No se encontró qué demonios usan Boy.

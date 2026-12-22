@@ -1,0 +1,44 @@
+# Anthony
+
+Las claves van sin el prefijo `Event/EventMessage`; `DG04` abrevia `DungeonGimmic04`.
+
+- **Género:** masculino. Lo marca el juego: *this Anthony guy's* y *He's a failure* (`Enemy/Talk/TalkSystem#405`), *This man called Anthony* (`TalkSystem#422`), y él mismo: *a guy like me* (`DG04/2#263`), *what a shallow guy I am* (`Deck/0#516`).
+  - Trata al protagonista en masculino: *You're the man!* (`Deck/0#451`), *a guy like you* (`Deck/0#515`).
+- **Trato (aprobado 2026-12-22):** *tú*, y *ustedes* para el grupo. Es igual en los dos registros.
+  - **Con el protagonista: tú,** desde la primera frase. Lo trata como a un amigo de toda la vida, aunque acaban de conocerse (`Deck/0#426`). Lo llama por el nombre que inserta `{8065:0003+15}`, sin rango, o con *man*, *bro* y *buddy*.
+  - **Con los demás tripulantes: tú,** y *ustedes* al grupo. Es una deducción: en sus líneas solo habla con el protagonista, y a los compañeros los nombra en general (*your crewmates*, *we're your buddies*, `Deck/0#427`).
+  - **Con los mandos y con Arthur: usted.** Tampoco hay ninguna línea en la que les hable ni los nombre. Se propone por coherencia con Williams, que también es tripulante; el *tú* a los mandos es un rasgo de Jimenez.
+  - **Con los demonios: tú,** si hiciera falta: habla de ellos, pero no con ellos.
+- **Registro:** oral, juvenil y muy informal. Es del equipo de asalto (*strike team*), pero no suena a militar: ni rangos, ni partes, ni términos técnicos.
+  - Frases cortas, contracciones y pronunciación relajada: *gotta*, *gonna*, *wanna*, *kinda*, *shoulda*, *dunno*, *y'know*.
+  - Muy expresivo: exagera, se entusiasma y se desinfla en la misma conversación (`Deck/0#476`, `Deck/0#489`).
+  - Charlatán y sin filtro: cuenta de más, se interrumpe y luego vuelve al tema (`Deck/0#439`, `Deck/0#452`). Él mismo se llama *loudmouth* (`Deck/0#531`).
+  - Conversa como si el protagonista contestara: repite o supone su respuesta y reacciona a sus silencios (*Huh? Who is she?*, `Deck/0#440`; `Deck/0#435`, `Deck/0#466`).
+  - Presume, pero es inseguro y se ríe de sí mismo (`Deck/0#473`, `Deck/0#516`). El humor sale de que habla en serio; no se subraya.
+  - Se parece a Jimenez en el vocabulario (*man*, *bro*, *Yo*), pero no en el tono: Anthony es ingenuo, efusivo y servicial, sin el sarcasmo ni la dureza del otro.
+- **Registro A, el habitual** (casi todas sus líneas; por ejemplo `Deck/0#426` a `#490`, `Deck/0#509` a `#537` y sus equivalentes en `DG04/2`): el descrito arriba, animado y con exclamaciones.
+- **Registro B, apagado** (`Deck/0#491` a `#499` y `#504` a `#508`; `DG04/2#258` a `#266` y `#271` a `#275`): el mismo vocabulario, pero más bajo y sincero. No hay ni una exclamación, *man* casi desaparece y no dice *bro*. Más pausas con puntos suspensivos y frases más sencillas. Hasta su cierre fijo pierde el *bro* y el signo: *I'm counting on you.* No se le agregan bromas ni énfasis.
+- **Muletillas y tics:**
+  - *man* (unas 50 veces) y *bro* (unas 40) son su marca; *buddy*, mucho menos (`Deck/0#466`, `Deck/0#519`). Según E-12, «amigo», «viejo» u omitir. Conviene conservar más vocativos que en Jimenez, porque en él son constantes, pero no uno por cada uno del original.
+  - Saluda con *Yo* + nombre (`Deck/0#448`) o *Oh, hey* + nombre (`Deck/0#442`), y suele comentar que siguen vivos (`Deck/0#462`, `Deck/0#509`).
+  - Cierra los pedidos con *I'm counting on you, bro!* (`Deck/0#447`; 27 líneas con la frase, con alguna variante). Necesita una sola forma en español, con *bro*, con *buddy* y sin nada.
+  - Pide complicidad con *huh?*, *right?*, *You get me, man?* (`Deck/0#428`). En español conviene variarlo; «, ¿sí?» recuerda a Zelenin.
+  - Vuelve al tema con *Anyways*, *let's get back to...*, *I'll just cut right to the chase* (`Deck/0#439`, `Deck/0#451`).
+  - A las mujeres las llama *chick*: es coloquial, no un insulto. «Chica» sirve; nada más grosero ni regional.
+  - Alarga las vocales (*Awww*, *Aaaaand*, *Yessss*, *Ohhhh*: `Deck/0#452`, `#466`, `#512`, `#532`) y grita una palabra suelta (*REALLY*, *ANYONE*, *LOOKED*: `Deck/0#482`, `#460`, `#461`). Las mayúsculas pasan a la palabra que lleva el énfasis en español (E-56).
+  - Tartamudea por sorpresa o decepción: *O-Oh*, *Wh-What*, *Th-Then* (`Deck/0#445`, `#458`, `#524`). Duda con *Uh...*, *Er...*, *Well, uhhh...*
+- **Groserías:** pocas, suaves o medias: *Hell* como muletilla (`Deck/0#427`), *What the hell?* (`Deck/0#488`), *Dammit!* (`Deck/0#459`), *Do I suck that bad?* (`Deck/0#474`). Lo más fuerte es *crap* y *a bunch of assholes* (`DG04/2#192`). Nunca dice *shit* ni *fuck*. No se suavizan ni se suben (E-22). Con *hell*, cuidado con E-24.
+- **Ejemplos:**
+  - `Deck/0#427`: *C'mon, man, we're your buddies!*
+  - `Deck/0#441`: *That's cool. Whenever you have time, man. Come back and see me if you wanna help a bro out.*
+  - `Deck/0#476`: *Heh... Forget her, man! I'll find a chick who's way better for me!*
+  - `Deck/0#505` (registro B): *Anyway, thanks. Sorry it wasn't another goofy favor like always.*
+- **Al traducir:**
+  - `Deck/0#426` a `#537` y `DG04/2#192` a `#302` son dos versiones de las mismas conversaciones. Muchas líneas son idénticas y deben quedar iguales; otras cambian (`Deck/0#426` y `DG04/2#192`, `Deck/0#460` y `DG04/2#225`), y cada una se traduce según lo que dice.
+  - Entre esas dos versiones cambia la intensidad: `Deck/0#458` deja cortada una frase que `DG04/2#224` termina con una palabra más fuerte. Se conserva la diferencia: ni se completa una ni se corta la otra.
+  - Juegos de palabras y referencias, para E-23: `Deck/0#426` y `DG04/2#192` (la broma con su nombre), `Deck/0#446`, `Deck/0#476` (*ice queen*), `Deck/0#488` y `#489` (doble sentido con las armas).
+  - *Demon chick* sale en unas 40 líneas: necesita una forma fija (**pendiente**, glosario).
+  - `Deck/0#428`, `#436`, `#474`, `#506`, `#513` y `#528` (y las equivalentes de `DG04/2`) traen dentro las opciones del jugador, tras `{8005}`: esas no son su voz.
+  - Son suyas, aunque figuren sin `speaker`, las partes que empiezan con `{801E:02F1}` en `DG04/2#211`, `#224`, `#239`, `#255`, `#271` y `#291`.
+  - `DG04/2#301` figura con `speaker` «Demonio», pero casi repite `Deck/0#536`, que es de Anthony. **Pendiente** comprobar quién la dice en el juego.
+- **Fuente:** las 175 líneas con `speaker` «Anthony» (unos 110 textos distintos), leídas completas, en `Deck/0` y `DungeonGimmic04/2`; las seis sin `speaker`, las vecinas, y las líneas de otros que hablan de él (`Enemy/Talk/TalkSystem#399` a `#424` y `Event/Mission/MissionLog#106` a `#111`).

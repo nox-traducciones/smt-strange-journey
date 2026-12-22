@@ -1,0 +1,45 @@
+# Chen
+
+Es del equipo de suministros (*Supplies*) y trabaja en el laboratorio con Irving. Las claves van sin el prefijo `Event/EventMessage`; las que solo llevan número (`#161`) son de `Labo/0`. El juego inserta su nombre con `{8066:0298+14}`.
+
+- **Género:** femenino. Lo marca Irving: *the little lady* (`#33`), *a precocious gal*, *she*, *her* (`#166`, `#168`). Nada lo contradice.
+  - En español se nota cuando habla de sí misma: *a scientist like myself* (`#249`), *a very lucky scientist* (`#256`), *worn down* (`#223`). *Apprentice* (`#9`) y *materials analyst* (`#163`, `#181`) no lo marcan en el sustantivo («aprendiz», «analista»), pero sí en los artículos y adjetivos que los acompañen.
+- **Trato (aprobado 2026-12-22):** es igual en los tres registros (E-30).
+  - **Con el protagonista: tú.** Es amable y cercana desde el principio: lo anima, le pide opinión y le cuenta lo que piensa (`#165`, `#206`, `#256`). Lo llama por el nombre, sin rango, casi siempre con `{8065:0003+15}` y a veces con `{8065:0002+15}` (`#34`, `#191`, `#241`, `#243`). Cuando habla de todo el equipo de asalto (*you guys*, `#161`, `#165`), *ustedes*.
+  - **Con Irving, su jefe directo: tú.** Lo llama por el nombre, sin título, y hasta le pide calma (*keep your cool*, `#129`). Él también la trata con confianza (`#86`, `#128`).
+  - **Con los mandos (Gore y Arthur): usted.** Es una deducción: no hay ninguna línea en la que les hable. A Gore lo nombra con respeto, por el cargo (*Commander Gore*, *the Commander*: `#165`, `#189`, `#199`); a Arthur, solo por el nombre (`#199`). Se propone por coherencia con Williams.
+  - **Con los demás tripulantes: tú;** al grupo, *ustedes*. También es una deducción: solo los nombra. Usa el nombre o el apellido, sin rango, salvo *Dr. Zoe* (`#225`), que conserva el título.
+- **Registro A, el habitual** (casi todas sus líneas): educada, optimista y curiosa. Es científica, pero habla sencillo: contracciones, vocabulario corriente y frases cortas. Nada de jerga militar.
+  - **En las escenas del laboratorio** (código `{801E:0298}`): frases breves y serviciales, de ayudante (`#7`, `#8`, `#79`, `#87`).
+  - **En la conversación** (código `{801E:02B8}`, `#161` a `#256`): piensa en voz alta. Plantea una pregunta, la mira desde varios lados y busca el lado bueno (`#173`, `#175`, `#209`). Da su opinión como opinión (`#207`, `#231`).
+    - Confía en el método científico y razona desde ahí (`#189`, `#221`, `#231`).
+    - Es modesta con su experiencia (`#167`), pero se enorgullece de su trabajo y de saber enseñar (`#167`, `#195`, `#256`).
+    - Se entusiasma con los materiales y los inventos, casi con picardía (`#181`, `#183`).
+  - **En el tutorial** (`#257` a `#330`): clara, paciente y animada. Va por pasos (*Step one*, *Step two*: `#297`, `#299`), tranquiliza (*it's not hard at all. You'll do fine*, `#303`) y explica con comparaciones de todos los días: las compras que no caben en el auto (`#276`), la lotería (`#324`). No debe sonar a manual.
+  - **Cuando está nerviosa** (`#389` a `#393`): tímida e insegura, con preguntas seguidas, y se da ánimo sola al final.
+  - Se distingue de Irving, que habla con acento de vaquero: el inglés de ella es estándar. No se le contagia, salvo en `#157` (registro B).
+- **Registro B** (`#131`, `#157`, `#239`, `#241`, `#243`): eufórica, impaciente y desinhibida. Risa alargada (*Ahahahaha!*), vocales estiradas (*soooo*), exclamaciones y puntos suspensivos seguidos. `#157` tiene además pronunciación relajada (*ya*, *bringin'*). Empieza más contenida en `#239` y sube en `#241` y `#243`: se conserva la progresión. Sin regionalismos (E-13).
+- **Registro C** (`#133`, `#159`, `#245`, `#247`): solemne, sereno y ceremonioso, según E-32. Sin contracciones, con *should you*, *henceforth* y vocabulario religioso. Nada de coloquialismos ni exclamaciones. La risa baja del final de `#247` (*Hmhmhmhm...*) se conserva.
+- **Muletillas y tics** (registro A):
+  - *Nice and slow* al empezar a trabajar (`#87`, `#94`, `#129`): se traduce igual las tres veces.
+  - Se despide deseando suerte: *Good luck*, *Best of luck* (`#8`, `#10`, `#203`, `#211`, `#256`, `#385`, `#386`).
+  - Abre o gira la frase con *Well...*, *But...*, *I mean...*, *I guess* (`#173`, `#209`, `#225`, `#256`). En español conviene variarlos.
+  - *Like there's no tomorrow*, para pedir que junten o busquen forma (`#203`, `#297`): conviene la misma expresión.
+  - Se disculpa a menudo: *Sorry...* (`#9`, `#129`, `#181`, `#389`).
+  - Lo desconocido le parece interesante, raro o misterioso (`#171`, `#187`, `#199`, `#280`).
+  - Puntos suspensivos en la mitad de sus líneas: duda, piensa o deja la idea abierta.
+  - Titubea poco (*er*, `ControlRoom/0#202`; *Uhh...*, `#226`; *um*, `#256`) y tartamudea una sola frase (*I-I can do this!*, `#391`, repetida en `#392` y `#393`).
+  - Los suspiros van escritos entre asteriscos: `*sigh*` (`#224`), `*dreamy sigh*` (`#292`).
+  - Resalta una palabra en mayúsculas (*CAN*, *ARE*, *IS*: `#9`, `#165`, `#209`). El énfasis pasa a la palabra que lo lleva en español.
+- **Groserías:** ninguna. Lo más fuerte es *dumb* (`#197`). *I really get off on this stuff* (`#181`) es coloquial y algo pícaro, dicho con inocencia: ni se vuelve vulgar ni se limpia del todo.
+- **Ejemplos:**
+  - A, conversación: `#209`, *you can't be prejudiced or even his good side looks bad.*
+  - A, entusiasmo: `#183`, *It's like... getting away with something you're not supposed to... It's exciting!*
+  - A, tutorial: `#276`, *It's like how if you buy too many groceries at the store, you won't fit them all in the trunk.*
+  - A, nerviosa: `#391`, *...No. I shouldn't be so spineless! I-I can do this!*
+  - B: `#241`. C: `#245`.
+- **Al traducir:**
+  - `#206`, `#224`, `#257`, `#259`, `#261`, `#262`, `#269`, `#282` a `#285`, `#296` y `#305` traen dentro las opciones del jugador (tras `{8005}`): esas no son su voz.
+  - En el tutorial, sus líneas se alternan con textos sin `speaker` (por ejemplo `#264`, `#266`, `#287`). Son avisos del sistema, impersonales: no llevan su tono.
+  - Líneas repetidas: `#167` y `#169`, `#391` y `#393`; `#392` es una variante de esas dos. `#9`, `#383` y `#384` comparten casi todo el texto, y `#225` y `#227`, el final. *What do you want to know about?* (`#259`, `#261`, `#262`) y *What about...?* (`#269`, `#282` a `#285`, `#305`) son fórmulas fijas.
+- **Fuente:** sus 120 líneas (118 textos distintos), leídas completas: 119 en `Labo/0` y `ControlRoom/0#202`; más las vecinas de cada escena, las de Irving en el laboratorio y las que la nombran (también `Hospital/0#86` y `ControlRoom/3#167`).
