@@ -1,28 +1,135 @@
+{"key": "Event/Common/01_NameTag#0", "es": "Comandante Gore"}
 {"key": "Event/Common/01_NameTag#1", "es": "Jimenez"}
 {"key": "Event/Common/01_NameTag#2", "es": "Zelenin"}
+{"key": "Event/Common/01_NameTag#3", "es": "Arthur"}
+{"key": "Event/Common/01_NameTag#4", "es": "Capitán Jack"}
 {"key": "Event/Common/01_NameTag#5", "es": "Ryan"}
+{"key": "Event/Common/01_NameTag#6", "es": "Tres Sabios"}
+{"key": "Event/Common/01_NameTag#7", "es": "Louisa Ferre"}
+{"key": "Event/Common/01_NameTag#8", "es": "Irving"}
+{"key": "Event/Common/01_NameTag#9", "es": "Zoe"}
 {"key": "Event/Common/01_NameTag#10", "es": "Gore"}
 {"key": "Event/Common/01_NameTag#11", "es": "Jimenez"}
 {"key": "Event/Common/01_NameTag#12", "es": "Zelenin"}
+{"key": "Event/Common/01_NameTag#13", "es": "Arthur averiado"}
 {"key": "Event/Common/01_NameTag#14", "es": "Jimenez"}
+{"key": "Event/Common/01_NameTag#15", "es": "Investigación"}
+{"key": "Event/Common/01_NameTag#16", "es": "Escuadrón de Jack"}
+{"key": "Event/Common/01_NameTag#17", "es": "Operaciones"}
+{"key": "Event/Common/01_NameTag#18", "es": "Operaciones"}
+{"key": "Event/Common/01_NameTag#19", "es": "Equipo de asalto"}
+{"key": "Event/Common/01_NameTag#20", "es": "Equipo de asalto"}
+{"key": "Event/Common/01_NameTag#21", "es": "Comunicaciones"}
+{"key": "Event/Common/01_NameTag#22", "es": "Comunicaciones"}
+{"key": "Event/Common/01_NameTag#23", "es": "Mantenimiento"}
+{"key": "Event/Common/01_NameTag#24", "es": "Mantenimiento"}
+{"key": "Event/Common/01_NameTag#25", "es": "Ingeniería"}
+{"key": "Event/Common/01_NameTag#26", "es": "Ingeniería"}
+{"key": "Event/Common/01_NameTag#27", "es": "Suministros"}
+{"key": "Event/Common/01_NameTag#28", "es": "Suministros"}
+{"key": "Event/Common/01_NameTag#29", "es": "Monitoreo"}
+{"key": "Event/Common/01_NameTag#30", "es": "Monitoreo"}
+{"key": "Event/Common/01_NameTag#31", "es": "Equipo médico"}
+{"key": "Event/Common/01_NameTag#32", "es": "Equipo médico"}
+{"key": "Event/Common/01_NameTag#33", "es": "Estatua"}
 {"key": "Event/Common/01_NameTag#34", "es": "Mastema"}
 {"key": "Event/Common/01_NameTag#40", "es": "Bugaboo"}
 {"key": "Event/Common/01_NameTag#48", "es": "Mem Aleph"}
 {"key": "Event/Common/01_NameTag#49", "es": "Ondina"}
+{"key": "Event/Common/01_NameTag#50", "es": "Terry"}
+{"key": "Event/Common/01_NameTag#51", "es": "Kato"}
+{"key": "Event/Common/01_NameTag#52", "es": "Williams"}
 {"key": "Event/Common/01_NameTag#53", "es": "Norris"}
+{"key": "Event/Common/01_NameTag#54", "es": "Tyler"}
+{"key": "Event/Common/01_NameTag#55", "es": "Mackie"}
+{"key": "Event/Common/01_NameTag#56", "es": "Vasquez"}
+{"key": "Event/Common/01_NameTag#57", "es": "Blair"}
+{"key": "Event/Common/01_NameTag#58", "es": "Dent"}
+{"key": "Event/Common/01_NameTag#59", "es": "Muccino"}
+{"key": "Event/Common/01_NameTag#60", "es": "Maebe"}
+{"key": "Event/Common/01_NameTag#61", "es": "Mia"}
+{"key": "Event/Common/01_NameTag#62", "es": "Wolf"}
+{"key": "Event/Common/01_NameTag#63", "es": "Chen"}
+{"key": "Event/Common/01_NameTag#64", "es": "MacCleary"}
+{"key": "Event/Common/01_NameTag#65", "es": "Zoe"}
+{"key": "Event/Common/01_NameTag#80", "es": "Comandante Gore"}
+{"key": "Event/Common/01_NameTag#84", "es": "Equipo de asalto"}
+{"key": "Event/Common/01_NameTag#93", "es": "Kato"}
+{"key": "Event/Common/01_NameTag#94", "es": "Williams"}
+{"key": "Event/Common/01_NameTag#95", "es": "Chen"}
+{"key": "Event/Common/01_NameTag#96", "es": "Zoe"}
+{"key": "Event/Common/01_NameTag#100", "es": "Hombre"}
+{"key": "Event/Common/01_NameTag#101", "es": "Voces"}
+{"key": "Event/Common/01_NameTag#102", "es": "Voz"}
+{"key": "Event/Common/01_NameTag#103", "es": "Anuncio"}
+{"key": "Event/Common/01_NameTag#104", "es": "SO Demonica"}
+{"key": "Event/Common/01_NameTag#105", "es": "Tripulante A"}
+{"key": "Event/Common/01_NameTag#106", "es": "Tripulante B"}
+{"key": "Event/Common/01_NameTag#107", "es": "Tripulante C"}
+{"key": "Event/Common/01_NameTag#108", "es": "Tripulante D"}
+{"key": "Event/Common/01_NameTag#109", "es": "Navegación A"}
+{"key": "Event/Common/01_NameTag#110", "es": "Navegación B"}
+{"key": "Event/Common/01_NameTag#111", "es": "Tripulante"}
+{"key": "Event/Common/01_NameTag#112", "es": "Demonio"}
+{"key": "Event/Common/01_NameTag#114", "es": "Carta extraña"}
 {"key": "Event/Common/01_NameTag#115", "es": "Morax"}
+{"key": "Event/Common/01_NameTag#116", "es": "Noticiero"}
 {"key": "Event/Common/01_NameTag#117", "es": "Mitra"}
 {"key": "Event/Common/01_NameTag#118", "es": "Horkos"}
+{"key": "Event/Common/01_NameTag#129", "es": "Hombre extraño"}
+{"key": "Event/Common/01_NameTag#130", "es": "Elve"}
+{"key": "Event/Common/01_NameTag#131", "es": "Proyecto Conjunto"}
+{"key": "Event/Common/01_NameTag#132", "es": "Voz derecha"}
+{"key": "Event/Common/01_NameTag#133", "es": "Voz izquierda"}
+{"key": "Event/Common/01_NameTag#134", "es": "Voz central"}
 {"key": "Event/Common/01_NameTag#135", "es": "Kresnik"}
 {"key": "Event/Common/01_NameTag#136", "es": "Moloch"}
 {"key": "Event/Common/01_NameTag#137", "es": "Mitras"}
+{"key": "Event/Common/01_NameTag#138", "es": "Voz alterada"}
+{"key": "Event/Common/01_NameTag#139", "es": "Voz áspera"}
+{"key": "Event/Common/01_NameTag#140", "es": "Voz grave"}
+{"key": "Event/Common/01_NameTag#141", "es": "Todas las voces"}
+{"key": "Event/Common/01_NameTag#142", "es": "Escuadrón de Jack"}
 {"key": "Event/Common/01_NameTag#143", "es": "Demonio extraño"}
 {"key": "Event/Common/01_NameTag#144", "es": "Tiamat"}
 {"key": "Event/Common/01_NameTag#145", "es": "Uróboros"}
 {"key": "Event/Common/01_NameTag#146", "es": "Orco"}
 {"key": "Event/Common/01_NameTag#147", "es": "Asherah"}
+{"key": "Event/Common/01_NameTag#148", "es": "Equipo de asalto A"}
+{"key": "Event/Common/01_NameTag#149", "es": "Equipo de asalto B"}
+{"key": "Event/Common/01_NameTag#150", "es": "Equipo de asalto C"}
 {"key": "Event/Common/01_NameTag#151", "es": "Alilat"}
+{"key": "Event/Common/01_NameTag#152", "es": "Anthony"}
+{"key": "Event/Common/01_NameTag#153", "es": "Control"}
+{"key": "Event/Common/01_NameTag#154", "es": "Verne"}
+{"key": "Event/Common/01_NameTag#155", "es": "Mike"}
+{"key": "Event/Common/01_NameTag#156", "es": "Dawson"}
+{"key": "Event/Common/01_NameTag#157", "es": "Keema"}
+{"key": "Event/Common/01_NameTag#158", "es": "Tanaka"}
 {"key": "Event/Common/01_NameTag#159", "es": "Jimenez"}
 {"key": "Event/Common/01_NameTag#160", "es": "McClane"}
+{"key": "Event/Common/01_NameTag#161", "es": "Equipo de asalto A"}
+{"key": "Event/Common/01_NameTag#162", "es": "Equipo de asalto B"}
+{"key": "Event/Common/01_NameTag#163", "es": "Equipo de asalto C"}
+{"key": "Event/Common/01_NameTag#164", "es": "Voz refinada"}
+{"key": "Event/Common/01_NameTag#165", "es": "Voz femenina"}
+{"key": "Event/Common/01_NameTag#166", "es": "Voz de demonio"}
+{"key": "Event/Common/01_NameTag#167", "es": "Superior de Jimenez"}
+{"key": "Event/Common/01_NameTag#168", "es": "Voz de ángel"}
+{"key": "Event/Common/01_NameTag#169", "es": "Voz del monitor"}
+{"key": "Event/Common/01_NameTag#170", "es": "Tripulante E"}
+{"key": "Event/Common/01_NameTag#171", "es": "Voz"}
 {"key": "Event/Common/01_NameTag#172", "es": "Soldado"}
+{"key": "Event/Common/01_NameTag#173", "es": "Voz de Mem Aleph"}
+{"key": "Event/Common/01_NameTag#174", "es": "Niña"}
+{"key": "Event/Common/01_NameTag#175", "es": "Chica extraña"}
 {"key": "Event/Common/01_NameTag#176", "es": "Jack"}
+{"key": "Event/Common/01_NameTag#177", "es": "Gekko"}
+{"key": "Event/Common/01_NameTag#178", "es": "Equipo de trabajo"}
+{"key": "Event/Common/01_NameTag#179", "es": "Seguridad"}
+{"key": "Event/Common/01_NameTag#180", "es": "Otra voz"}
+{"key": "Event/Common/01_NameTag#181", "es": "Voz de tripulante"}
+{"key": "Event/Common/01_NameTag#182", "es": "Tripulantes"}
+{"key": "Event/Common/01_NameTag#183", "es": "Mensaje"}
+{"key": "Event/Common/01_NameTag#184", "es": "Transmisión"}
+{"key": "Event/Common/01_NameTag#185", "es": "Voz desconocida"}
