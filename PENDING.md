@@ -172,3 +172,20 @@ Los 14 títulos de medallas de esta lista (`Record/RecordMess/0`) caben en un re
 - [ ] `Enemy/NKMLoreData#315` (delicadas, etimología, E-23): «The name comes from the German phrase "double goer."» → «Su nombre viene de la expresión alemana "doble andante".» Es la traducción habitual del término en español y explica las dos partes de la palabra; el formato es el mismo de `#337`. Alternativa: «de la expresión alemana para "el doble que camina"», más clara, pero menos literal.
 - [ ] `Enemy/NKMLoreData#359` (delicadas, fórmula, E-23): «if you recite the words "Kanbari Nyudo hototogisu" in the toilet on New Year's Eve» → «si recitas las palabras "Kanbari Nyudo hototogisu" en el retrete la víspera de Año Nuevo». La fórmula se recita tal cual y el inglés tampoco la explica, así que queda en japonés (E-3). «Víspera de Año Nuevo» es más neutro que «Nochevieja» (E-10). Alternativa: «"Kanbari Nyudo, cuco"», que traduce *hototogisu*, pero deja de sonar a conjuro.
 - [ ] `Enemy/NKMLoreData#364` (delicadas, etimología, E-23): «Its name is "goat-sucker,"» → «Su nombre viene de "chupar" y "cabra".» En español el nombre ya se entiende, y «significa "chupacabras"» no explicaba nada; así se conserva la explicación sin repetir el nombre ni chocar con «Chupacabra», la forma del glosario (E-61). Alternativa: «Su nombre significa "chupacabras"», más pegada al original, pero redundante.
+- [ ] `Enemy/NKMLoreData#213` (traductor): posible error del original en un nombre alternativo, sin comprobar (E-65); se tradujo tal cual.
+- [ ] `Enemy/NKMLoreData#304` y `#365` (traductor, E-63): medidas convertidas; la de `#365` es ambigua en el original.
+- [ ] `Enemy/NKMLoreData#344` (traductor y revisor): raza en masculino ante una figura femenina, mismo choque que `Item/ItemInfo#709`.
+- [ ] `Enemy/NKMLoreData#395` (traductor): «Dis Pater» sin tilde; confirmar con la nota del glosario sobre «Dís».
+- [ ] `Enemy/NKMLoreData#207`, `#223`, `#234`, `#255`, `#263`, `#280`, `#325`, `#335`, `#355` y `#394` (traductor, revisor, corrector y editor): frases raras, repeticiones o términos a confirmar, sin regla.
+- [ ] Sin fuente en el glosario (traductor): nombres propios de las fichas de este lote.
+
+### Lote historia-002 (2026-12-22)
+
+- [ ] `Event/Common/01_NameTag#0`, `#16`, `#131`, `#148`, `#149`, `#150`, `#167`, `#173`, `#178` y `#181` (avisos, T-3): etiquetas con los términos completos; verlas en el juego.
+- [ ] `Event/Common/00_Message` (traductor): sin fila en el glosario *heal spot* («punto de curación», `#16`, `#17`, `#61`), *portal* («puerta», `#3`, `#4`, `#9`, `#10`, `#39`, `#40`) ni *terminal* («la terminal», `#13`, `#14`, `#49`, `#50`).
+- [ ] `Event/Common/00_Message#13` y `#14` (traductor): la opción *Return* quedó «Volver»; el glosario da «Retirar», que parece de otro uso.
+- [ ] `Event/Common/01_NameTag#7` y `#177` (traductor): nombres sin fuente en el glosario, se dejan como en inglés.
+- [ ] `Event/EventMessageControlRoom/0` (traductor): voces sin ficha en `characters/`, incluido el protagonista (masculino, como en el original); confirmar registro y trato.
+- [ ] `Event/Battle/Event/BtlEvent01#1` (traductor): no se ve si habla a uno o a varios; se usó *tú*.
+- [ ] `Event/Battle/Event/BtlEvent02#9` (revisor, T-6): parece un mensaje de desarrollo; confirmar si se ve.
+- [ ] `Event/EventMessageControlRoom/0#16`, `#18`, `#20`, `#22`, `#24`, `#27`, `#28`, `#47`, `#82` y `Event/Battle/Event/BtlEvent03#0` (revisor y corrector): matices de naturalidad o mayúsculas, sin regla.
