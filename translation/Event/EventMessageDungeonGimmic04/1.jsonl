@@ -1,11 +1,17 @@
+{"key": "Event/EventMessageDungeonGimmic04/1#1", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#119", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#122", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nada.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#123", "es": "{801E:0000}{8003:0002}{8098} O perdiste en combate o se produjo un error.{8001}{8002}{8003:0002}{8098} No debías ver este mensaje. Vete ya... ¡vete mientras todavía puedas!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#124", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#125", "es": "{801E:0000}{8003:0002}{8098} ¿Volver a la nave?{8001}{8005}Volver{8001}{8005}Seguir investigando{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#126", "es": "{801E:0000}{8003:0002}{8098} Volviste a la nave.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#127", "es": "{801E:0000}{8003:0002}{8098} Volviste a la nave.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#144", "es": "{801E:0000}{8003:0002}{8098} Es el cuerpo de un tripulante muerto.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#145", "es": "{801E:0000}{8003:0002}{8098} Es el cuerpo de un tripulante muerto.{8001}{8002}{8003:0002}{8098} Al registrar el cadáver, encuentras la {8003:0003}caja negra{8003:0002}.{8001}{8002}{8003:0002}{8098} Ingresas la clave para desbloquearla...{8001}{8002}{8003:0002}{8098} Hay algunos {8003:0003}datos{8003:0002} en la memoria de la Demonica.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#146", "es": "{801E:0000}{8003:0002}{8098} ¿Descargar los datos?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#147", "es": "{801E:0000}{8003:0002}{8098} Descargaste los datos de la Demonica del cadáver.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#148", "es": "{801E:0000}{8003:0002}{8098} Lo dejaste en paz.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#149", "es": "{801E:0000}{8003:0002}{8098} Recibiste una llamada por radio.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#150", "es": "{801E:030A}Llamando al tripulante {8065:0003+15}, responde, por favor.{8001}{8002}Parece que has recogido unos datos de una caja negra.{8001}{8002}He estado recopilando todos los datos que recogemos. ¿Podrías volver a la cubierta, por favor?{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#151", "es": "{801E:0000}{8003:0002}{8098} El informe del miembro del equipo de asalto quedó guardado en el Registro de misiones.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/1#152", "es": "{801E:0000}{8003:0002}{8098} ¿Leer el informe?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
