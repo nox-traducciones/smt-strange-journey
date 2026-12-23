@@ -1,2 +1,4 @@
 {"key": "Event/EventMessageDungeonGimmic08/3#1", "es": "{801E:02C1}La Forma obtenida ha sido identificada como una Forma rara.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic08/3#2", "es": "{801E:0000}{8003:0002}{8098} O perdiste en combate o se produjo un error.{8001}{8002}{8003:0002}{8098} No debías ver este mensaje. Vete ya... ¡vete mientras todavía puedas!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#6", "es": "{801E:0000}{8003:0002}{8098} Hay un interruptor...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#7", "es": "{801E:0000}{8003:0002}{8098} ¿Presionar el interruptor?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}

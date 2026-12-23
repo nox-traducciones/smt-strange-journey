@@ -1,1 +1,84 @@
+{"key": "Event/EventMessageDungeonGimmic03/0#0", "es": "{801E:0000}{8003:0002}{8098} Sientes cómo el aire fluye hacia adelante en la oscuridad...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#1", "es": "{801E:02BF}...BUONO.{8001}{8002}...¡BUONO! ¡BUONO!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#2", "es": "{801E:0000}{8003:0002}{8098} Puedes ver la Elve, que ha sufrido extraños cambios...{8001}{8002}{8003:0002}{8098} ¡El aire que fluye hacia la Elve se acelera...!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#3", "es": "{801E:02DB}¡ABSORBE, ABSORBE! ¡ABSÓRBELO TODO!{8001}{8002}¡SOY HORKOS! ¡EL GLOTÓN DEL INFIERNO!{8001}{8002}¡COMO Y COMO, Y NUNCA ME LLENO! ¡BUONO!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#4", "es": "{801E:0000}{8003:0002}{8098} ¡Recibiste daño!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#5", "es": "{801E:02BF}¡{8065:0002+15}! ¿¡Qué diablos es ese tipo!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#6", "es": "{801E:025A}¿¡Qué le pasó a la Elve!?{8001}{8002}¿¡...{8068:0192+14}!? ¿¡Un demonio!?{8001}{8002}¿¡Estás diciendo que un demonio absorbió la Elve!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#7", "es": "{801F:0192}¡BUONO! ¡BUONO! ¡MÁS! ¡DAME MÁS!{8001}{8002}¡SANGRE! ¡CARNE! ¡VIDA! ¡ENERGÍA!{8001}{8002}¡BUONO! ¡BUONO!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#8", "es": "{801E:025A}Vaya que es fuerte, el hijo de...{8001}¡No podemos acercarnos a él!{8001}{8002}¿Eh? Oye, espera un segundo...{8001}{8002}¿¡Se fusionó con el blindaje de plasma de la nave!?{8001}{8002}Mierda, ¿¡cómo lo consiguió!?{8001}{8002}¡Nuestros demonios van a rebotar sin más... o los va a absorber!{8001}{8002}¡...O-Oye! ¡{8066:0281+14}! ¿¡Qué haces, amigo!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#9", "es": "{801E:0281}...¡Buga, boo! ¡Bugaboo, bugabooo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#10", "es": "{801E:025A}¡No te le acerques, imbécil! ¡Aaah...!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#11", "es": "{801E:0281}¡......! ¡Booo!{8001}{8002}¡{8066:025A+14}! ¡{8066:025A+14}!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#12", "es": "{801E:0000}{8003:0002}{8098} ¡A {8066:0281+14} lo absorbió {8068:0192+14}!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#13", "es": "{801E:025A}¡O-Oye! ¡{8066:0281+14}! ¡{8066:0281+14}!{8001}{8002}Ese {8068:0192+14}... ¿¡qué diablos le está haciendo a mi amigo!?{8001}{8002}Agh... ¡maldición! ¿¡Cómo se supone que me vengue!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#14", "es": "{801E:0000}{8003:0002}{8098} ¿Salir de aquí?{8001}{8005}Sí{8001}{8005}No{8001}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#15", "es": "{801E:025A}...Ya no hay nada que hacer. Larguémonos de aquí...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#16", "es": "{801E:025A}¡{8065:0002+15}! ¡Quedándonos aquí no vamos a lograr gran cosa, amigo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#17", "es": "{801E:0000}{8003:0002}{8098} ¡Recibiste daño!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#18", "es": "{801E:025A}¿Quieres que te coman a ti también?{8001}{8002}¡Anda! ¡Vámonos ya!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#19", "es": "{801E:025A}Tendremos que vigilarlo de lejos... Yo me encargo.{8001}{8002}Ese {8068:0192+14} cometió un gran error al tragarse a {8066:0281+14}... Ojalá el pequeñín esté bien.{8001}{8002}La pregunta ahora es: ¿¡cómo se pelea contra algo así!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#20", "es": "{801E:0000}{8003:0002}{8098} {8068:0192+14}, tras fusionarse con la Elve, está absorbiendo toda la energía a su alrededor.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#21", "es": "{801E:025A}Mira a ese idiota de {8068:0192+14}... Está chupando energía como loco.{8001}{8002}¿Tienes un plan, {8065:0002+15}?{8001}{8002}No sé qué más hacer aparte de quedarme aquí mirando...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#22", "es": "{801E:0000}{8003:0002}{8098} Oyes hablar a {8066:025A+14} y a {8068:0192+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#23", "es": "{801F:0192}¡BUONO! ¡BUONO!{8001}{8002}¡ESTA NAVE DE HIERRO ESTABA BUENA!{8001}¡ESTABA LLENA DE HUMANOS!{8001}{8002}¡SI LLEGO A LA TIERRA, PODRÉ COMER MÁS! ¡PODRÉ COMER HUMANOS HASTA LLENARME!{8001}{8002}ME LOS COMERÉ A TODOS. ¡A LA TIERRA!{8001}¡A LA TIERRA! ¡A LA TIERRA!{8001}{8002}¡BUOOOOOOONO!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#24", "es": "{801E:025A}¡No puede estar hablando en serio...!{8001}{8002}¡......!{8001}{8002}Oye, {8065:0002+15}.{8001}{8002}¿Qué traes ahí?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#25", "es": "{801E:0000}{8003:0002}{8098} Explicaste cómo se llegó a desarrollar {8067:0544+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#26", "es": "{801F:0192}¿MMM? AQUÍ HAY MÁS HUMANOS SABROSOS...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#27", "es": "{801E:025A}¡Jejejeje...!{8001}{8002}¡Oye, gordinflón! Cállate y siéntate a la mesa. Ya llegó nuestro chef de tres estrellas.{8001}{8002}Te va a servir un montón de su especialidad...{8001}{8002}¡Chef {8065:0002+15}! ¿Por qué no le sirves el plato fuerte a nuestro invitado?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#28", "es": "{801E:0000}{8003:0002}{8098} ¿Disparar {8067:0544+14}?{8001}{8005}Sí{8001}{8005}No{8001}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#29", "es": "{801E:025A}¡Oye! ¿¡Qué haces!?{8001}{8002}¡Ahí viene, amigo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#30", "es": "{801F:0192}¿¡B... BUONO!?{8001}{8002}¡BUOOOOOOOOOOONO! ¡BUOOOOOOOOOOONO!{8001}{8002}ESTOY... PERDIENDO...{8001}{8002}EL APETITO...{8001}{8002}¡NOOOOOOOOOOOOOOOO!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#31", "es": "{801E:0000}{8003:0002}{8098} Disparaste {8067:0544+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#32", "es": "{801F:0192}¿¡B... BUONO!?{8001}{8002}¡BUOOOOOOOOOOONO! ¡BUOOOOOOOOOOONO!{8001}{8002}ESTOY... PERDIENDO...{8001}{8002}EL APETITO...{8001}{8002}¡NOOOOOOOOOOOOOOOO!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#33", "es": "{801E:0000}{8003:0002}{8098} ¡El vínculo de {8068:0192+14} con la Elve se debilitó!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#34", "es": "{801E:025A}¡Bingo!{8001}{8002}¡Come hasta que revientes, gordo, y cae en coma de tanto tragar!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#35", "es": "{801E:02BF}...Mmm.{8001}{8002}La tecnología humana es impresionante, sin duda.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#36", "es": "{801E:025A}¿¡Quién dijo eso!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#37", "es": "{801E:027B}No hay necesidad de que me apuntes con tu arma, te lo aseguro.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#38", "es": "{801E:025A}...Así que eres el predicador ambulante, ¿eh?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#39", "es": "{801E:027B}Vaya saludo.{8001}{8002}Creo que no nos conocemos. ¿Cómo te llamas?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#40", "es": "{801E:025A}......{8001}{8002}Tú primero.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#41", "es": "{801E:027B}Jajaja...{8001}{8002}Hola. Soy {8066:027B+14}.{8001}{8002}...¿Te satisface eso?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#42", "es": "{801E:025A}...Soy {8066:025A+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#43", "es": "{801E:027B}Es un placer conocerte, {8066:025A+14}.{8001}{8002}Creo que tú y yo podemos llevarnos de maravilla.{8001}{8002}...Siempre que aprendas un poco de modales de {8066:025B+14}, claro.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#44", "es": "{801E:025A}...Imbécil.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#45", "es": "{801E:027B}Bien, {8065:0002+15}.{8001}{8002}Parece que has sometido a {8068:0192+14} con la protección de nuestro Señor.{8001}{8002}Ahora dispárale a {8068:0192+14} otra vez para llenar esta tierra con el Espíritu Santo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#46", "es": "{801E:025A}Epa, alto ahí, {8065:0002+15}.{8001}Creo que así ya está bien.{8001}{8002}Con nuestras propias armas debería bastar para acabar con {8068:0192+14} ahora.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#47", "es": "{801E:027B}¡Ja! Jajaja...{8001}{8002}¿Hasta dónde llega el poder de los humanos?{8001}{8002}¡...Demuéstramelo, {8066:025A+14}!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#48", "es": "{801E:025A}Vaya que hablas de más, serafín turbio...{8001}{8002}......{8001}{8002}¡Abre bien la boca, gordo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#49", "es": "{801E:0000}{8003:0002}{8098} {8066:025A+14} corrió hacia {8068:0192+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#50", "es": "{801E:0000}{8003:0002}{8098} ¡El arma de {8066:025A+14} se encendió!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#51", "es": "{801F:0192}¡BUONO! ¡BUONO!{8001}{8002}¡NO DEJARÉ QUE LOS HUMANOS ME QUITEN ESTE CUERPO TAN ÚTIL!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#52", "es": "{801E:025A}¡No puede ser!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#53", "es": "{801E:025A}¡...Argh!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#54", "es": "{801E:0000}{8003:0002}{8098} {8068:0192+14} derribó a {8066:025A+14} y huyó...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#55", "es": "{801E:025A}...Perdón, {8065:0002+15}.{8001}Estoy... estoy bien.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#56", "es": "{801E:027B}...Parece que {8068:0192+14} aprovechó la oportunidad que le dimos para escapar.{8001}{8002}¿Estás bien, {8066:025A+14}?{8001}{8002}Ven, dame la mano.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#57", "es": "{801E:025A}¡Guárdate la mano, amigo!{8001}{8002}Me levanto yo solo...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#58", "es": "{801E:027B}......{8001}{8002}{8065:0002+15}. Vayamos tras {8068:0192+14}.{8001}{8002}Lo hemos acorralado con {8067:0544+14}.{8001}{8002}¡Mientras los humanos sigan la palabra del Señor, no hay nada que esté fuera de su alcance!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#59", "es": "{801E:027B}...Esfuérzate al máximo, por favor.{8001}{8002}Tengo otra tarea que atender. Por el momento, dejaré la situación en tus manos.{8001}{8002}Que la protección del Señor te acompañe...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#60", "es": "{801E:0000}{8003:0002}{8098} {8066:027B+14} se fue.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#61", "es": "{801E:025A}¡Maldita sea, qué rabia!{8001}{8002}Yo sabía...{8001}{8002}¡Yo sabía que teníamos que usar {8067:0544+14}!{8001}{8002}Pero tuve que ir y tratar de vengarme con mis propias manos...{8001}{8002}Si tan solo... hubiera sido más fuerte...{8001}{8002}......{8001}{8002}¡Tch...! ¡Vamos tras {8068:0192+14}!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#62", "es": "{801E:0000}{8003:0002}{8098} {8068:0192+14} y la Elve no están aquí.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#63", "es": "{801E:025A}...¿Qué pasa, te da miedo?{8001}¡Dispara esa cosa y ya!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#64", "es": "{801E:025C}Atención, toda la tripulación. Se ha determinado la ubicación de la Nave 3.{8001}{8002}Transmitiré las coordenadas para que las verifiquen en el mapa automático.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#65", "es": "{801E:025A}Oye, eso está bastante cerca de donde estoy.{8001}{8002}Debería estar justo frente a mis narices, de... hecho... ¿¡Eh!?{8001}{8002}¿¡Q-Qué le pasa a este lugar!? ¡Está negro como boca de lobo! ¡No alcanzo a ver nada!{8001}{8002}Cuidado, {8065:0002+15}. Aquí no se ve ni jota. Iré tanteando el camino... ¡alcánzame!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#66", "es": "{801E:025A}¿Y ahora adónde se habrá metido ese desgraciado de {8068:0192+14}...?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#67", "es": "{801E:025B}¡{8065:0003+15}! ¿¡Me oyes!?{8001}{8002}¡{8068:0192+14} apareció aquí! ¡Date prisa y sube al piso de arriba!{8001}{8002}Estoy transmitiendo la ubicación a tu mapa automático.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#68", "es": "{801E:025B}Es justo aquí. ¿Lo ves?{8001}{8002}¡Por favor, ve pronto a esas coordenadas!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#69", "es": "{801E:025A}Qué rápido se mueve...{8001}¡Apurémonos, {8065:0002+15}!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#70", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nada.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#72", "es": "{801E:02C9}Jii, jo. ¿Qué haces aquí, jo?{8001}{8002}¿Un hu-jii-mano? ¡Qué rareza, jo! ¡Es la primera vez que veo uno!{8001}{8002}¡Me llamo {8003:0003}{8068:0090+14}{8003:0000}, jii, jo! ¡Mucho gusto, jo!{8001}{8002}{801F:0090}La verdad es que ando con el ánimo por los suelos, jo.{8001}{8002}Un demonio mató a mi familia, jo...{8001}{8002}En este mundo, el pez grande se come al chico.{8001}Eso lo sé, jii, jo.{8001}{8002}Pero no puedo olvidarlo así como así.{8001}¡Voy a derrotar a ese demonio, jo!{8001}{8002}¡Ya sé! ¿Y si me traes {8003:0003}{8077:003D+0}{8071:0001+14}{8003:0000}, jo?{8001}{8002}Si tuviera eso, ¡podría volverme más fuer-jii-te, jo!{8001}{8002}¡En este mundo de locos, necesito poder para sobrevivir, jii, jo!{8001}{8002}¡Por favor, jo!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic03/0#73", "es": "{801E:0000}{8003:0002}{8098} ¿Aceptar la misión?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#74", "es": "{801F:0090}¡Jii, jo! ¡Gracias! Qué bueno que te lo pedí, jo.{8001}{8002}¡Sé que puedes lo-jii-grarlo, jo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#75", "es": "{801F:0090}¡Oye, jo! ¡Hasta para un hu-jii-mano, eso es muy grosero!{8001}{8002}Bue-jo-no, avísame si cambias de opinión, jii, jo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#76", "es": "{801F:0090}¿Aceptarás mi encargo, jo?{8001}{8002}Quiero que me traigas {8003:0003}{8077:003D+0}{8071:0001+14}{8003:0000} x{8003:0003}{8072:0001+4}{8003:0000}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#77", "es": "{801F:0090}¡Uuh! ¡Ahí está {8077:003D+0}{8071:0001+14}, lo que yo quería, jo!{8001}{8002}¡Por favor, jii, jo! ¡Dá-jii-melo, jo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#78", "es": "{801F:0090}Grrrr... Mataría por esa cosa, pero soy demasiado débil, jo...{8001}{8002}Qué triste, jo...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#79", "es": "{801F:0090}¡Gracias, jii, jo!{8001}{8002}Ahora solo tengo que hacer unos cambios, y...{8001}{8002}¡Es hora de probármelo, jo!{8001}{8002}{801E:0000}{8003:0002}{8098} {8068:0090+14} se puso {8077:003D+0}{8071:0001+14}...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#80", "es": "{801E:02CA}¡Uuh! ¡Siento el poder corriendo por todo mi cuerpo, jo!{8001}{8002}¡Mira! ¡Soy mi hé-jii-roe favorito, {8003:0003}{8068:0085+14}{8003:0000}, jii, jo!{8001}{8002}{801F:0085}Debo cargar con el peso de vengar a mi familia o dejar vivir a los demonios... jii, jo.{8001}{8002}¡Ese es el destino de un hé-jii-roe oscuro, jo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#81", "es": "{801F:0085}Ah, sí, jo...{8001}{8002}Puede que yo sea el hé-jii-roe oscuro de este mundo caótico, pero...{8001}{8002}No me importaría ayu-jii-darte en un apuro, jo.{8001}{8002}¡Llámame usando una fusión especial, jii, jo!{8001}{8002}Vas a necesitar un {8003:0003}muñeco de nieve{8003:0000}, un {8003:0003}ángel con armadura{8003:0000} y un {8003:0003}caballero con armadura{8003:0000}. ¡Ahí tienes tu pis-jii-ta, jo!{8001}{8002}Tengo muchas ganas de volver a verte, jii, jo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#82", "es": "{801E:0000}{8003:0002}{8098} {8068:0085+14} salió corriendo a una velocidad tremenda.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#83", "es": "{801F:0090}¿Me trajiste {8003:0003}{8077:003D+0}{8071:0001+14}{8003:0000}, jo?{8001}{8002}Quiero que lo dejes así con tu tecnología, jii, jo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/0#84", "es": "{801E:0000}{8003:0002}\"Evento de obtener objeto\"{8001}Este evento se eliminará del producto final.{8001}{8002}"}

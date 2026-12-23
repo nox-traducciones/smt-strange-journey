@@ -135,6 +135,16 @@
 {"key": "Event/EventMessageDungeonGimmic02/3#135", "es": "{801E:0000}{8003:0002}{8098} El demonio desapareció...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic02/3#136", "es": "{801E:02BF}¡Caíiiiiste! ¡Te lo mereceeeeees!{8001}{8002}¡Intentaaaaa lo que quieraaaaas! ¡Mientras no puedas vermeeeee, te atraparé muy fácilmenteeeee!{8001}{8002}¡Ahoooora! ¡Espera en la celda hasta que empieceeeee el experimento!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic02/3#137", "es": "{801E:0000}{8003:0002}{8098} Oyes cerca la voz de un demonio, aunque no puedes verlo...{8001}{8002}{801E:02BF}Jajajaaaaa... Has vuelto...{8001}{8002}Ahooora... Adelante...{8001}{8002}¡Te agarraréeee por detrás!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#138", "es": "{801E:0000}{8003:0002}{8098} El Buscaenemigos detecta algo en la dirección de la voz...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#139", "es": "{801E:0000}{8003:0002}{8098} Hay un interruptor...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#140", "es": "{801E:0000}{8003:0002}{8098} ¿Presionar el interruptor?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#141", "es": "{801E:0000}{8003:0002}{8098} La zona tembló. Se oye una máquina funcionando detrás de la pared...{8001}{8002}{8003:0002}{8098} El elevador se puso en marcha.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#142", "es": "{801E:0000}{8003:0002}{8098} El interruptor ya está presionado...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#143", "es": "{801E:0000}{8003:0002}{8098} Hay un agujero a tus pies...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#144", "es": "{801E:0000}{8003:0002}{8098} ¿Saltar al agujero?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic02/3#145", "es": "{801E:0000}{8003:0002}{8098} Saltaste al agujero...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#146", "es": "{801E:0000}{8003:0002}{8098} Volvieron a atraparte...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#147", "es": "{801E:0000}{8003:0002}{8098} Es el cuerpo de un tripulante muerto.{8001}{8002}{8003:0002}{8098} Parece que era de la tripulación de la Elve.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/3#148", "es": "{801E:02C9}¿¡Qué haces aquí!?{8001}{8002}Encontraste la puerta oculta, ¿¡no!?{8001}{8002}¡Pero todavía no me han dado la orden de experimentar contigo!{8001}{8002}¡Espera en tu celda!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic02/3#149", "es": "{801E:0000}{8003:0002}{8098} Analizaste con éxito al demonio.{8001}{8002}{801F:016D}¡Kiiii!{8001}{8002}{801E:0000}{8003:0002}{8098} ¡El demonio acorralado atacó!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic02/3#150", "es": "{801E:0000}{8003:0002}{8098} Derrotaste a {8003:0003}{8068:016D+14}{8003:0002}.{8001}{8002}"}
