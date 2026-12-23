@@ -1,6 +1,10 @@
 {"key": "Event/EventMessageDungeonGimmic03/2#67", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/2#71", "es": "{801E:0264}¡Qué hay, {8065:0002+15}, lo lograste!{8001}¡Conseguiste todos los Huevos Cósmicos de los que hablaba {8068:01A1+14}!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic03/2#74", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/2#77", "es": "{801E:0265}Regresa ahora a la Red Sprite.{8001}{8002}Recibamos las próximas órdenes de los Tres Sabios...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic03/2#79", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/2#81", "es": "{801E:025C}Aquí {8066:025C+14} llamando al tripulante {8065:0003+15}.{8001}{8002}He confirmado que reunió todos los materiales de la bomba. Por lo tanto, su misión ha concluido.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic03/2#82", "es": "{801E:025C}Hemos obtenido resultados útiles en nuestra investigación de Horologium.{8001}{8002}Por favor, regrese a la nave.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic03/2#83", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic03/2#85", "es": "{801E:0000}{8003:0002}{8098} Recibiste una llamada por radio.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic03/2#86", "es": "{801E:0000}{8003:0002}{8098} La llamada terminó.{8001}{8002}"}
