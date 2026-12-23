@@ -1,11 +1,24 @@
+{"key": "Event/EventMessageDungeonGimmic04/8#0", "es": "{801E:02C9}He venido aquí bajo la guía de {8068:019D+14}.{8001}{8002}No solo aniquilamos a los demonios, sino que somos testigos del renacimiento del mundo...{8001}{8002}Nuestro futuro está en verdad lleno de luz.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#1", "es": "{801E:02C9}...Pensar que un bellaco como tú llegó aquí a salvo...{8001}{8002}{8068:019D+14}... ¿Tendrá algún plan...?{8001}{8002}Sea cual sea, no tengo intención de soportar tu presencia. ¡Largo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#2", "es": "{801E:0000}{8003:0002}{8098} Frente a ti están los restos de un objeto gigante parecido a una colmena.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#3", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#4", "es": "{801F:0024}El Huevo Cósmico está a mi cargo, por el bien del mundo que el Señor desea.{8001}{8002}Le será entregado a quien ha sido elegido...{8001}{8002}Sé quién es el elegido, aquel que traerá el mundo que el Señor anhela.{8001}{8002}Pero tú... eres {8065:0002+15}.{8001}{8002}No eres el elegido. Le diste la espalda a la luz.{8001}{8002}Por lo tanto... ¡que mueras!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#5", "es": "{801E:0264}¡Qué hay, {8065:0002+15}, lo lograste!{8001}¡Conseguiste todos los Huevos Cósmicos de los que hablaba {8068:01A1+14}!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#6", "es": "{801E:0264}¡Vamos a darle la buena noticia!{8001}{8002}¡Es hora de nuestra marcha triunfal hacia Horologium!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#7", "es": "{801E:0000}{8003:0002}{8098} Frente a ti están los restos de un objeto gigante parecido a una colmena.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#8", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#9", "es": "{801F:0024}El Huevo Cósmico está a mi cargo, por el bien del mundo que el Señor desea.{8001}{8002}Le será entregado a quien ha sido elegido...{8001}{8002}Sé quién es el elegido, aquel que traerá el mundo que el Señor anhela.{8001}{8002}Tú eres... {8065:0002+15}.{8001}{8002}Ah, el elegido está aquí. Aquel que cumplirá la voluntad del Señor con {8066:025B+14}.{8001}{8002}Toma este Huevo Cósmico.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#10", "es": "{801F:0024}Ahora ve, tú que cumples la voluntad del Señor.{8001}{8002}Tu sufrimiento terminará y nacerá un mundo nuevo y maravilloso.{8001}{8002}Aguardo ese día...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#11", "es": "{801E:0000}{8003:0002}{8098} {8068:0024+14} se fue...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#12", "es": "{801E:0265}Veo que has reunido los cuatro Huevos Cósmicos, {8065:0003+15}.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#13", "es": "{801E:0265}Regresa ahora a la Red Sprite.{8001}{8002}Recibamos las próximas órdenes de los Tres Sabios...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#14", "es": "{801E:0000}{8003:0002}{8098} Frente a ti están los restos de un objeto gigante parecido a una colmena.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#15", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#16", "es": "{801F:0024}El Huevo Cósmico está a mi cargo, por el bien del mundo que el Señor desea.{8001}{8002}Le será entregado a quien ha sido elegido...{8001}{8002}Sé quién es el elegido, aquel que traerá el mundo que el Señor anhela.{8001}{8002}Pero tú... eres {8065:0002+15}.{8001}{8002}No eres el elegido. Le diste la espalda a la luz.{8001}{8002}Por lo tanto... ¡que mueras!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#17", "es": "{801E:025C}Aquí {8066:025C+14} llamando al tripulante {8065:0003+15}.{8001}{8002}He confirmado que reunió todos los materiales de la bomba. Por lo tanto, su misión ha concluido.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#18", "es": "{801E:025C}Hemos obtenido resultados útiles en nuestra investigación de Horologium.{8001}{8002}Por favor, regrese a la nave.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#19", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#24", "es": "{801E:0000}{8003:0002}{8098} Obtuviste el objeto final D de Caos.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#25", "es": "{801E:0000}{8003:0002}{8098} Obtuviste el objeto final D de Orden.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/8#26", "es": "{801E:0000}{8003:0002}{8098} Obtuviste el objeto final D de Neutral.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/8#27", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nada.{8001}{8002}"}

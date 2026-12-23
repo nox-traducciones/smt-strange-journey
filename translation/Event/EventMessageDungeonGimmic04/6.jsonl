@@ -82,7 +82,19 @@
 {"key": "Event/EventMessageDungeonGimmic04/6#83", "es": "{801E:025B}¡......!{8001}{8002}¡El demonio está aquí!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/6#84", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció el demonio misterioso!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/6#85", "es": "{801E:02E8}ZELENIN...{8001}{8002}ZELENIN...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#86", "es": "{801E:025B}¡Lo siento, pero no pienso molestarme en escuchar tus tonterías!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#87", "es": "{801E:02E8}¿POR QUÉ LES CONCEDES A UNOS HUMANOS INDIGNOS EL DERECHO A VIVIR...?{8001}{8002}¿POR QUÉ PERMITES QUE PISOTEEN A LOS ESPÍRITUS BELLOS?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#89", "es": "{801E:02E8}¿DE VERDAD SON LOS DEMONIOS QUIENES TE CAUSAN SUFRIMIENTO? ¿NO SERÁN EN REALIDAD LOS HUMANOS...?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#90", "es": "{801E:025B}...¡{8065:0003+15}! ¡Rápido, derrótalo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#91", "es": "{801E:02E8}SI OSAN INTERFERIR EN MIS PLANES...{8001}{8002}¡MORIRÁN!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#92", "es": "{801E:02E8}USTEDES, LOS HUMANOS... TIENEN POTENCIAL...{8001}{8002}ENTONCES... YO... DEVOLVERÉ... TODO.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/6#93", "es": "{801E:0000}{8003:0002}{8098} El demonio y la colmena gigante desaparecieron.{8001}{8002}{8003:0002}{8098} La Demonica ya no muestra la débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#94", "es": "{801E:02BF}VENGAN... LES MOSTRARÉ...{8001}¡MI VERDADERA FORMA...!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#95", "es": "{801E:025B}¿Mm...? Las lecturas... ¡están desapareciendo todas!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#96", "es": "{801E:0000}{8003:0002}{8098} Todas las lecturas de Rosetta del mapa automático desaparecieron...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#97", "es": "{801E:026E}¡{8065:0003+15}! ¡{8066:025B+14}! ¿¡Me escuchan!?{8001}{8002}Las lecturas de Rosetta han desaparecido... ¿Qué pasó?{8001}{8002}...¿¡Desaparecieron cuando derrotaron al demonio!? No consiguieron la Rosetta, ¿¡verdad!?{8001}{8002}¡Mierda! ¿¡Se nos fue la única pista...!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#98", "es": "{801E:025C}Atención, toda la tripulación.{8001}{8002}Perdimos las lecturas de Rosetta, pero es probable que el demonio esté pasando a la siguiente etapa de su plan.{8001}{8002}Se recomienda a todos los tripulantes cumplir con sus tareas con cautela.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/6#99", "es": "{801E:025B}\"Les mostraré mi verdadera forma...\"{8001}{8002}Eso es lo que dijo. ¡Debe de estar aquí en alguna parte!{8001}{8002}Pero... ¿dónde?{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/6#100", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nada.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/6#101", "es": "{801E:0000}{8003:0002}{8098} Hay un interruptor. ¿Presionarlo?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/6#102", "es": "{801E:0000}{8003:0002}{8098} Presionaste el interruptor...{8001}{8002}"}
