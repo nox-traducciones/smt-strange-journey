@@ -439,3 +439,21 @@ Los cinco acertijos se repiten en `Event/Mission/MissionLog#112` a `#116` (todav
 - [ ] `Event/EventMessageDungeonGimmic05/0#41` (revisor): la opción *Leave* → «Salir». Alternativa: «Irte».
 - [ ] `Event/EventMessageDungeonGimmic04/8#4`, `Event/EventMessageDungeonGimmic05/0#19`, `#25`, `#177`, `Event/EventMessageDungeonGimmic05/1#81` (corrector): matices de naturalidad; sin hallazgo.
 - [ ] `Event/EventMessageDungeonGimmic05/0#104` (editor): se quitó la coma que seguía a `{8004:000F}`; depende de lo que inserte el código, verlo en el juego.
+
+### Lote historia-019 (2026-12-23)
+
+- [ ] `Event/EventMessageDungeonGimmic05/9#41` (delicadas, frase hecha y muletilla, E-23): «all's well in the end, yes?» → «bien está lo que bien acaba, ¿sí?». Es la frase hecha con el mismo sentido, y «acaba» recoge el «in the end». El «¿sí?» es la misma forma que las líneas de Zelenin (`Event/EventMessageControlRoom/2#83`): la línea lleva el nombre de Jimenez, pero no suena a él (ver «Del glosario y las fichas»), y así sirve para cualquiera de los dos. Además, «ese» pasó a «esa» delante del nombre insertado, porque el inglés dice *she*. Alternativa: «pero todo salió bien al final, ¿no?», más propia de Jimenez si en el juego se confirma que habla él, pero sin la frase hecha ni la marca.
+- [ ] `Event/EventMessageDungeonGimmic05/9#66` (delicadas, muletilla, E-23): «Better than stumbling around blindly, yes?» → «Mejor eso que andar dando tumbos a ciegas, ¿sí?». Es la marca de Zelenin, con la misma forma de `Event/EventMessageControlRoom/2#83` y `5#222`: si se cambia, se cambia en todas. «Mejor eso que...» es la forma de `Event/EventMessageControlRoom/2#147` y deja claro que habla de los datos que ofrece. Alternativa: «Mejor eso que andar a tientas, ¿verdad?», más natural, pero sin la marca y sin los tropiezos del original.
+- [ ] `Event/EventMessageDungeonGimmic05/9#66`, `Event/EventMessageDungeonGimmic02/6#20` (delicadas, E-23): la misma muletilla de Zelenin quedó como «¿sí?» y como «¿no es así?». Unificar si corresponde.
+- [ ] `Event/EventMessageDungeonGimmic05/2` y `9` (traductor, E-21, E-30): voces de demonios sin ficha; se usó *tú* y un registro solemne sin *vos*. Confirmar.
+- [ ] `Event/EventMessageDungeonGimmic05/9#61` (traductor, E-30, E-40): el capitán Jack trata de *usted* a una sola persona; confirmar.
+- [ ] `Event/EventMessageDungeonGimmic05/9#45`, `#87` (traductor, E-21): figuran como «Voice», sin hablante claro; se usó *tú* y sin marca de género. Verlo en el juego.
+- [ ] `Event/EventMessageDungeonGimmic05/2#130`, `#131` y las demás con nombre insertado (traductor, E-42): «Ramera babilónica» queda sin artículo, concuerda en femenino y no cabe en el hueco de 14; verlo en el juego.
+- [ ] `Event/EventMessageDungeonGimmic05/2#42`, `#114`, `#117`, `9#119`, `9#142` (traductor, E-42): objeto o nombre insertado; en `9#142` el sufijo «ir» va pegado al nombre. Verlo en el juego.
+- [ ] `Event/EventMessageDungeonGimmic05/9#94` (traductor, E-61): «Encontrar el Punto de Fuga» debe coincidir con `Event/Mission/MissionStrData`.
+- [ ] `Event/EventMessageDungeonGimmic05/2#103` y las demás con *Mother* en `9` (traductor, G-1): «la "Madre"» y «las "Madres"», sin fila propia en el glosario para el diálogo.
+- [ ] `Event/EventMessageDungeonGimmic05/2#109` (traductor, E-40): «Rematarlos / Dejarlos escapar», con género genérico.
+- [ ] `Event/EventMessageDungeonGimmic05/2#45` (revisor): «thy maximum HP» → «sus PS máximos», como en `#50`. Alternativa: «tus PS máximos», al pie de la letra.
+- [ ] `Event/EventMessageDungeonGimmic05/9#88` (revisor): «qué se supone que estoy buscando». Alternativa: «qué se supone que debo buscar».
+- [ ] `Event/EventMessageDungeonGimmic05/2#28`, `#90`, `#97`, `9#52`, `#53`, `#96`, `#120` (corrector y revisor): matices de naturalidad o de puntuación; sin hallazgo.
+- [ ] `Event/EventMessageDungeonGimmic05/9#105` (editor, E-2): revisor y corrector proponían soluciones distintas; quedó «¡No eras parte de nada más grande!». Alternativa: «¡No te hiciste más grande!».
