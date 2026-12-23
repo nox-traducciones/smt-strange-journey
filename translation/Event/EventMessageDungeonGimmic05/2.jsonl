@@ -1,1 +1,18 @@
+{"key": "Event/EventMessageDungeonGimmic05/2#1", "es": "{801E:0000}{8003:0002}¿Cuál es tu postura?{8001}{8005}Poco a poco{8001}{8005}Orden{8001}{8005}Caos{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#2", "es": "{801E:0000}{8003:0002}¿Cuál es tu postura?{8001}{8005}Orden{8001}{8005}Caos{8001}{8005}Solo dame un aliado{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic05/2#3", "es": "{801E:0000}{8003:0002}{8098} O perdiste en combate o se produjo un error.{8001}{8002}{8003:0002}{8098} No debías ver este mensaje. Vete ya... ¡vete mientras todavía puedas!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#4", "es": "{801E:02C9}Largo. Ya es demasiado tarde para que cambies nada.{8001}{8002}Tu mundo pronto será aniquilado.{8001}{8002}Lo que hagas de aquí en adelante es inútil.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#5", "es": "{801E:025A}¿Escapaste de ese laberinto?{8001}Nada mal, viejo.{8001}{8002}¿Y encontraste el Punto de Fuga?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#6", "es": "{801E:025C}Los sensores de {8065:0003+15} han captado una fuerte lectura de energía.{8001}{8002}Puede que nuestro objetivo esté cerca.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#7", "es": "{801E:025A}O sea, las respuestas vagas de siempre.{8001}{8002}Pero a estas alturas, ¿qué podría ser sino el Punto de Fuga?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#8", "es": "{801E:025B}Eso espero...{8001}{8002}En fin, ten cuidado, {8065:0003+15}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#9", "es": "{801E:02C9}Soy {8003:0003}{8068:00F4+14}{8003:0001}, uno de los pilares de los Cuatro Reyes Celestiales.{8001}{8002}{801F:00F4}Nosotros, los Cuatro Reyes Celestiales, hemos venido en respuesta a la restauración de un mundo lleno de energía.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#10", "es": "{801F:00F4}Nosotros, los Cuatro Reyes Celestiales, hemos venido en respuesta a la restauración de un mundo lleno de energía.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#11", "es": "{801F:00F4}Si tú también deseas tener energía en tu interior...{8001}{8002}Estoy dispuesto a entrenarte.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#12", "es": "{801F:00F4}Aun cuando tus metas difieran de las nuestras...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#13", "es": "{801F:00F4}Además, siento que el flujo de tu alma está en armonía con la mía.{8001}{8002}Tengo grandes esperanzas en ti.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#14", "es": "{801F:00F4}......{8001}{8002}Primero, debes derrotarme.{8001}{8002}Sin embargo, el simple combate de poco te servirá. Hay reglas que has de observar.{8001}{8002}En combate contra mí, {8003:0003}las habilidades de curación y resurrección{8003:0001} están prohibidas.{8001}{8002}Deja a un lado a esos demonios cuando quieras desafiarme.{8001}{8002}Además, no puedes invocar demonios nuevos en medio de nuestro combate.{8001}{8002}Si aceptas estas condiciones, comencemos.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#15", "es": "{801F:00F4}¿Entrenarás?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#16", "es": "{801F:00F4}Cuando estés preparado, regresa a mí.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#17", "es": "{801F:00F4}¿Cómo? ¿Te niegas?{8001}{8002}Si eso es lo que deseas, que así sea.{8001}{8002}Cuando hayas descubierto tu propia debilidad, regresa a mí.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/2#46", "es": "{801F:00F4}¿Entrenarás?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
