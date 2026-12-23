@@ -1,0 +1,6 @@
+{"key": "Event/EventMessageDungeonGimmic05/9#0", "es": "{801E:02C1}Advertencia. Demonio poderoso detectado...{8004:003C}{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/9#111", "es": "{801E:0000}{8003:0002}{8098} ¿Volver a la nave?{8001}{8005}Volver{8001}{8005}Seguir investigando{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/9#112", "es": "{801E:0000}{8003:0002}{8098} Volviste a la nave.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/9#113", "es": "{801E:0000}{8003:0002}{8098} O perdiste en combate o se produjo un error.{8001}{8002}{8003:0002}{8098} No debías ver este mensaje. Vete ya... ¡vete mientras todavía puedas!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/9#114", "es": "{801E:0000}{8003:0002}{8098} Recibiste una llamada por radio.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic05/9#115", "es": "{801E:0000}{8003:0002}{8098} La llamada terminó.{8001}{8002}"}

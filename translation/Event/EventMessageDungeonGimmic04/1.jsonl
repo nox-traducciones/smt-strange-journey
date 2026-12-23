@@ -1,0 +1,11 @@
+{"key": "Event/EventMessageDungeonGimmic04/1#123", "es": "{801E:0000}{8003:0002}{8098} O perdiste en combate o se produjo un error.{8001}{8002}{8003:0002}{8098} No debías ver este mensaje. Vete ya... ¡vete mientras todavía puedas!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#124", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#125", "es": "{801E:0000}{8003:0002}{8098} ¿Volver a la nave?{8001}{8005}Volver{8001}{8005}Seguir investigando{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#126", "es": "{801E:0000}{8003:0002}{8098} Volviste a la nave.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#127", "es": "{801E:0000}{8003:0002}{8098} Volviste a la nave.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#146", "es": "{801E:0000}{8003:0002}{8098} ¿Descargar los datos?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#147", "es": "{801E:0000}{8003:0002}{8098} Descargaste los datos de la Demonica del cadáver.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#148", "es": "{801E:0000}{8003:0002}{8098} Lo dejaste en paz.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#149", "es": "{801E:0000}{8003:0002}{8098} Recibiste una llamada por radio.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#151", "es": "{801E:0000}{8003:0002}{8098} El informe del miembro del equipo de asalto quedó guardado en el Registro de misiones.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/1#152", "es": "{801E:0000}{8003:0002}{8098} ¿Leer el informe?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
