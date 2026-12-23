@@ -1,2 +1,5 @@
 {"key": "Event/EventMessageDungeonGimmic02/7#34", "es": "{801E:02C1}Advertencia. Demonio poderoso detectado...{8004:003C}{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/7#56", "es": "{801E:0000}{8003:0002}{8098} {8068:019D+14} se fue...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic02/7#67", "es": "{801E:0000}{8003:0002}{8098} O perdiste en combate o se produjo un error.{8001}{8002}{8003:0002}{8098} No debías ver este mensaje. Vete ya... ¡vete mientras todavía puedas!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/7#90", "es": "{801E:0000}{8003:0002}{8098} Analizaste con éxito al demonio.{8001}{8002}{801F:016D}¡Kiiii!{8001}{8002}{801E:0000}{8003:0002}{8098} ¡El demonio acorralado atacó!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic02/7#91", "es": "{801E:0000}{8003:0002}{8098} Derrotaste a {8003:0003}{8068:016D+14}{8003:0002}.{8001}{8002}"}
