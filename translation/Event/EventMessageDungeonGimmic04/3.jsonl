@@ -1,4 +1,88 @@
 {"key": "Event/EventMessageDungeonGimmic04/3#1", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#2", "es": "{801E:0000}{8003:0002}{8098} Delante de ti hay una especie de colmena gigante.{8001}{8002}{8003:0002}{8098} La Demonica muestra una débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#3", "es": "{801E:025B}Así que aquí se originó la lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#4", "es": "{801E:02BF}HUMANOS REPUGNANTES...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#5", "es": "{801E:0000}{8003:0002}{8098} ¡Una voz resonó directamente en tu cabeza!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#6", "es": "{801E:025B}¿¡Quién es!?{8001}{8002}¿Eh...? Esa voz... ¡no vino de la radio de la Demonica!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#7", "es": "{801E:025B}¿¡Quién es!?{8001}{8002}¿Eh...? Esa voz... ¡no vino de la radio!{8001}{8002}Me está... ¡me está hablando directamente dentro de la cabeza...!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#8", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio misterioso!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#9", "es": "{801E:025B}¡Un demonio...!{8001}{8002}¿¡Por qué la Demonica no lo detecta!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#10", "es": "{801E:02E8}¡HABRÉ DE DAR AL ESPÍRITU HUMANO UNA FORMA HERMOSA!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#11", "es": "{801E:025B}¡{8065:0003+15}... está atacando!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#12", "es": "{801E:025B}¿¡Qu... Qué demonio es este!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#13", "es": "{801E:02E8}ME MARCHARÉ... POR AHORA...{8001}{8002}VOLVEREMOS... A VERNOS...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#14", "es": "{801E:0000}{8003:0002}{8098} El demonio y la colmena gigante desaparecieron.{8001}{8002}{8003:0002}{8098} La Demonica ya no muestra la débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#15", "es": "{801E:025B}¿¡El demonio desapareció...!?{8001}{8002}Ah, y la lectura de Rosetta también se ha ido...{8001}{8002}Pero... ¡no conseguimos la Rosetta!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#16", "es": "{801E:025C}Aquí {8066:025C+14}.{8001}{8002}He analizado a la entidad que se cree que se comunicó con ustedes por medio de sus Demonicas.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#17", "es": "{801E:025B}¿\"Se cree\"...?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#18", "es": "{801E:025C}Así es.{8001}{8002}Confirmé la débil lectura de Rosetta.{8001}{8002}Sin embargo, no pude confirmar la presencia de la entidad en sí.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#19", "es": "{801E:025B}Un demonio indetectable para las máquinas...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#20", "es": "{801E:025C}A juzgar por la sucesión de hechos y la incapacidad de los sensores para detectarla, la entidad que encontraron...{8001}{8002}muy probablemente guarde alguna relación con el parásito de Delphinus.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#21", "es": "{801E:025B}El parásito de Delphinus...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#22", "es": "{801E:025C}Sí. No obstante, por el momento no puedo sacar conclusiones firmes.{8001}{8002}He tomado la precaución de revisar el biomonitor de sus Demonicas.{8001}{8002}No detecté anomalías. No hay rastro de parásitos mentales.{8001}{8002}Ahora bien, {8065:0003+15}, {8066:025B+14}.{8001}{8002}No pudieron obtener la Rosetta en esta excursión. Sin embargo...{8001}{8002}Todavía hay múltiples lecturas débiles de Rosetta en el sector.{8001}{8002}Deben reanudar la investigación.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#23", "es": "{801E:025B}...¡Espere!{8001}{8002}¿Vamos a tener que luchar contra un demonio que ni siquiera entendemos?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#24", "es": "{801E:025C}Sí. Debido a la naturaleza de la misión, el combate es inevitable.{8001}{8002}Obtener la Rosetta debe ser nuestra máxima prioridad.{8001}{8002}Si llegan a infectarse con el parásito, contamos con {8067:0549+14}. No hay de qué preocuparse.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#25", "es": "{801E:025B}¿No hay de qué preocuparse...?{8001}{8002}Bueno... supongo que es imposible escapar de aquí sin la Rosetta, ¿sí?{8001}{8002}{8065:0003+15}. Parece que no tenemos más remedio que rastrear las otras lecturas de Rosetta en el mapa automático.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#26", "es": "{801E:0000}{8003:0002}{8098} Delante de ti hay una especie de colmena gigante.{8001}{8002}{8003:0002}{8098} La Demonica muestra una débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#27", "es": "{801E:025B}Ojalá esta vez podamos conseguir la Rosetta.{8001}{8002}¿Crees que el demonio del parásito de Delphinus esté aquí también...?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#28", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció el demonio misterioso!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#29", "es": "{801E:025B}¡Aquí está!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#30", "es": "{801E:02E8}BIENVENIDOS...{8001}{8002}{8065:0002+15} DE LA RED SPRITE, QUE PERDIÓ AL COMANDANTE GORE.{8001}{8002}Y ZELENIN, LA TENIENTE DE LA ELVE QUE HUYÓ DE MITRA...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#31", "es": "{801E:025B}¿Qué...? ¡Yo...!{8001}{8002}¿¡Nos han estado vigilando todo este tiempo!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#32", "es": "{801E:02E8}SÍ, ZELENIN.{8001}{8002}ESTOY DENTRO...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#33", "es": "{801E:025B}¡......!{8001}{8002}¡Así que tú SÍ eres el parásito de Delphinus!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#34", "es": "{801E:02E8}HE VISTO LAS MENTES DE LOS HUMANOS.{8001}{8002}¡EL ESPÍRITU HUMANO ES ALGO HORRENDO! ¡DISTA MUCHO DE SU FORMA MÁS HERMOSA!{8001}{8002}¡POR ESO LOS CUIDÉ!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#35", "es": "{801E:025B}¡Mirón!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#36", "es": "{801E:0000}{8003:0002}{8098} ¡{8066:025B+14} disparó {8067:0549+14}!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#37", "es": "{801E:0000}{8003:0002}{8098} Pero no tuvo ningún efecto...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#38", "es": "{801E:025B}No... ¿¡No funciona!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#39", "es": "{801E:02E8}¡ESO NO PUEDE AFECTARME!{8001}{8002}AHORA... ¡LOS RETORCERÉ HASTA DARLES UNA FORMA HERMOSA!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#40", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio misterioso atacó!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#41", "es": "{801E:02E8}ME MARCHARÉ... POR AHORA...{8001}{8002}VOLVEREMOS... A VERNOS...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#42", "es": "{801E:0000}{8003:0002}{8098} El demonio y la colmena gigante desaparecieron.{8001}{8002}{8003:0002}{8098} La Demonica ya no muestra la débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#43", "es": "{801E:025C}Aquí {8066:025C+14}.{8001}{8002}Veo que tampoco esta vez pudieron obtener la Rosetta.{8001}{8002}Sin embargo, todavía hay otras lecturas activas de Rosetta. Continúen la investigación.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#44", "es": "{801E:025B}¡{8066:025C+14}! ¿Me recibe?{8001}{8002}¡La débil lectura de Rosetta SÍ era el parásito de Delphinus!{8001}{8002}¡Pero {8067:0549+14} no funcionó! ¿¡Qué está pasando!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#45", "es": "{801E:025C}{8067:0549+14} actúa directamente sobre receptores del cerebro humano.{8001}{8002}No está diseñada para matar a un parásito que flota en libertad.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#46", "es": "{801E:025B}¿O sea...?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#47", "es": "{801E:025C}Si encuentran al parásito mental y entran en combate con él...{8001}{8002}Deberán enfrentarlo con armas distintas de {8067:0549+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#48", "es": "{801E:025B}...Se refiere al programa para invocar demonios.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#49", "es": "{801E:025C}Sí. Habrá situaciones en las que sea la mejor solución.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#50", "es": "{801E:025B}No quiero usar... eso...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#51", "es": "{801E:025C}Continúen la investigación.{8001}{8002}Todavía hay otras lecturas de Rosetta.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#53", "es": "{801E:0000}{8003:0002}{8098} Delante de ti hay una especie de colmena gigante.{8001}{8002}{8003:0002}{8098} La Demonica muestra una débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#54", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció el demonio misterioso!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#55", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio misterioso atacó!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#56", "es": "{801E:02E8}TU FUERZA ES... HERMOSA...{8001}{8002}ENTRETENME... ASÍ...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#57", "es": "{801E:0000}{8003:0002}{8098} El demonio y la colmena gigante desaparecieron.{8001}{8002}{8003:0002}{8098} La Demonica ya no muestra la débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#58", "es": "{801E:025C}Aquí {8066:025C+14}.{8001}{8002}Veo que tampoco esta vez pudieron obtener la Rosetta.{8001}{8002}Sin embargo, todavía hay otras lecturas activas de Rosetta. Continúen la investigación.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#59", "es": "{801E:0000}{8003:0002}{8098} Delante de ti hay una especie de colmena gigante.{8001}{8002}{8003:0002}{8098} La Demonica muestra una débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#60", "es": "{801E:025B}...Sé que estás ahí, ¿¡verdad!? ¡Muéstrate!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#61", "es": "{801E:02BF}ZELENIN...{8001}{8002}¿SABES CÓMO TE VEÍAN QUIENES TE RODEABAN?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#62", "es": "{801E:025B}¿Qué...?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#63", "es": "{801E:02BF}PENSAMIENTOS LUJURIOSOS... PREJUICIOS...{8001}{8002}TODOS TENÍAN NEGROS DESEOS ARDIENDO EN LO MÁS HONDO...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#64", "es": "{801E:025B}¿¡Q-Qué estás diciendo...!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#65", "es": "{801E:02BF}LA TRIPULACIÓN DE LA ELVE TE MIRABA CON OJOS LUJURIOSOS...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#66", "es": "{801E:025B}¡Basta...!{8001}{8002}¿¡Qué quieres!?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#67", "es": "{801E:02BF}...JMJMJM.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#68", "es": "{801E:025C}{8065:0003+15}, {8066:025B+14}.{8001}{8002}Todo contacto innecesario con ese demonio es peligroso. Elimínenlo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#69", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció el demonio misterioso!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#70", "es": "{801E:02E8}¡NO APARTES LA VISTA DE LA REALIDAD...!{8001}{8002}MIRA FIJAMENTE EN LO HONDO DE LA VERDAD...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#71", "es": "{801E:025B}¡Ahhh!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#72", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio atacó a {8066:025B+14}!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#73", "es": "{801F:0028}¡Mi señora {8066:025B+14}! ¡Cuidado!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#74", "es": "{801E:0000}{8003:0002}{8098} ¡Un ángel salió de la Demonica de {8066:025B+14} y se plantó frente al demonio!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#75", "es": "{801E:02E8}TCH... ¡NO TE METAS EN MI CAMINO...!{8001}IBA TAN BIEN... QUÉ MUJER TAN TERCA...{8001}{8002}¡AH! ¿PERO Y EL HOMBRE?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#76", "es": "{801E:02E8}ME MARCHARÉ... POR AHORA...{8001}{8002}VOLVEREMOS... A VERNOS...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#77", "es": "{801E:0000}{8003:0002}{8098} El demonio y la colmena gigante desaparecieron.{8001}{8002}{8003:0002}{8098} La Demonica ya no muestra la débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#78", "es": "{801E:025C}Aquí {8066:025C+14}.{8001}{8002}Veo que tampoco esta vez pudieron obtener la Rosetta.{8001}{8002}Sin embargo, todavía hay otras lecturas activas de Rosetta. Continúen la investigación.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#79", "es": "{801E:025B}Lo siento, {8065:0003+15}.{8001}No debería hacer caso de las palabras de un demonio.{8001}{8002}Esta misión está resultando bastante difícil...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#80", "es": "{801E:0000}{8003:0002}{8098} Delante de ti hay una especie de colmena gigante.{8001}{8002}{8003:0002}{8098} La Demonica muestra una débil lectura de Rosetta...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#81", "es": "{801E:025C}{8065:0003+15}, {8066:025B+14}.{8001}{8002}Repito: todo contacto innecesario con el demonio que hay ahí es peligroso.{8001}{8002}{8066:025A+14} y los demás tripulantes sirven de recordatorio. Derrótenlo de inmediato.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#82", "es": "{801E:025B}Tiene razón, {8066:025C+14}. Perdón por haberlo preocupado.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#83", "es": "{801E:025B}¡......!{8001}{8002}¡El demonio está aquí!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#84", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció el demonio misterioso!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#85", "es": "{801E:02E8}ZELENIN...{8001}{8002}ZELENIN...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#93", "es": "{801E:0000}{8003:0002}{8098} El demonio y la colmena gigante desaparecieron.{8001}{8002}{8003:0002}{8098} La Demonica ya no muestra la débil lectura de Rosetta...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/3#100", "es": "{801E:02C1}Advertencia. Demonio poderoso detectado...{8004:003C}{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/3#129", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nada.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/3#131", "es": "{801E:0000}{8003:0002}{8098} ¡Apareció un demonio!{8001}{8002}"}
@@ -6,3 +90,4 @@
 {"key": "Event/EventMessageDungeonGimmic04/3#133", "es": "{801E:0000}{8003:0002}{8098} Recibiste una llamada por radio.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/3#134", "es": "{801E:0000}{8003:0002}{8098} La llamada terminó.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic04/3#137", "es": "{801E:02C1}La Forma obtenida ha sido identificada como una Forma rara.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic04/3#161", "es": "{801E:0000}{8003:0002}{8098} Disparaste la pistola MK.{8001}{8002}"}
