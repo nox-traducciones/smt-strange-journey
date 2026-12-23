@@ -19,14 +19,14 @@ Todavía no hay una versión para descargar.
 | Objetos y equipo | 3.169 | 3.169 | 100,0 % |
 | Criaturas | 793 | 793 | 100,0 % |
 | Lugares | 69 | 69 | 100,0 % |
-| Historia | 7.672 | 4.176 | 54,4 % |
+| Historia | 7.672 | 4.441 | 57,9 % |
 | Secundarias | 431 | 139 | 32,3 % |
 
 **Propio de este juego**
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Negociaciones | 3.576 | 120 | 3,4 % |
+| Negociaciones | 3.576 | 121 | 3,4 % |
 <!-- /loc:progress -->
 
 ## Documentación
