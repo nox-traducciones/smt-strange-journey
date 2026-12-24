@@ -1,1 +1,103 @@
+{"key": "Enemy/Talk/TalkSystem#0", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} llamó al demonio...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#1", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} llamó a {8068}{8006+14}...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#2", "es": "{801E:0000}{8003:0002}{8098} Nunca habías oído a un demonio usar esta forma de hablar.{8001}El demonio parece tener interés en ti.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#3", "es": "{801E:0000}{8003:0002}{8098} El demonio parece entusiasmado. Se diría que sus alineamientos están en {8003:0003}perfecta armonía{8003:0002}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#4", "es": "{801E:0000}{8003:0002}{8098} El demonio parece reacio...{8001}Sus alineamientos {8003:0003}no son del todo compatibles{8003:0002}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#5", "es": "{801E:0000}{8003:0002}{8098} El demonio se muestra reacio... Parece que sus alineamientos son {8003:0003}totalmente incompatibles{8003:0002}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#6", "es": "{801E:0000}{8003:0002}{8098} La actitud del demonio parece normal. {8003:0003}Al parecer, no le importa{8003:0002} el alineamiento de cada uno.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#7", "es": "{801E:0000}{8003:0002}{8098} El humor del demonio parece haber mejorado.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#8", "es": "{801E:0000}{8003:0002}{8098} El humor del demonio parece haber mejorado mucho.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#9", "es": "{801E:0000}{8003:0002}{8098} Parece que el demonio respetó la opinión de {8065:0003+15}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#10", "es": "{801E:0000}{8003:0002}{8098} Parece que al demonio no le gustó la opinión de {8065:0003+15}...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#11", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} y el demonio se llevan bien.{8001}{8005}Intentar negociar{8001}{8005}Guardar silencio{8001}"}
+{"key": "Enemy/Talk/TalkSystem#12", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} le propuso al demonio negociar...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#13", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} observó el comportamiento del demonio, mirándolo con intención.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#14", "es": "{801E:0000}{8003:0002}{8098} ¿Qué vas a pedir?{8001}{8005}Sé mi demonio.{8001}{8005}Quiero un objeto.{8001}{8005}Quiero macca.{8001}{8005}No quiero nada.{8001}"}
+{"key": "Enemy/Talk/TalkSystem#15", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} perdió {8003:0003}{8067}{8006+14}{8003:0002} x{8003:0003}1{8003:0002}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#16", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} perdió {8003:0003}{806C:0001+6} macca{8003:0002}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#17", "es": "{801E:0000}{8003:0002}{8098} El demonio mira a {8065:0003+15} con ojo de tasador...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#18", "es": "{801E:0000}{8003:0002}{8098} {8003:0003}{8068}{8006+14}{8003:0002} se convirtió en tu demonio.{8001}{8004:003C}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#19", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio se metió a la fuerza en tu grupo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#20", "es": "{801E:0000}{8003:0002}{8098} El ambiente es un poco incómodo...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#21", "es": "{801E:0000}{8003:0002}{8098} El demonio se enojó...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#22", "es": "{801E:0000}{8003:0002}{8098} El demonio se fue con cara de asco.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#23", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio atacó de repente!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#24", "es": "{801E:0000}{8003:0002}{8098} ¡{8068}{8006+14} atacó de repente!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#25", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} obtuvo {8003:0003}{806C:0001+6} macca{8003:0002}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#26", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} recuperó la salud.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#27", "es": "{801E:0000}{8003:0002}{8098} El grupo de {8065:0003+15} recuperó la salud.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#28", "es": "{801E:0000}{8003:0002}{8098} El demonio huyó rápidamente...{8001}{8002}"}
 {"key": "Enemy/Talk/TalkSystem#29", "es": "{801E:0000}{8003:0002}{8098} El demonio se fue...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#30", "es": "{801E:0000}{8003:0002}{8098} ¡Se encontró una Forma hasta ahora desconocida!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#31", "es": "{801E:0000}{8003:0002}{8098} De pronto, el demonio empezó a hablarle a {8065:0003+15} con formalidad.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#32", "es": "{801E:0000}{8003:0002}{8098} El demonio trata ansiosamente de decirte algo con la mirada...{8001}{8005}Pedirle que sea tu demonio{8001}{8005}Ignorarlo{8001}"}
+{"key": "Enemy/Talk/TalkSystem#33", "es": "{801E:0000}{8003:0002}{8098} ¡De pronto, el demonio bajó la guardia y se puso a hablar con {8065:0003+15}!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#34", "es": "{801E:0000}{8003:0002}{8098} El demonio quiere a toda costa que le perdonen la vida...{8001}{8005}Dejarlo ir{8001}{8005}No dejarlo ir{8001}"}
+{"key": "Enemy/Talk/TalkSystem#35", "es": "{801E:0000}{8003:0002}{8098} ¡No puedes mantener la conversación en esta situación!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#36", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio está demasiado enojado para hablar contigo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#37", "es": "{801E:0000}{8003:0002}{8098} Parece que no es posible comunicarse con este demonio...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#38", "es": "{801E:0000}{8003:0002}{8098} ¡Advertencia! Este demonio es desconocido.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#39", "es": "{801E:0000}{8003:0002}{8098} Te está gruñendo, pero no entiendes lo que quiere decir...{8001}{8005}Gruñir al azar{8001}{8005}Guardar silencio{8001}"}
+{"key": "Enemy/Talk/TalkSystem#40", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} soltó gruñidos y gritos confusos al azar.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#41", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} guardó silencio...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#42", "es": "{801E:0000}{8003:0002}{8098} Está gimiendo frente a ti, pero no entiendes lo que quiere decir...{8001}{8005}Gemir al azar{8001}{8005}Guardar silencio{8001}"}
+{"key": "Enemy/Talk/TalkSystem#43", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} soltó gemidos y gritos confusos al azar.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#44", "es": "{801E:0000}{8003:0002}{8098} {8065:0003+15} guardó silencio...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#45", "es": "{801E:0000}{8003:0002}{8098} ¡La luna llena tiene al demonio demasiado excitado para hablar contigo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#46", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio resucitó al demonio muerto!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#47", "es": "{801E:0000}{8003:0002}{8098} Parece que este demonio no va a conversar contigo...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#48", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio empezó a hablarte con entusiasmo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#49", "es": "{801E:0000}{8003:0002}{8098} Parece que el demonio mira a tu grupo con nostalgia.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#50", "es": "{801E:0000}{8003:0002}{8098} Parece que el demonio renunció a pelear contigo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#51", "es": "{801E:0000}{8003:0002}{8098} El demonio recuperó el buen humor.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#52", "es": "{801E:0000}{8003:0002}{8098} Como era de esperarse, la segunda vez no funcionó...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#53", "es": "{801E:0000}{8003:0002}{8098} Parece que el demonio lo está reconsiderando.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#54", "es": "{801E:0000}{8003:0002}{8098} El demonio te ofreció algo con cara de satisfacción...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#55", "es": "{801E:0000}{8003:0002}{8098} El demonio te ofreció algo con cara de satisfacción...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#56", "es": "{801E:0000}{8003:0002}{8098} El demonio te ofreció algo con una sonrisa diabólica...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#57", "es": "{801E:0000}{8003:0002}{8098} El demonio te ofreció algo con una sonrisa diabólica...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#58", "es": "{801E:0000}{8003:0002}{8098} El demonio extendió la mano con una sonrisa diabólica...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#59", "es": "{801E:0000}{8003:0002}{8098} El demonio te ofreció algo de forma amistosa...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#60", "es": "{801E:0000}{8003:0002}{8098} El demonio te ofreció algo de forma amistosa...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#61", "es": "{801E:0000}{8003:0002}{8098} El demonio levantó la mano en un gesto amistoso...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#62", "es": "{801E:0000}{8003:0002}{8098} Aquí terminan los mensajes del sistema{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#63", "es": "{801E:0000}{8003:0002}{8098} Parte inicial{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#64", "es": "{801E:0000}{8003:0002}{8098} Parte de comunicación{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#65", "es": "{801E:0000}{8003:0002}{8098} Parte de saludo{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#66", "es": "{801E:0000}{8003:0002}{8098} Parte de charla{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#67", "es": "{801E:0000}{8003:0002}{8098} Parte de negociación{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#68", "es": "{801E:0000}{8003:0002}{8098} Parte de resultado{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#69", "es": "{801E:0000}{8003:0002}{8098} Parte especial{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#70", "es": "{801E:0000}{8003:0002}{8098} Parte de módulo{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#71", "es": "{801E:0000}{8003:0002}{8098} Inicio de la configuración predeterminada.{8001}Si quieres usar la configuración de depuración, habla ahora o calla para siempre.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#72", "es": "{801E:0000}{8003:0002}{8098} Punto de control 1{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#73", "es": "{801E:0000}{8003:0002}{8098} Punto de control 2{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#74", "es": "{801E:0000}{8003:0002}{8098} Punto de control 3{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#75", "es": "{801E:0000}{8003:0002}{8098} Punto de control 4{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#76", "es": "{801E:0000}{8003:0002}{8098} Punto de control 5{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#96", "es": "{801F}{8006}Siempre quise hablar con un humano.{8001}{8002}Así que... ¡hablemos!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#97", "es": "{801E:0000}{8003:0003}Una función del programa para invocar demonios permite al usuario conversar con demonios.{8001}{8002}{8003:0003}Esta amable Pixie te enseñará los pormenores de cómo contactar demonios en combate.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#98", "es": "{801F}{8006}¡Lo importante al hablar con un demonio es adularlo!{8001}{8002}Los demonios son tus enemigos, pero, si están de buen humor, harán cosas buenas por ti.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#99", "es": "{801E:0000}{8003:0003}El principio fundamental para contactar demonios es ponerlos de buen humor.{8001}{8002}{8003:0003}Si logras caerles bien, recibirás alguna recompensa.{8001}{8002}{8003:0003}Sin embargo, si fallas y los haces enojar, pagarás el precio.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#100", "es": "{801F}{8006}Entonces, este... ¿qué hacemos primero, eh?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#101", "es": "{801F}{8006}Bueno, ¡saluda como tú quieras!{8001}{8005}Encantado de conocerte.{8001}{8005}Hola.{8001}{8005}......{8001}"}
+{"key": "Enemy/Talk/TalkSystem#102", "es": "{801F}{8006}¡Sííí! ¡Así se hace!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#103", "es": "{801F}{8006}Eso quizá haya sido un poquito demasiado confianzudo... Bueno, en fin.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#104", "es": "{801F}{8006}¡Ay, vamos! ¡Tienes que decir ALGO, o no podremos seguir hablando!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#105", "es": "{801E:0000}{8003:0003}Cuando un demonio te haga una pregunta, da una respuesta que creas que le agradará.{8001}{8002}{8003:0003}Si lo logras, el demonio estará de buen humor y podrás continuar la conversación.{8001}{8002}{8003:0003}Si fallas, el humor del demonio se agriará y la conversación terminará.{8001}{8002}{8003:0003}Sin embargo, los demonios también pueden perdonar. En esos casos, podrás seguir como si lo hubieras logrado.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#106", "es": "{801F}{8006}¿Eh...? ¿Quieres saber cómo levantarle el ánimo a un demonio cuando está de mal humor?{8001}{8002}Mmm, no sé muy bien... Aunque puede que haya alguna forma.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#107", "es": "{801E:0000}{8003:0003}En circunstancias normales, no hay manera de recuperarse de un fracaso en una conversación.{8001}{8002}{8003:0003}Sin embargo, como dice la Pixie, puede que haya algo que hacer... ¡Descúbrelo por tu cuenta!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#108", "es": "{801F}{8006}Ahora viene lo bueno... Sí, ¡es hora de negociar!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#109", "es": "{801E:0000}{8003:0003}A medida que converses, el demonio se volverá más amistoso y se relajará. Entonces podrás empezar a negociar.{8001}{8002}{8003:0003}Puedes elegir entre negociar activamente o guardar silencio y ver cómo reacciona el demonio.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#110", "es": "{801F}{8006}Bueno, ¡adelante, suéltalo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#111", "es": "{801E:0000}{8003:0003}Cuando eliges negociar, puedes plantear tu propia petición...{8001}{8002}{8003:0003}Pero, si el demonio considera que pides demasiado, puede que se enoje.{8001}{8002}{8003:0003}Puedes evitarlo por completo si eliges guardar silencio...{8001}{8002}{8003:0003}Pero, al hacerlo, tu recompensa será la que elija el demonio, no tú.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#112", "es": "{801F}{8006}Así que ahora tienes que decirme qué quieres. ¡Anda, pide lo que sea!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#113", "es": "{801E:0000}{8003:0003}Hazle tu petición a la Pixie.{8001}{8005}Quiero un objeto.{8001}{8005}Quiero macca.{8001}{8005}No quiero nada.{8001}{8005}Seguir adelante{8001}"}
+{"key": "Enemy/Talk/TalkSystem#114", "es": "{801F}{8006}Haz esta petición cuando quieras que el demonio {8003:0003}te dé un objeto que lleve consigo{8003:0001}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#115", "es": "{801F}{8006}Elige esta cuando solo quieras {8003:0003}unos cuantos macca del demonio{8003:0001}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#116", "es": "{801F}{8006}¿Quééé? ¡Pero entonces el demonio se irá a casa sin darte nada!{8001}{8002}Ah, a menos que... a veces puede que te den un {8003:0003}objeto especial{8003:0001}.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#117", "es": "{801F}{8006}Por último, ¡te enseñaré una petición muy importante!{8001}{8002}Escucha esto... ¡hasta puedes pedirle a un demonio que {8003:0003}se una a ti{8003:0001}!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#118", "es": "{801F}{8006}¡Pruébalo conmigo!{8001}{8005}Sé mi demonio.{8001}{8005}Quiero un objeto.{8001}{8005}Quiero macca.{8001}{8005}No quiero nada.{8001}"}
+{"key": "Enemy/Talk/TalkSystem#151", "es": "{801F}{8006}¡Sííí! ¡Así se hace!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#163", "es": "{801F}{8006}Por último, ¡te enseñaré una petición muy importante!{8001}{8002}Escucha esto... ¡hasta puedes pedirle a un demonio que {8003:0003}se una a ti{8003:0001}!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkSystem#164", "es": "{801F}{8006}¡Pruébalo conmigo!{8001}{8005}Sé mi demonio.{8001}{8005}Quiero un objeto.{8001}{8005}Quiero macca.{8001}{8005}No quiero nada.{8001}"}
