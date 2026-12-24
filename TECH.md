@@ -17,7 +17,7 @@ Lo que el juego necesita para que el texto no se rompa. Cada regla tiene un núm
 ## Espacio
 
 - **T-3** La caja: ningún renglón puede pasar del ancho que permite el juego. (`ancho`, `renglones`)
-  - **Diálogos** (eventos y negociaciones): 3 renglones de unos 195 píxeles por página. Si la traducción es más larga, el sobrante sigue en otra página; no hace falta acortarla. Las opciones no se parten en páginas.
+  - **Diálogos** (eventos y negociaciones): 3 renglones de 220 píxeles por página. El inglés llega a 228, pero roza el borde de la caja y solo pasa de 220 en uno de cada 450 renglones. Si la traducción es más larga, el sobrante sigue en otra página; no hace falta acortarla. Las opciones no se parten en páginas.
   - **Lo demás:** el ancho y los renglones más grandes del inglés en el mismo bloque. Es el límite del inglés, no el de la pantalla, así que el aviso no obliga a recortar: se permiten abreviaturas reconocibles, pero nunca se quitan palabras ni se acorta de forma que se pierda el sentido. Si la forma completa no cabe, va completa y con su aviso, y se revisa en el juego. [IVA]
 - **T-4** Sin uso: los mensajes no tienen un largo máximo en bytes conocido.
 
@@ -39,9 +39,9 @@ Lo que el juego necesita para que el texto no se rompa. Cada regla tiene un núm
 
 - **Mensajes:** en `Data/**/*.mbb`, `Data/Event/EventMessage*.bin`, `Data/Item/*.cmp` y `Data/Event/Common/0[01]_*.cmp`. El formato está descrito en [tools/mtbl.py](tools/mtbl.py).
 - **Letras:** un byte por letra, que es su posición en la fuente más uno. El juego amplía cada byte a 16 bits sin signo, así que las letras altas no se confunden con los códigos `80XX`.
-- **Ancho:** la letra avanza el ancho de la celda menos sus dos márgenes, guardados en el ejecutable ([tools/font.py](tools/font.py)).
+- **Ancho:** la letra avanza el ancho de la celda menos sus dos márgenes, guardados en el ejecutable ([tools/font.py](tools/font.py)), más 1 píxel de separación (medido en pantalla el 2026-12-24, `GAP` en [tools/layout.py](tools/layout.py)).
 - **ROM:** quedan unos 3,6 MB libres al final. Un archivo que crece y no cabe en su lugar se mueve ahí.
-- **Imágenes:** hay texto dibujado en `Data/Tex`; falta revisarlo.
+- **Imágenes:** hay texto dibujado en `Data/Tex`; falta revisarlo. En pantalla se vieron en inglés los botones del título (NEW GAME, CONFIG), el aviso legal, los rótulos de las escenas y el texto del video de introducción.
 
 ### Voz de cada demonio
 

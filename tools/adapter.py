@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from layout import BR, CODE, OPTION, PAGE, limits, reading_form, visible, wrap  # noqa: E402
+from layout import BR, CODE, GAP, OPTION, PAGE, limits, reading_form, visible, wrap  # noqa: E402
 from mtbl import File, paths, to_raw, to_text  # noqa: E402
 
 LOCAL = ROOT.parent / "local" / "smt-strange-journey"
@@ -27,7 +27,8 @@ SOURCE = LOCAL / "source.jsonl"
 SKIP = ("Camp/PswdData", "Item/BtlItemInfo", "Item/itemIllInfo", "StaffRoll/", "Keyboard/Keyboard/1", "Keyboard/Keyboard/2",
         "Keyboard/Keyboard/3")
 DIALOG = ("Event/EventMessage", "Event/Common/00_Message", "Enemy/Talk/", "Battle/Event/", "Enemy/EGrow")
-DIALOG_WIDTH, DIALOG_ROWS = 195, 3       # el renglón más ancho del inglés en los diálogos, y la caja
+DIALOG_WIDTH, DIALOG_ROWS = 220, 3       # la caja de los diálogos (TECH.md, T-3)
+READING_WIDTH = 195                     # el renglón más ancho del inglés sin el píxel entre letras (layout.reading_form)
 # relleno de los desarrolladores, por el texto visible completo (TECH.md, T-6)
 FILLER = re.compile("|".join((
     r"[*]?(dummy|unused|not used|currently unused)[.]?", r"dummy (source|message|\d+)", r"boss dummy \d+",
@@ -93,10 +94,10 @@ def load():
     return out
 
 
-def block_limits(blocks):
+def block_limits(blocks, gap=GAP):
     out = {}
     for name, msgs in blocks.items():
-        out[name] = (DIALOG_WIDTH, DIALOG_ROWS) if is_dialog(name) else limits(msgs.values())
+        out[name] = (DIALOG_WIDTH if gap else READING_WIDTH, DIALOG_ROWS) if is_dialog(name) else limits(msgs.values(), gap)
     return out
 
 
@@ -120,12 +121,13 @@ def speakers():
 def export():
     blocks = load()
     lim = block_limits(blocks)
+    reading = block_limits(blocks, 0)
     find = speakers()
     rows = 0
     with open(SOURCE, "w", encoding="utf-8") as out:
         for name, msgs in blocks.items():
             for i, text in msgs.items():
-                row = {"key": "%s#%d" % (name, i), "en": reading_form(text, lim[name][0])}
+                row = {"key": "%s#%d" % (name, i), "en": reading_form(text, reading[name][0])}
                 who = find(name, text)
                 if who:
                     row["speaker"] = who
@@ -196,8 +198,8 @@ def build(rom, target, use_pseudo):
     from nds import Rom, rebuild
     blocks = load()
     if use_pseudo:
-        lim = block_limits(blocks)
-        texts = {"%s#%d" % (n, i): pseudo(n, reading_form(t, lim[n][0]))
+        reading = block_limits(blocks, 0)
+        texts = {"%s#%d" % (n, i): pseudo(n, reading_form(t, reading[n][0]))
                  for n, msgs in blocks.items() for i, t in msgs.items()}
     else:
         texts = translations()

@@ -4,12 +4,47 @@
   "platform_long": "Nintendo DS",
   "game_version": "USA (NTR-BMTE-USA)",
   "translated_from": "Inglés",
-  "untranslated": [],
+  "untranslated": [
+    "Créditos",
+    "Teclado",
+    "Video de introducción",
+    "Imágenes con texto"
+  ],
   "owner": "Atlus",
   "tagline": "Un RPG por turnos en primera persona: una expedición a la Antártida, demonios con los que negociar y fusiones para hacerlos más fuertes.",
-  "requirements": [],
-  "install": [],
+  "requirements": [
+    "Copia propia de Strange Journey para Nintendo DS, versión USA (`NTR-BMTE-USA`). No sirve la de 3DS (*Redux*).",
+    "Archivo `.nds` completo y sin modificar."
+  ],
+  "install": [
+    {
+      "system": "Windows",
+      "steps": [
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/smt-strange-journey/releases/latest).",
+        "Abre **Instalar Strange Journey en español.exe**, arrastra tu `.nds` a la ventana y pulsa **Enter**.",
+        "Abre `Shin Megami Tensei - Strange Journey (Español).nds` en tu emulador."
+      ],
+      "notes": [
+        "Tu `.nds` original no se modifica.",
+        "Si Windows muestra un aviso de seguridad, elige **Más información** > **Ejecutar de todas formas** (el instalador no está firmado)."
+      ]
+    },
+    {
+      "system": "Linux o macOS",
+      "steps": [
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/smt-strange-journey/releases/latest).",
+        "Coloca tu `.nds` en la misma carpeta y ejecuta:"
+      ],
+      "code": "xdelta3 -d -s \"Strange Journey.nds\" smt-strange-journey-esp-*.xdelta \"Strange Journey (Español).nds\""
+    }
+  ],
   "uninstall": [],
-  "downloads": [],
+  "downloads": [
+    {
+      "asset": "smt-strange-journey-esp-*.zip",
+      "label": "Descargar",
+      "primary": true
+    }
+  ],
   "igdb": 15467
 }

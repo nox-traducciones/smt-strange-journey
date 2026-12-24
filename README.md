@@ -7,7 +7,31 @@ Traducción fan al español neutro de *Shin Megami Tensei: Strange Journey*, bas
 ## Instalar
 
 <!-- loc:install -->
-Todavía no hay una versión para descargar.
+**Requisitos:**
+
+- Copia propia de Strange Journey para Nintendo DS, versión USA (`NTR-BMTE-USA`). No sirve la de 3DS (*Redux*).
+- Archivo `.nds` completo y sin modificar.
+
+**Windows:**
+
+1. Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/smt-strange-journey/releases/latest).
+2. Abre **Instalar Strange Journey en español.exe**, arrastra tu `.nds` a la ventana y pulsa **Enter**.
+3. Abre `Shin Megami Tensei - Strange Journey (Español).nds` en tu emulador.
+
+- Tu `.nds` original no se modifica.
+- Si Windows muestra un aviso de seguridad, elige **Más información** > **Ejecutar de todas formas** (el instalador no está firmado).
+
+<details>
+<summary>Linux o macOS</summary>
+
+1. Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/smt-strange-journey/releases/latest).
+2. Coloca tu `.nds` en la misma carpeta y ejecuta:
+
+```sh
+xdelta3 -d -s "Strange Journey.nds" smt-strange-journey-esp-*.xdelta "Strange Journey (Español).nds"
+```
+
+</details>
 <!-- /loc:install -->
 
 ## Avance
