@@ -457,3 +457,20 @@ Los cinco acertijos se repiten en `Event/Mission/MissionLog#112` a `#116` (todav
 - [ ] `Event/EventMessageDungeonGimmic05/9#88` (revisor): «qué se supone que estoy buscando». Alternativa: «qué se supone que debo buscar».
 - [ ] `Event/EventMessageDungeonGimmic05/2#28`, `#90`, `#97`, `9#52`, `#53`, `#96`, `#120` (corrector y revisor): matices de naturalidad o de puntuación; sin hallazgo.
 - [ ] `Event/EventMessageDungeonGimmic05/9#105` (editor, E-2): revisor y corrector proponían soluciones distintas; quedó «¡No eras parte de nada más grande!». Alternativa: «¡No te hiciste más grande!».
+
+### Lote historia-020 (2026-12-23)
+
+- [ ] `Event/EventMessageDungeonGimmic06/2#16` (delicadas, muletilla en italiano, E-23): «Buoooooono! I found you, human!» → «¡Buoooooono! ¡Te encontré, humano!». Es la misma forma de `Event/EventMessageControlRoom/2#152` y `Event/EventMessageDungeonGimmic03/0#1`, con las mismas vocales alargadas que el inglés: si se cambia, se cambia en todas. Alternativa: «¡Bueeeeeeno! ¡Te encontré, humano!», que pierde el italiano y se lee como una palabra cualquiera.
+- [ ] `Event/EventMessageDungeonGimmic06/7#24` (delicadas, muletilla en italiano, E-23): «Buoooono revenge! Face me...» → «¡Buoooono! ¡Venganza! Enfréntate a mí...». La voz sale sin nombre y se la reconoce por la muletilla, así que va delante y sin cambios, como en `2#16`. «¡Venganza buoooono!», la forma del borrador, no concordaba y sonaba a error. Se pierde que en inglés la muletilla califica a *revenge*. Alternativa: «¡Buoooona venganza! Enfréntate a mí...», que lo conserva y concuerda, pero cambia la muletilla por única vez en el juego.
+- [ ] `Event/EventMessageDungeonGimmic06/2#63` (delicadas, referencia, E-23): «Mister, will you die for me?» → «Señor, ¿quieres morir por mí?», con las tres pausas en los mismos lugares («morir / por / mí»). Es la frase característica del personaje en la saga; «morir por mí» recoge el nombre de su habilidad, «¡Muere por mí!» (`Skill/SkillStrData/0#57`), y «¿quieres...?» es como un niño pide un favor, que es lo que acaba de anunciar. «¿Te morirías por mí?», la forma del borrador, se entiende como estar loco por alguien. Alternativa: «Señor, ¿te puedes morir por mí?», más infantil, pero más lejos del nombre de la habilidad.
+- [ ] `Event/EventMessageDungeonGimmic06/0#10`, `1#16` (traductor, E-61): los nombres de misión deben coincidir con `Event/Mission/MissionStrData`.
+- [ ] `Event/EventMessageDungeonGimmic05/9#201`, `#202`, `#213`, `#214` (traductor): los pisos quedan como en inglés, «{número}F» y «B{número}F»; no hay regla. Alternativa: «piso {número}» y «sótano {número}».
+- [ ] `Event/EventMessageDungeonGimmic07/0#1` a `#5` (traductor, T-6): parecen menús de desarrollo; se tradujeron igual. Alternativa: tratarlos como relleno.
+- [ ] `Event/EventMessageDungeonGimmic06` y `07` (traductor, E-30): voces sin ficha; se usó *tú*. *Mister* → «señor» y *my good man* → «mi buen hombre». Confirmar.
+- [ ] `Event/EventMessageDungeonGimmic06/1#5` (traductor): «the Earth yearning for itself» → «la Tierra, que anhela ser ella misma»; el inglés es ambiguo.
+- [ ] `Event/EventMessageDungeonGimmic05/9#188` (traductor, E-65): el inglés dice *set food on* por *set foot on*; se tradujo por el sentido.
+- [ ] `Event/EventMessageDungeonGimmic06/7#16` (revisor, E-53): «¿Te crees un santo?» no recoge el «!?» del original. Alternativa: con los dos signos.
+- [ ] `Event/EventMessageDungeonGimmic06/2#66` (revisor, E-42): «Esa» ante un nombre insertado; verlo en el juego.
+- [ ] `Event/EventMessageDungeonGimmic06/6#11` (revisor, E-13): «Ni modo» puede sonar regional; ya se usa en otras dos líneas.
+- [ ] `Event/EventMessageDungeonGimmic06/1#5` (corrector, E-59): «la tierra» y «la Tierra» en el mismo texto; depende de si habla del suelo o del planeta.
+- [ ] `Event/EventMessageDungeonGimmic06/1#4` (corrector): el nombre del final puede leerse como si se le hablara a ese personaje.

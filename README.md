@@ -19,7 +19,7 @@ Todavía no hay una versión para descargar.
 | Objetos y equipo | 3.169 | 3.169 | 100,0 % |
 | Criaturas | 793 | 793 | 100,0 % |
 | Lugares | 69 | 69 | 100,0 % |
-| Historia | 7.672 | 5.915 | 77,1 % |
+| Historia | 7.672 | 6.176 | 80,5 % |
 | Secundarias | 431 | 139 | 32,3 % |
 
 **Propio de este juego**
