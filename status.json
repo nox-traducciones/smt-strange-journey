@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-24",
- "status": "translation",
+ "status": "beta",
  "stage": "Prueba técnica",
  "version": null,
  "lines": 16456,
- "done": 15485,
+ "done": 16456,
  "sections": [
   {
    "name": "Interfaz",
@@ -45,7 +45,7 @@
   {
    "name": "Negociaciones",
    "lines": 3576,
-   "done": 2605,
+   "done": 3576,
    "common": false
   }
  ],
@@ -89,8 +89,8 @@
   {
    "n": 6,
    "name": "Traducción",
-   "state": "in_progress",
-   "note": "94,1 %"
+   "state": "done",
+   "note": "100,0 %"
   },
   {
    "n": 7,
