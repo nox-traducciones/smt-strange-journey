@@ -1,3 +1,244 @@
+{"key": "Enemy/Talk/TalkToneGirl#0", "es": "{801F}{8006}Ay, no, un humano me está hablando... ¿Q-Qué hago...?{8001}{8002}Mmm... Supongo que no pasa nada por decir unas palabras... ¿verdad?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#1", "es": "{801F}{8006}Vaya... qué raro, pero siento que tú y yo nos vamos a llevar muy bien.{8001}{8002}¡Está bien, charlemos!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#2", "es": "{801F}{8006}No sé por qué, pero... siento que tú y yo no nos vamos a llevar muy bien...{8001}{8002}Pero si solo quieres charlar, está bien.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#3", "es": "{801F}{8006}Mmm, me da la impresión de que no me voy a llevar nada bien contigo...{8001}{8002}Pero supongo que no pasa nada por charlar un poco.{8001}{8002}"}
 {"key": "Enemy/Talk/TalkToneGirl#4", "es": "{801F}{8006}¿Quieres hablar conmigo? Está bien.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#6", "es": "{801F}{8006}Oye, ¿qué haces aquí?{8001}{8005}Ando de aventura.{8001}{8005}Estoy investigando.{8001}{8005}Me perdí.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#7", "es": "{801F}{8006}Guau... ¡Eso suena divertido!{8001}{8002}Un poco infantil, quizá, pero no le veo nada de malo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#8", "es": "{801F}{8006}Un poco infantil de tu parte...{8001}{8002}¿No te da vergüenza ser un adulto y no hacer un trabajo de verdad?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#9", "es": "{801F}{8006}Ah, ¿así que estás trabajando? De verdad admiro eso... ¡Buena suerte!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#10", "es": "{801F}{8006}Entonces... ¿tratas de resolver los misterios de este mundo?{8001}{8002}No pierdas el tiempo. Ningún humano podría lograr tanto.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#11", "es": "{801F}{8006}Qué humano tan perdido... pareces un niño.{8001}{8002}Está bien, solo por esta vez, ¡voy a hacer una excepción e ir contigo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#12", "es": "{801F}{8006}Claro que te perdiste. Es imposible que un simple humano sepa orientarse por aquí.{8001}{8002}Deberías apurarte y volver a casa antes de que un demonio te mate.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#14", "es": "{801F}{8006}Por cierto... ¿quién eres?{8001}{8005}Un investigador.{8001}{8005}Un soldado.{8001}{8005}Un explorador.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#15", "es": "{801F}{8006}Entonces viniste por trabajo, a investigar este mundo...{8001}{8002}No creo que vaya a ser fácil, ¡pero buena suerte!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#16", "es": "{801F}{8006}Dices eso, pero eres bastante musculoso...{8001}{8002}¿De verdad eres investigador?{8001}Ya me estás dando mala espina...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#18", "es": "{801F}{8006}Si eres soldado, tu deber es pelear, ¿no?{8001}{8002}Viniste a vencernos a los demonios con esa arma que traes, ¿eh...?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#19", "es": "{801F}{8006}Así que eso significa que viajas por el mundo buscando tesoros, ¿no?{8001}{8002}Suena a un trabajo genial...{8001}¡Si todo sale bien, vas a ser multimillonario!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#20", "es": "{801F}{8006}...Parece imprudente explorar un mundo como este, lleno de demonios.{8001}{8002}Deberías volver a casa antes de que te maten.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#22", "es": "{801F}{8006}Oye, ¿y por qué querías hablar?{8001}{8005}Porque eres adorable.{8001}{8005}Quiero que seas mi demonio.{8001}{8005}Necesitaba un objeto.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#23", "es": "{801F}{8006}¿Eh? ¿En serio? ¿De verdad soy tan adorable?{8001}{8002}¡Jijiji! ¡Tienes buen ojo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#24", "es": "{801F}{8006}...Ya sé lo que tramas.{8001}A eso se le llama \"ligar\", ¿no?{8001}{8002}Como adulto dejas bastante que desear si tratas de ligar con una niña como yo...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#25", "es": "{801F}{8006}Mmm... Ir contigo suena un poco divertido.{8001}{8002}¡Está bien, voy a hacer una excepción y a ser tu demonio!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#26", "es": "{801F}{8006}Ay, no... Un humano adulto tratando de llevarse a una niña...{8001}{8002}Ya he oído de esto. A los tipos como tú les dicen \"pervertidos\".{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#27", "es": "{801F}{8006}Bueno... estás pasando por muchas cosas, supongo. Lo voy a pensar cuando charlemos un poco más.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#28", "es": "{801F}{8006}...Mi mamá me enseñó a no salir con hombres que quieren algo de mí.{8001}{8002}Nos vemos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#29", "es": "{801F}{8006}Oye... ¿Por qué estás tan lejos?{8001}{8002}No me digas que me tienes miedo... No es eso, ¿o sí?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#30", "es": "{801F}{8006}¡Anda, ven acá!{8001}{8005}Acercarse{8001}{8005}Mantener distancia{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#31", "es": "{801F}{8006}Sí, eso es. No te preocupes, no le hago daño ni a una mosca.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#32", "es": "{801F}{8006}Ay, no, eso no está bien... ¿Creíste que un demonio no te haría daño?{8001}{8002}¡Esto es lo que se ganan los humanos ingenuos como tú!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#33", "es": "{801F}{8006}Vaya... Así que no caíste en la trampa... Qué listo eres.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#34", "es": "{801F}{8006}Entonces... ¿me tienes miedo? ¿No te parezco ni un poquito adorable?{8001}{8002}¡Grrr! ¡Humano estúpido!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#37", "es": "{801F}{8006}Esto fue hace tiempo, pero ya he visto ropa humana en tu mundo.{8001}{8002}Y no se parecía en nada a la que llevas puesta.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#38", "es": "{801F}{8006}¿Qué clase de ropa es esa?{8001}{8005}Es equipo de combate.{8001}{8005}Un pijama.{8001}{8005}Es la última moda.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#39", "es": "{801F}{8006}Ah, claro... tienes que protegerte de los demonios.{8001}{8002}Pero parece difícil ser humano si tienes que usar algo así para protegerte...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#40", "es": "{801F}{8006}Así que hasta cuando hablas conmigo estás listo para pelear...{8001}{8002}Solo porque soy un demonio joven, no confías en mí...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#41", "es": "{801F}{8006}¿Y entonces tiene, o sea, un módulo genial para ayudarte a dormir?{8001}{8002}Vaya... Así que los humanos también usan tecnología para eso.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#42", "es": "{801F}{8006}Qué mentira tan grande... ¡Es imposible que algo tan incómodo para dormir sea un pijama!{8001}{8002}Ah, pero... si te pongo a dormir para siempre, esa ropa sí va a ser tu pijama, ¿no?{8001}{8002}¡Ajajajaja! ¡Te voy a masacrar para que descanses en pedazos!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#43", "es": "{801F}{8006}Vaya, así que esa es la moda en el mundo humano hoy en día...{8001}{8002}...Como que me gusta. Sería aburrido que todo fuera lindo, al fin y al cabo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#44", "es": "{801F}{8006}Vaya, así que esa es la moda en el mundo humano hoy en día...{8001}{8002}...No es muy linda.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#45", "es": "{801F}{8006}Oye, ¿sabes?, no soy una niña humana. Soy un demonio.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#46", "es": "{801F}{8006}...¿No les tienes miedo a los demonios?{8001}{8005}Sí, tengo miedo.{8001}{8005}La verdad, no.{8001}{8005}Qué va. Eres una niña.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#48", "es": "{801F}{8006}Hmph, gallina. Quizá mejor ni me hubieras hablado.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#49", "es": "{801F}{8006}Ya me parecía. Los chicos deberían ser al menos así de valientes.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#50", "es": "{801F}{8006}¿Eso quiere decir que... no parezco un demonio para nada?{8001}{8002}¡Grrr! ¡No te burles de mí!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#51", "es": "{801F}{8006}¡Ajajaja, tienes razón!{8001}{8002}Mi mamá siempre me dice que las niñas deben ser delicadas.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#52", "es": "{801F}{8006}Eh... ¿te burlas de mí porque soy niña?{8001}{8002}¡Grrr! ¡Te voy a enseñar a no burlarte de los demonios!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#53", "es": "{801F}{8006}...Pero, por otro lado, mi mamá también me dijo que todos los humanos son mentirosos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#54", "es": "{801F}{8006}¿Tú también eres mentiroso?{8001}{8005}Eso no es cierto.{8001}{8005}Odio las mentiras.{8001}{8005}Es absolutamente falso.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#55", "es": "{801F}{8006}Mmm... Bueno, está bien. Pareces sincero, así que voy a confiar en ti.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#56", "es": "{801F}{8006}¿Eeeeh? ¿En serio...?{8001}{8002}Con esa máscara rara suena a que estás mintiendo...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#57", "es": "{801F}{8006}Ya veo... Si las odias, claro que no mentirías.{8001}{8002}¡Está bien, voy a confiar en ti!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#58", "es": "{801F}{8006}Pero eres un adulto, ¿no?{8001}{8002}He oído que los adultos pueden hacer cosas horribles mientras se ríen de ellas...{8001}{8002}Así que parece que, aunque odies mentir, eso no te impediría hacerlo...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#60", "es": "{801F}{8006}Nada es absoluto en este mundo.{8001}Eso sí que lo sé.{8001}{8002}...Al final sí eres un mentiroso.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#61", "es": "{801F}{8006}...Oye, ¿no hay una palabra para cuando un chico trata de llamar la atención de una chica?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#62", "es": "{801F}{8006}Mmm... ¿Cómo se llamaba?{8001}{8005}Ligar con ella.{8001}{8005}Reclutarla.{8001}{8005}Aproximarse a ella.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#64", "es": "{801F}{8006}¡Sí, eso es!{8001}¡Ligar!{8001}{8002}...Espera, ¿entonces un hombre adulto trata de ligar con una niña?{8001}{8002}Puaj... Humano degenerado... ¡No te me acerques!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#65", "es": "{801F}{8006}Reclutar, ¿eh...? ¡Eso suena como muy de adultos!{8001}{8002}Aunque creo que en realidad no era eso... ¡pero bueno!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#66", "es": "{801F}{8006}Ya he oído de eso antes...{8001}{8002}¡Dices que me quieres reclutar como estrella pop, pero yo sé lo que de verdad tramas!{8001}{8002}¡Vete al infierno, imbécil!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#67", "es": "{801F}{8006}Mmm... No sé muy bien, pero me suena a que es eso.{8001}{8002}¡Bueno, como sea! ¡Te la voy a dejar pasar y a decir que era eso!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#69", "es": "{801F}{8006}Oye, he oído que el medio ambiente en tu mundo está muy mal ahora.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#70", "es": "{801F}{8006}¿Qué hacen los humanos al respecto...?{8001}{8005}No se puede hacer nada.{8001}{8005}Al final se arreglará.{8001}{8005}Todavía lo estamos pensando.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#71", "es": "{801F}{8006}Mmm, en eso tienes razón.{8001}Supongo que de verdad no hay nada que los humanos puedan hacer.{8001}{8002}Quizá sea mejor buscar algo con qué reemplazarlo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#72", "es": "{801F}{8006}Pero... fueron los humanos quienes destruyeron el medio ambiente, ¿no?{8001}{8002}¿Y ahora dices que no se puede hacer nada...? Qué irresponsable e inmaduro.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#73", "es": "{801F}{8006}Mmm... ¡Sí, a lo mejor!{8001}{8002}O sea, la naturaleza es muy poderosa, ¿no?{8001}{8002}Seguro que puede cuidarse sola sin necesidad de que los humanos hagan algo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#74", "es": "{801F}{8006}¿Así que lo van a dejar como está? Qué egoístas son los humanos...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#75", "es": "{801F}{8006}Vaya... Creía que a los humanos ni siquiera les importaba...{8001}{8002}Pero, oyéndote hablar, ¡quizá hasta los humanos puedan hacer algo, después de todo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#76", "es": "{801F}{8006}Ugh... es igual que esas \"consultas\" que los humanos hacen todo el tiempo.{8001}{8002}Ya sabes... Dicen que lo están pensando, pero nunca se les ocurre nada.{8001}{8002}Seguro que tú eres igual.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#77", "es": "{801F}{8006}Oye, he oído que el mundo humano ahora no es nada seguro.{8001}{8002}El mundo demoníaco era peligroso antes, pero el mundo humano suena todavía peor ahora.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#78", "es": "{801F}{8006}¿Cómo pasó eso?{8001}{8005}Nos volvimos egoístas.{8001}{8005}Nos confiamos demasiado.{8001}{8005}Nos volvimos distantes.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#79", "es": "{801F}{8006}Ajá, lo sabía... Tenía el presentimiento de que esa era la razón.{8001}{8002}Es de esperarse que pase eso cuando la gente solo piensa en sí misma.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#80", "es": "{801F}{8006}No sé... Creo que los demonios son tan egoístas como los humanos...{8001}{8002}Mmm... ¿estás diciendo lo primero que se te ocurre?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#81", "es": "{801F}{8006}Ah... He oído algo así, un poco.{8001}{8002}Dicen que cuando estás rodeado de cosas, las partes importantes de tu corazón se corrompen.{8001}{8002}Ya entiendo. Así que los humanos se volvieron muy materialistas y se corrompieron, ¿no?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#82", "es": "{801F}{8006}¿Eso es malo? Aunque tengan todo lo que quieren, ¿no pueden proteger sus hogares igual?{8001}{8002}La verdad, no sé muy bien...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#83", "es": "{801F}{8006}Ya veo. La gente distante no puede aceptar las cosas como son.{8001}{8002}Por eso pelean con cualquiera que piense distinto...{8001}Es una forma de vivir peligrosa.{8001}{8002}Vaya... Creo que los humanos antes eran más comprensivos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#84", "es": "{801F}{8006}¿Eso qué tiene que ver con mi pregunta?{8001}{8002}Lo único que hace falta es poner reglas y normas claras.{8001}{8002}¿Me estás tomando en serio...? No estás diciendo cualquier cosa porque todavía no soy grande, ¿o sí?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#85", "es": "{801F}{8006}¿Sabes?... Los humanos pelean entre sí por todo el mundo desde tiempos antiguos.{8001}{8002}Seguro que todavía hoy hacen lo que les da la gana sin cooperar entre ellos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#86", "es": "{801F}{8006}¿Cómo se arregla algo así?{8001}{8005}Que alguien mande.{8001}{8005}Dejarlo así.{8001}{8005}Hablándolo mucho.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#87", "es": "{801F}{8006}Eso pensé. O sea, no se puede dejar que la gente pelee y ya.{8001}{8002}¡A humanos estúpidos como esos hay que tenerlos bien controlados!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#88", "es": "{801F}{8006}Pero, por otro lado... parece que pelear es parte de la naturaleza humana.{8001}{8002}¿Entonces no sería inútil tratar de controlarlos...?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#89", "es": "{801F}{8006}Tienes razón... Quizá peleen, pero cada bando tiene su punto de vista, ¿no?{8001}{8002}¿Sabes?, eso de que nadie cree que es el malo.{8001}{8002}Si así son las cosas, no sirve de nada tratar de detenerlos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#90", "es": "{801F}{8006}¿Están peleando así y los vas a dejar y ya? Ugh... No lo puedo creer.{8001}{8002}Seguro que por gente como tú el mundo humano está hecho un desastre.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#91", "es": "{801F}{8006}Sí, los humanos podrían llegar a entenderse si tan solo lo hablaran.{8001}{8002}Deberían reunirse todos para discutir una solución.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#92", "es": "{801F}{8006}Y si hablar no funciona... ¿entonces qué?{8001}{8002}No me digas que van a seguir discutiendo hasta que todos se pongan de acuerdo.{8001}{8002}Eso no va a funcionar...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#93", "es": "{801F}{8006}Mmm. ¿Sabes?, es raro que puedas hablar con un demonio como yo...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#94", "es": "{801F}{8006}Dime, ¿cómo lo haces?{8001}{8005}En realidad es telepatía.{8001}{8005}Un diccionario inglés-demonés.{8001}{8005}Uso un programa especial.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#95", "es": "{801F}{8006}Guau, así que los humanos también son telépatas. ¡Eres increíble!{8001}{8002}¿Eh? Espera, ¿yo tengo telepatía...?{8001}...Ay, bueno, como sea.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#96", "es": "{801F}{8006}...Qué mentiroso eres.{8001}{8002}Algunos demonios tienen telepatía, claro, pero nunca he oído de un humano que la tenga.{8001}{8002}Además, ni siquiera yo tengo telepatía.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#97", "es": "{801F}{8006}¿Entonces siempre cargas un diccionario?{8001}{8002}Guau, eso sí que tiene mérito.{8001}Debes de ser muy estudioso.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#98", "es": "{801F}{8006}...Vamos, eso no existe. ¿Qué van a saber los humanos sobre los demonios?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#101", "es": "{801F}{8006}Los humanos llevan mucho tiempo investigando a los demonios, ¿no?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#102", "es": "{801F}{8006}¿Cómo nos ven a los demonios?{8001}{8005}Puro terror.{8001}{8005}Pura ternura.{8001}{8005}Pura intriga.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#103", "es": "{801F}{8006}Así es. Los demonios damos muuucho miedo.{8001}{8002}Somos mucho más avanzados que los humanos, después de todo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#104", "es": "{801F}{8006}Nrgh... Aunque fuera cierto, me haces enojar si me lo dices así en la cara...{8001}{8002}No sé los demás, ¡pero yo soy adorable!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#105", "es": "{801F}{8006}¿Eh...? ¿D-De verdad...? Sí sabes que soy un demonio, ¿no...?{8001}{8002}Mmm... Gracias...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#106", "es": "{801F}{8006}...Solo tratas de halagarme. Seguro que en realidad crees que doy miedo.{8001}{8002}¡Hmph!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#107", "es": "{801F}{8006}¡Ajajaja! Sí, es cierto que hay muchas clases distintas de demonios...{8001}{8002}Supongo que eso nos hace mucho más interesantes que los humanos, que son todos iguales.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#108", "es": "{801F}{8006}¡Oye! Solo te estás burlando de los demonios, ¿verdad?{8001}{8002}Humano estúpido... ¡Te voy a enseñar cuánto miedo podemos dar los demonios!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#109", "es": "{801F}{8006}Oye... ¿cuál es tu opinión personal sobre los demonios...?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#110", "es": "{801F}{8006}O sea, ¿qué buscas con nosotros?{8001}{8005}Quiero estar con ustedes.{8001}{8005}Quiero que me ayuden.{8001}{8005}Quiero ser como ustedes.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#112", "es": "{801F}{8006}...Eso no me lo creo.{8001}{8002}O sea, en tu mundo los humanos han hecho que se extingan muchas especies, ¿no?{8001}{8002}Eso mismo me dice que los humanos no pueden convivir con otros seres vivos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#113", "es": "{801F}{8006}...Supongo que no me molestaría hacerlo si me caes bien.{8001}{8002}Pero cambio de idea muy fácil, ¡así que suerte con ganarte mi simpatía!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#114", "es": "{801F}{8006}Bueno, de eso seguro que ni hablar. O sea, los demonios son poderosísimos.{8001}{8002}Aunque les prestáramos nuestro poder a unos humanos tontos y patéticos, no lo usarían para nada bueno.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#115", "es": "{801F}{8006}Uuuh, muy sabio de tu parte.{8001}{8002}Después de todo, los demonios son muy superiores a los humanos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#116", "es": "{801F}{8006}...Eso es un poco patético.{8001}Quieres imitar a los demonios, ¿eh?{8001}{8002}Oí que a eso le dicen \"mono ve, mono hace\".{8001}Qué raro, ¿eh...? Eres un humano, pero te portas como un mono.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#117", "es": "{801F}{8006}Este mundo es un lugar muy distinto del tuyo, ¿no?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#118", "es": "{801F}{8006}¿Qué te parece este mundo?{8001}{8005}Es hermoso.{8001}{8005}Es horrible.{8001}{8005}Es... triste.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#120", "es": "{801F}{8006}¿Queeeé? ¡Qué descaro tienes...!{8001}{8002}Supongo que los humanos no tienen remedio, si eso es lo mejor que se les ocurre.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#122", "es": "{801F}{8006}Pero... a mí no me parece que tengas tanto miedo...{8001}{8002}Solo dijiste lo primero que se te ocurrió, ¿verdad?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#124", "es": "{801F}{8006}Pero... a mí no me parece que estés tan triste...{8001}{8002}Solo dijiste lo primero que se te ocurrió, ¿verdad?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#125", "es": "{801F}{8006}Por cierto, piensas volver al mundo humano en algún momento, ¿no?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#126", "es": "{801F}{8006}¿Te gusta estar allá?{8001}{8005}Es un lugar genial.{8001}{8005}La verdad, no vale nada.{8001}{8005}Es lo que hay, supongo.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#127", "es": "{801F}{8006}Mmm, eso pensaba... La verdad, me interesa un poco.{8001}{8002}Ay... Ojalá pudiera ir a divertirme allá, aunque fuera un ratito...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#128", "es": "{801F}{8006}Pero ese lugar genial se construyó arrasando la naturaleza, ¿verdad?{8001}{8002}No sé si eso lo haga un \"lugar genial\", exactamente...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#129", "es": "{801F}{8006}Vaya. Entonces me sorprende que te esfuerces tanto por volver allá...{8001}{8002}¿Es porque es tu trabajo? Si es por eso, ¡yo también te voy a apoyar!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#130", "es": "{801F}{8006}Ayyy... Creía que habría montones de cosas divertidas que hacer...{8001}{8002}Qué decepción.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#132", "es": "{801F}{8006}¿Así que no sientes nada por el mundo en el que vives...?{8001}{8002}Qué humano tan triste... Ya ni te queda corazón, ¿verdad?{8001}{8002}Ni siquiera una razón para vivir...{8001}Voy a... acabar contigo, por tu propio bien.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#133", "es": "{801F}{8006}Desde el punto de vista humano, los demonios somos criaturas que vinieron de otro mundo, ¿no?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#134", "es": "{801F}{8006}¿Qué somos para los humanos?{8001}{8005}Enemigos.{8001}{8005}Visitantes.{8001}{8005}Amigos.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#135", "es": "{801F}{8006}Pero, ¿sabes?, quizá no seamos enemigos por mucho más tiempo.{8001}{8002}O sea, míranos, charlando así. A lo mejor pronto nos hacemos amigos...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#137", "es": "{801F}{8006}¿Eh? ¿Visitantes? ¿Aunque vinimos de repente de otro mundo?{8001}{8002}Así de abiertos de mente son los humanos, ¿eh? Bueno... eso sí me hace pensar un poco mejor de ellos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#138", "es": "{801F}{8006}Es imposible que los demonios seamos visitantes... No te estás burlando de los demonios, ¿o sí?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#139", "es": "{801F}{8006}Mmm... Hacer amistad con ustedes, los humanos, no suena tan mala idea.{8001}{8002}Sí, creo que podría funcionar muy bien si fuéramos amigos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#140", "es": "{801F}{8006}Guau, qué incómodo... O sea, los humanos no tienen remedio.{8001}{8002}¿Por qué querría yo que fuéramos amigos?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#141", "es": "{801F}{8006}Dudo que un viejo como tú lo sepa, pero no pierdo nada con preguntar...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#142", "es": "{801F}{8006}¿Qué hacen las chicas humanas para divertirse?{8001}{8005}Cantan karaoke.{8001}{8005}Comen cosas dulces.{8001}{8005}Juegan videojuegos.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#143", "es": "{801F}{8006}¡Ah, yo sé qué es eso! ¡Es cuando todos cantan una canción!{8001}{8002}Suena divertido. Quizá debería probarlo si algún día termino en el mundo humano...{8001}{8002}Ay... pero no me sé ninguna canción humana.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#144", "es": "{801F}{8006}Ah, he oído del karaoke. Es donde se cantan canciones, ¿verdad?{8001}{8002}Pero ¿no es... vergonzoso?{8001}{8002}No tengo tan poca vergüenza como para cantar canciones que ni me salen bien.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#145", "es": "{801F}{8006}Uuuh, a mí también me encantan los dulces.{8001}Los postres que comen los humanos se ven deliciosos.{8001}{8002}Los postres de los demonios no son nada lindos...{8001}{8002}Casi siempre traen Limos encima.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#146", "es": "{801F}{8006}¡Oye! ¡Estoy tratando de seguir una dieta!{8001}{8002}¿Por qué tenías que sacar el tema de los dulces?{8001}{8002}¡Humano estúpido!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#147", "es": "{801F}{8006}Vaya... ¿Qué clase de juegos jugarán...?{8001}{8002}¿Hay, o sea, juegos donde puedas acercarte mucho a chicos guapos?{8001}{8002}Un juego donde puedas coquetear con demonios geniales... Sí, eso suena un poco divertido...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#148", "es": "{801F}{8006}¿Los juegos no son más populares entre los chicos humanos? No me mientas...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#149", "es": "{801F}{8006}Oye... entre una niña como yo y una mujer mayor...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#150", "es": "{801F}{8006}¿Con cuál te quedarías?{8001}{8005}La niña.{8001}{8005}La mujer mayor.{8001}{8005}¿Para qué elegir? ¡Las dos!{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#151", "es": "{801F}{8006}¡Ajajaja! ¡Ya me parecía!{8001}{8002}Las mujeres mayores son todas unas calculadoras que esconden sus defectos con maquillaje...{8001}{8002}Con eso en mente, ¡no sorprende que prefieras a una niña como yo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#152", "es": "{801F}{8006}Guau... eres un hombre adulto y te gustan las niñas pequeñas...{8001}{8002}¿Eso es lo que te pasa por la cabeza cuando hablas conmigo...?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#153", "es": "{801F}{8006}Eso pensé. Eres un hombre adulto, después de todo.{8001}{8002}Si te gustaran las niñas pequeñas, eso estaría... mal.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#154", "es": "{801F}{8006}¡Hmph! Pues ¡PERDÓN por ser una niña que no es nada sexy ni sensual!{8001}{8002}¡Ojalá te engañen para que le compres regalos a una vieja bruja que te deje en cuanto se canse de ti!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#156", "es": "{801F}{8006}¡Oye! ¡Eso es lo que los humanos llaman andar con dos a la vez!{8001}{8002}¡Los que hacen eso acaban en relaciones horribles y dolorosas por los celos que provocan!{8001}{8002}¡Te voy a dar una probada de ese dolor!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#157", "es": "{801F}{8006}Oye, siempre estás peleando contra otros demonios, ¿eh?{8001}{8002}Y eres solo un humano... Me sorprende que todavía no estés muerto.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#158", "es": "{801F}{8006}¿Y cuál es tu secreto?{8001}{8005}Solo dependo de mí.{8001}{8005}Odio a muerte a los demonios.{8001}{8005}Colaboro con otros demonios.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#160", "es": "{801F}{8006}Ugh, ¿qué es esa actitud?{8001}¿Crees que es genial o algo así?{8001}{8002}Lo único que significa es que no tienes amigos... no tienes a nadie.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#162", "es": "{801F}{8006}Vaya... Entonces eso significa que también me odias a mí. A mí también me quieres matar...{8001}{8002}¡Hmph! ¡Primero te mato yo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#163", "es": "{801F}{8006}Tienes razón. La cooperación es la clave cuando te enfrentas a enemigos poderosos.{8001}{8002}Aunque, guau... Vaya humano eres, si puedes cooperar con demonios.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#165", "es": "{801F}{8006}Ay, cuántas cosas llevas puestas.{8001}Se ven muy pesadas.{8001}{8002}¿No te cuesta moverte con todo eso?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#166", "es": "{801F}{8006}¡Anda, veamos quién es más rápido!{8001}{8005}Adelante.{8001}{8005}Mejor no.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#167", "es": "{801F}{8006}Guau... ¡Eres mucho más rápido que yo! ¡Fue increíble!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#168", "es": "{801F}{8006}¿Ves? Eres muy lento.{8001}{8002}¿Seguro que todo ese equipo no te pesa demasiado? Vas a hacer que te maten...{8001}{8002}Bueno, ten cuidado. ¡Adiosito!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#169", "es": "{801F}{8006}Ahh, así que ya lo sabes. Eres tan humano... tan sin remedio.{8001}{8002}Mira, voy a ir contigo.{8001}{8002}Así vas a estar a salvo, ¿no?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#170", "es": "{801F}{8006}Ugh... ¿a qué viene ese sarcasmo...?{8001}{8002}¡Es como si dijeras que eres rapidísimo, pero que soy muy niñita para que me lo demuestres!{8001}{8002}¡Humano estúpido! ¡Qué rabia me das! ¡Muérete ya!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#173", "es": "{801F}{8006}¡Ah, oye! Esa máscara rara que traes...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#174", "es": "{801F}{8006}¿Te deja ver cosas?{8001}{8005}Veo objetos ocultos.{8001}{8005}Veo datos de demonios.{8001}{8005}Sí, el fantasma detrás de ti.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#175", "es": "{801F}{8006}Entonces... ¿los objetos te aparecen así nada más cuando vas caminando?{8001}{8002}Vaya... ¡Eso suena genial! ¡Los inventos humanos son increíbles!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#176", "es": "{801F}{8006}¿Esas no son cosas que alguien escondió...?{8001}{8002}Lo que quiere decir que, si te las estás llevando...{8001}{8002}Guau. Eres un simple ladrón...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#177", "es": "{801F}{8006}Eso significa que también puedes ver mis datos, ¿eh?{8001}{8002}Jejeje... Seguro que mi ternura se sale de la escala...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#178", "es": "{801F}{8006}¿Datos de demonios...? ¿Eso significa que también puedes ver mis... medidas?{8001}{8002}Ay, no... Qué viejo más cochino...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#180", "es": "{801F}{8006}...¿Y? Hay fantasmas por todo este lugar.{8001}{8002}Como ese que está detrás de ti.{8001}{8002}{801E:0000}{8003:0002}{8098} ¡{8065:0003+15} miró de inmediato a sus espaldas!{8001}{8002}{8003:0002}{8098} Pero no vio nada...{8001}{8002}{801F}{8006}...¿De verdad caíste en eso?{8001}Qué bobo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#197", "es": "{801F}{8006}Pero yo sé la verdad.{8001}Los humanos charlan con los demonios porque quieren algo.{8001}{8002}Bueno, ¡está bien! ¡Te voy a dar algo!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#198", "es": "{801F}{8006}¿Me quieres pedir algo?{8001}Bueno... supongo que está bien.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#199", "es": "{801F}{8006}¿Queeeé? ¿Por qué crees que quiero oír lo que vas a pedir?{8001}{8002}Eres un adulto... ten un poco de sentido común.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#200", "es": "{801F}{8006}¿Quieres algo...?{8001}Tienes cara de eso...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#201", "es": "{801F}{8006}Mmm, bueno, ¡está bien!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#202", "es": "{801F}{8006}Mmm, bueno, ¡está bien!{8001}¿Qué es lo que quieres?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#203", "es": "{801F}{8006}¿Eh? ¿Eso es todo lo que quieres?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#204", "es": "{801F}{8006}¿Eh...? Eso no va a ser fácil...{8001}¡Dame algo a cambio!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#205", "es": "{801F}{8006}Ah... bueno, tratándose de ti, supongo que un poco no hará daño...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#206", "es": "{801F}{8006}Mmm... ¿cuánto debería pedir?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#207", "es": "{801F}{8006}Si voy a ir contigo, me tienes que dar mucho.{8001}{8002}"}
 {"key": "Enemy/Talk/TalkToneGirl#208", "es": "{801F}{8006}¿Me das {8003:0003}{806C:0001+6} macca{8003:0001}?{8001}{8005}Conceder{8001}{8005}Rechazar{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#209", "es": "{801F}{8006}¿Me das {8003:0003}{8067}{8006+14}{8003:0001}?{8001}{8005}Conceder{8001}{8005}Rechazar{8001}"}
 {"key": "Enemy/Talk/TalkToneGirl#210", "es": "{801F}{8006}¿Me das {8003:0003}{806C:0001+6} macca{8003:0001}?{8001}{8005}Conceder{8001}{8005}Rechazar{8001}{8005}Ni de broma.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#211", "es": "{801F}{8006}¿Me das {8003:0003}{8067}{8006+14}{8003:0001}?{8001}{8005}Conceder{8001}{8005}Rechazar{8001}{8005}Ni de broma.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#212", "es": "{801F}{8006}¿Me das un sorbo de tu vida?{8001}{8005}Conceder{8001}{8005}Rechazar{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#213", "es": "{801F}{8006}¿Me das un sorbo de tu energía?{8001}{8005}Conceder{8001}{8005}Rechazar{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#214", "es": "{801F}{8006}¡Gracias!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#215", "es": "{801F}{8006}Ah... ¿ni siquiera tratándose de mí, eh...?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#216", "es": "{801F}{8006}¡Gracias! Espera... no lo tienes...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#217", "es": "{801F}{8006}¡Gracias! Espera... no te alcanza...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#218", "es": "{801F}{8006}¡Gracias! Espera... estás a punto de desplomarte...{8001}{8002}Puaj, entonces olvídalo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#219", "es": "{801F}{8006}¡Gracias! Espera... ya no puedes más del cansancio...{8001}{8002}Puaj, entonces olvídalo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#220", "es": "{801F}{8006}Está bien, entonces voy a pedir otra cosa.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#221", "es": "{801F}{8006}Puedo pedir un poquito más... ¿verdad?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#222", "es": "{801F}{8006}Mmm, ¿con eso basta?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#223", "es": "{801F}{8006}Bueno, ahora me toca. Querías que fuera tu demonio, ¿no?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#224", "es": "{801F}{8006}¡Ajajaja! Es broma. ¿Te sorprendiste?{8001}{8002}Bueno, ahora va en serio.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#225", "es": "{801F}{8006}¡Está bien! Contigo, ¡seguro que esto va a ser divertido!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#226", "es": "{801F}{8006}¿Eh? ¿De verdad no quieres nada...? Siempre había oído que los humanos eran codiciosos...{8001}{8002}Bueno, está bien... ¡Entonces me voy a casa! ¡Adiosito!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#227", "es": "{801F}{8006}¿Eh? ¿De verdad no quieres nada...? Siempre había oído que los humanos eran codiciosos...{8001}{8002}¡Ah, ya entiendo! Sí quieres algo, pero te haces el interesante, ¿eh?{8001}{8002}¡Está bien, entonces te doy esto!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#228", "es": "{801F}{8006}¡Soy {8069}{8006+10} {8068}{8006+14}!{8001}¡Mucho gusto!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#229", "es": "{801F}{8006}¿Eh...? ¿Tu hueste está llena o qué?{8001}{8002}Bueno, ¡acuérdate de guardar un espacio libre la próxima vez, por si nos volvemos a ver!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#230", "es": "{801F}{8006}¿Eh...? ¿Eres... más débil que yo?{8001}No creo que pueda ser tu demonio.{8001}{8002}Bueno. ¡Vuelve a pedírmelo cuando tengas más fuerza!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#231", "es": "{801F}{8006}Vaya. Creía que me iba a poder llevar bien contigo...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#232", "es": "{801F}{8006}*suspiro* Ya me parecía que no nos íbamos a llevar muy bien...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#233", "es": "{801F}{8006}Sí... Es imposible que tú y yo nos llevemos bien.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#234", "es": "{801F}{8006}No sé... No creo que lo nuestro esté funcionando.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#235", "es": "{801F}{8006}¡Ya basta! No voy a seguir hablando contigo. Mejor volvamos a tratar de matarnos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#236", "es": "{801F}{8006}...Ya está, ya no tengo ganas de seguir con esto. Nos vemos.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#237", "es": "{801F}{8006}Grrr... No sé por qué, pero me dio muchísima rabia... ¡Por mí, vete al infierno!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#238", "es": "{801F}{8006}Aunque... ¿de verdad van a funcionar las cosas si voy contigo...?{8001}{8002}Mmm... ¡perdón! Al final no creo que pueda ser tu demonio.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#239", "es": "{801F}{8006}Aunque... me da la impresión de que lo nuestro no va a funcionar...{8001}{8002}Mmm... ¡perdón! Al final no creo que pueda ser tu demonio.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#240", "es": "{801F}{8006}Toma, esto es para ti. No es veneno, así que no te preocupes.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#241", "es": "{801F}{8006}Toma, esto es para ti. No es veneno, así que no te preocupes.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#242", "es": "{801F}{8006}Te voy a curar. Buena suerte, vayas adonde vayas.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#243", "es": "{801F}{8006}Oye, eh... ¿Te gusta lo que haces?{8001}{8002}Es que... yo no me estoy divirtiendo mucho. Quiero probar otra cosa.{8001}{8002}¿No crees que sería divertido explorar este mundo con todos?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#244", "es": "{801F}{8006}¿Eh? ¿Puedo? ¿D-De verdad...?{8001}{8002}Bueno, sería muy feo de mi parte rechazar una oferta como esta, así que supongo que voy a ir contigo...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#245", "es": "{801F}{8006}¡Grr, está bien! ¡Humano estúpido!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#246", "es": "{801F}{8006}¿Eh? ¿Puedo? ¿D-De verdad...?{8001}{8002}Bueno, sería muy feo de mi parte rechazar una oferta como esta, así que supongo que voy a ir contigo...{8001}{8002}...¡Como si de verdad fuera a decir eso! ¡Caíste redondo, estúpido!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#247", "es": "{801F}{8006}...¿Eh? ¿Te diste cuenta de que estaba mintiendo?{8001}{8002}Ay, no. Qué aburrido...{8001}Me voy a casa.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#248", "es": "{801F}{8006}¡Espera! ¡Espera un segundo!{8001}{8002}¿¡Quién te crees que eres para atacar en grupo a alguien como yo!?{8001}{8002}¡Más te vale dejarme ir!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#249", "es": "{801F}{8006}¿Eh? ¿De verdad me vas a dejar ir? ¡Yupi!{8001}{8002}Ojalá todos los humanos fueran tan buenos como tú... Para darte las gracias, ¡voy a ser tu demonio!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#250", "es": "{801F}{8006}¿Eh? ¿De verdad me vas a dejar ir? ¡Yupi!{8001}{8002}Bueno, ¡entonces adiosito!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#251", "es": "{801F}{8006}¡C-Cerdo!{8001}{8002}¡Parece que al final todos los humanos son un asco!{8001}¡Ojalá los demonios masacren a toda tu raza!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#252", "es": "{801F}{8006}¡Ah, ya entiendo...!{8001}{8002}¡Quieres un objeto! Los humanos siempre quieren algo...{8001}{8002}¡Está bien, te doy esto! Ahora sí me vas a dejar ir, ¿verdad...?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#253", "es": "{801F}{8006}¡Cállate! ¡Nunca más voy a hablar con un humano!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#254", "es": "{801F}{8006}¡Ajajajaja! ¡Luna, lunera, redondera!{8001}¡Qué divertido!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#255", "es": "{801F}{8006}Cuando sale la luna llena, ¡me dan ganas de arreglarme!{8001}{8002}¡Me voy a poner un vestido hermoso y a convertirme en una mujer adulta!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#256", "es": "{801F}{8006}¿Qué vestido me quedaría bien?{8001}{8005}Un vestido blanco.{8001}{8005}Un vestido negro.{8001}"}
+{"key": "Enemy/Talk/TalkToneGirl#257", "es": "{801F}{8006}¡Ajajajaja! ¡Tienes buen gusto!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#258", "es": "{801F}{8006}Qué triste... No tienes nada de sentido de la moda...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#259", "es": "{801F}{8006}Ah, llevas contigo a una amistad mía. Entonces no tiene caso pelear contigo, supongo.{8001}{8002}Cuida bien a mi amistad, ¿sí...?{8001}Si la haces llorar, te mato.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#260", "es": "{801F}{8006}Ah, llevas contigo a una amistad mía. Entonces no tiene caso pelear contigo, supongo.{8001}{8002}Pero algo parece...{8001}{8002}¡OYE! ¡Se murió!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#261", "es": "{801F}{8006}¿No te da vergüenza seguir con vida después de dejar morir a alguien de tan corta edad?{8001}{8002}¡Ahora tu vida no vale nada!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#262", "es": "{801F}{8006}¡Idiota! ¡Tenías que proteger esa vida!{8001}{8002}¡Más te vale tener cuidado de ahora en adelante!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#263", "es": "{801F}{8006}¡Ah, es el humano de antes! Guardaste un espacio libre en tu hueste, ¿verdad?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#264", "es": "{801F}{8006}Ajá... muy bien. Está bien, voy a ir contigo.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#265", "es": "{801F}{8006}...Sigue llena. Está bien, humano estúpido, se acabó.{8001}{8002}Tú sigue mostrándole al mundo lo patético que eres... ¡no puedes conseguir ni a una sola chica!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#266", "es": "{801F}{8006}Yo te conozco... ¡eres el humano que mató a todos mis amigos!{8001}{8002}¡¡Vete al infierno!!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#267", "es": "{801F}{8006}Mmm... no.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#268", "es": "{801F}{8006}Oye, se te da muy bien la charla.{8001}{8002}¿Será porque siempre estás hablando con chicas?{8001}{8002}¡Jaja, es broma!{8001}{8002}Ah, sí... toma, esto es para ti.{8001}Me caíste bien, ¡así que es un regalo de mi parte!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#269", "es": "{801F}{8006}Si sigues hablando con chicas, la gente va a pensar que eres un viejo raro y cochino.{8001}{8002}¡Todo con moderación!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#270", "es": "{801F}{8006}Aunque... no me molesta charlar un poquito más.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#271", "es": "{801F}{8006}¡Ajajajaja! ¡Hay luna llena!{8001}¡LUNA LLENA! ¡Charlemos!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#272", "es": "{801F}{8006}(...El grupo de este humano... Qué raro, pero... parece divertido.){8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#273", "es": "{801F}{8006}¿¡Q-Qué hago!? ¿Ayudarías a alguien como yo...?{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#274", "es": "{801F}{8006}Mmm, bueno, está bien. Sí quiero charlar un poco más...{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#275", "es": "{801F}{8006}Oye... ¿Estás haciendo trampa de algún modo? ¡No voy a caer otra vez!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#276", "es": "{801F}{8006}Mmm... bueno, ¡está bien! ¡Ser tu demonio también parece divertido!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#277", "es": "{801F}{8006}¡Esto es genial! Creo que voy a añadir un poquito extra.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#278", "es": "{801F}{8006}¡Esto es genial! Creo que voy a añadir un poquito extra.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#279", "es": "{801F}{8006}Ah, sí, como voy a ser tu demonio, te doy esto.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#280", "es": "{801F}{8006}Ah, sí, como voy a ser tu demonio, te doy esto.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#281", "es": "{801F}{8006}Ah, sí, como voy a ser tu demonio, te voy a curar.{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#282", "es": "{801F}{8006}¡Ya sé! Quédate con esto. ¡Buena suerte para ti y tus amigos!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#283", "es": "{801F}{8006}¡Ya sé! Quédate con esto. ¡Buena suerte para ti y tus amigos!{8001}{8002}"}
+{"key": "Enemy/Talk/TalkToneGirl#284", "es": "{801F}{8006}¡Ya sé! Te voy a curar. ¡Buena suerte para ti y tus amigos!{8001}{8002}"}
