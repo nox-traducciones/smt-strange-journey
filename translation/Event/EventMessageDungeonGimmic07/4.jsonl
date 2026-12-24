@@ -1,16 +1,22 @@
 {"key": "Event/EventMessageDungeonGimmic07/4#0", "es": "{801E:02C1}La Demonica cambia a modo de búsqueda...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#15", "es": "{801E:0000}{8003:0002}{8098} Se oye una voz desde alguna parte...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#43", "es": "{801E:0000}{8003:0002}{8098} {8066:027B+14} se fue.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/4#94", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#113", "es": "{801E:0000}{8003:0002}{8098} {8066:025A+14} se fue.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#138", "es": "{801E:0000}{8003:0002}{8098} El demonio desapareció.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/4#144", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#175", "es": "{801E:0000}{8003:0002}{8098} Sientes la presencia de alguien...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/4#204", "es": "{801E:0000}{8003:0002}{8098} {8066:0263+14} desapareció en alguna parte...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#208", "es": "{801E:02C1}Advertencia. Demonio poderoso detectado...{8004:003C}{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#213", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nada.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#220", "es": "{801E:0000}{8003:0002}{8098} ¿Volver a la nave?{8001}{8005}Volver{8001}{8005}Seguir investigando{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#221", "es": "{801E:0000}{8003:0002}{8098} Volviste a la nave.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#222", "es": "{801E:0000}{8003:0002}{8098} O perdiste en combate o se produjo un error.{8001}{8002}{8003:0002}{8098} No debías ver este mensaje. Vete ya... ¡vete mientras todavía puedas!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#223", "es": "{801E:02C1}La Forma obtenida ha sido identificada como una Forma rara.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/4#238", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#282", "es": "{801E:0000}{8003:0002}{8098} Se oye una voz desde alguna parte...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/4#287", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/4#322", "es": "{801E:0000}{8003:0002}{8098} Aquí no hay nadie...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#346", "es": "{801E:0000}{8003:0002}{8098} Es el cuerpo de un tripulante muerto.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#347", "es": "{801E:0000}{8003:0002}{8098} Es el cuerpo de un tripulante muerto.{8001}{8002}{8003:0002}{8098} Al registrar el cadáver, encuentras la {8003:0003}caja negra{8003:0002}.{8001}{8002}{8003:0002}{8098} Ingresas la clave, pero aparece un error.{8001}{8002}{8003:0002}{8098} \"Se requiere una clave de nivel 2\".{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/4#348", "es": "{801E:0000}{8003:0002}{8098} Es el cuerpo de un tripulante muerto.{8001}{8002}{8003:0002}{8098} Al registrar el cadáver, encuentras la {8003:0003}caja negra{8003:0002}.{8001}{8002}{8003:0002}{8098} Ingresas la clave para desbloquearla...{8001}{8002}{8003:0002}{8098} Hay algunos {8003:0003}datos{8003:0002} en la memoria de la Demonica.{8001}{8002}"}
