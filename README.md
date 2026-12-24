@@ -26,7 +26,7 @@ Todavía no hay una versión para descargar.
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Negociaciones | 3.576 | 655 | 18,3 % |
+| Negociaciones | 3.576 | 1.669 | 46,7 % |
 <!-- /loc:progress -->
 
 ## Documentación
