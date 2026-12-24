@@ -12,5 +12,48 @@
 {"key": "Event/EventMessageDungeonGimmic07/0#12", "es": "{801E:026C}Esa voz... ¿será...?{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/0#13", "es": "{801E:02FE}{8065:0002+15}. No es demasiado tarde.{8001}{8002}Regresa, antes de que quedes reducido a un peón de ese Dios arrogante...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/0#14", "es": "{801E:02FE}{8065:0002+15}. No es demasiado tarde.{8001}{8002}Regresa. Te lo imploro por tu propio bien...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#15", "es": "{801E:02FE}Tú, cuyo espíritu es un reflejo del mío. Regresa.{8001}{8002}Si comprendes la voluntad de la Tierra...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#16", "es": "{801E:02FE}Ohh... Has llegado lejos...{8001}{8002}Pero no podrás ver nada...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#17", "es": "{801E:02FE}Ohh... Has llegado lejos...{8001}{8002}Esperaba no verte como un peón de Dios...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#18", "es": "{801E:02FE}Ohh... Has llegado lejos...{8001}{8002}No abras esta puerta... Regresarás a un mundo de desesperación.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#19", "es": "{801E:02FE}Ohh... Has llegado lejos...{8001}{8002}Te están engañando. Tienes que darte cuenta.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#20", "es": "{801E:026C}¡No le hagas caso!{8001}{8002}Solo es una ilusión para confundirte, {8065:0003+15}.{8001}{8002}¡Vamos a enfrentar lo que sea que haya detrás de esa puerta!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#21", "es": "{801E:02FE}{8065:0002+15}...{8001}{8002}Por favor, escucha mis palabras...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#22", "es": "{801E:0000}{8003:0002}{8098} Se siente una presencia...{8001}{8002}{8003:0002}{8098} Pero no se ve a nadie.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#23", "es": "{801E:0000}{8003:0002}{8098} Se siente una presencia...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#24", "es": "{8003:0002}{8098} ¿Usar el Buscaenemigos?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#25", "es": "{801E:0000}{8003:0002}{8098} ...El análisis falló.{8001}{8002}{8003:0002}{8098} Parece que el nivel de tu Buscaenemigos es demasiado bajo...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/0#26", "es": "{801E:0000}{8003:0002}{8098} Apareció un demonio.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#27", "es": "{801E:02C9}{8006:0004}Grrrrrr...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#28", "es": "{801E:026C}Ohh... Qué trágico...{8001}{8002}Pensar que acabaste siendo un falso dios...{8001}{8002}¡......!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#29", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio lanzó hacia atrás al tripulante!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#30", "es": "{801E:02C9}{8006:0004}¡ADÓRENME! ¡AL CREADOR DE TODO, SIN PAR ALGUNO!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#31", "es": "{801E:0000}{8003:0002}{8098} ¡El demonio empezó a atacarlo todo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#32", "es": "{801E:0000}{8003:0002}{8098} {8068:0047+14} dejó de moverse...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#33", "es": "{801E:02CA}Qué poder... ha obtenido este hijo del hombre...{8001}{8002}Incluso ha derrotado a una parte de Dios...{8001}{8002}Pero te lo agradezco. Ahora puedo...{8001}{8002}¡Espíritu Santo de nuestro creador!{8001}¡Vuelve a mí!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#34", "es": "{801E:0000}{8003:0002}{8098} El tripulante se convirtió en pura luz y se fundió con el demonio...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#35", "es": "{801E:0000}{8003:0002}...{8004:001E}...{8004:001E}...{8001}{8002}{8003:0002}{8098} Se oye una voz desde tu Demonica...{8001}{8002}{801E:02FE}{8065:0002+15}... Esta es... nuestra última oportunidad.{8001}{8002}Apaga la función de búsqueda de tu Demonica... ¡Por favor!{8001}{8002}Eso volverá inestable a este demonio... Entonces podré sellarlo.{8001}{8002}¡Apaga la función de búsqueda de tu Demonica...!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#36", "es": "{801E:0000}{8003:0002}{8098} ¿Qué vas a hacer?{8001}{8005}Ver la fusión{8001}{8005}Sellarlo{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#37", "es": "{801E:02FD}Yo...{8001}{8002}He recobrado el poder de un creador.{8001}{8002}{8065:0002+15}... Luchaste bien.{8001}{8002}Tus actos me ayudaron a recuperar mi poder.{8001}{8002}No pasará mucho tiempo antes de que vuelva a asumir mi verdadera forma, llena de luz.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#38", "es": "{801E:0000}{8003:0002}{8098} {8068:0047+14} se fue...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#39", "es": "{801E:02FD}Mas es una lástima. El caos te ha mancillado.{8001}{8002}Tu existencia carece de la luz sagrada, y debo destruirte.{8001}{8002}{8065:0002+15}... No me falta compasión.{8001}{8002}Te dejaré ir por esta vez...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#40", "es": "{801E:02FD}{8065:0002+15}... Tienes la capacidad de ser un santo.{8001}{8002}Tu verdadero enemigo... es el espíritu de la propia Tierra.{8001}{8002}Yo te protegeré hasta que hayas abatido a tu adversario.{8001}{8002}Ve, y devuelve a esos herejes malvados bajo tierra.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#41", "es": "{801E:02FD}Llévame contigo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#42", "es": "{801E:02FD}Mas parece que ya tienes a mi doble.{8001}{8002}Entonces no hay motivo para que me preocupe.{8001}{8002}Úsalo para devolver a esos herejes malvados bajo tierra.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#43", "es": "{801E:02FD}{8065:0002+15}...{8001}{8002}Aquellos que han venido a este lugar para recuperar el mundo del hombre.{8001}{8002}¿Piensas cumplir con estos deberes hasta el final?{8001}{8002}Tu verdadero enemigo, aquel al que debes abatir... es el espíritu de la propia Tierra.{8001}{8002}Si logras hacerlo, protegeré a los hijos del hombre como lo he hecho desde hace mucho.{8001}{8002}Mientras las almas de los hombres estén en armonía con el Espíritu Santo...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#44", "es": "{801E:0000}{8003:0002}{8098} Apagaste el Buscaenemigos.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#45", "es": "{801E:02BF}¡¿Qué estás haciendo?!{8001}{8002}¡¿No irás a sellarme a mí también...?!{8001}{8002}Hemos llegado hasta aquí, y ahora me traicionas...{8001}{8002}La humanidad es en verdad una raza maldita...{8001}{8002}¡......!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#46", "es": "{801E:0000}{8003:0002}{8098} Algún poder selló a {8068:0047+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#47", "es": "{801E:02FD}Ahora te has ganado el derecho de alcanzar la gloria del Señor.{8001}{8002}Mas aún albergas dudas en tu corazón...{8001}{8002}Cuando hayas afirmado tu determinación, vuelve a mí.{8001}{8002}Esa será la hora en que dictaré sentencia sobre ti.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#48", "es": "{801E:0000}{8003:0002}{8098} ¿Aliarte con {8068:0047+14}?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#49", "es": "{801E:0000}{8003:0002}{8098} {8068:0047+14} se unió a ti.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#50", "es": "{801E:02FD}El contrato ha quedado sellado.{8001}{8002}Ahora, vamos. Por una nueva creación...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#51", "es": "{801E:0000}{8003:0002}{8098} Tu Demonica muestra un error de memoria llena.{8001}{8002}{8003:0002}{8098} Parece que ya llevas todos los demonios que puedes.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#52", "es": "{801E:02FD}Ya veo. Así que deseas forjar tu propio camino...{8001}{8002}Que así sea.{8001}{8002}Esperaré aquí.{8001}{8002}Si llegaras a desear mi salvación, ven aquí cuando quieras.{8001}{8002}Ahora ve, hijo del hombre. Por el bien de una nueva creación...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#53", "es": "{801E:02FD}Así que has venido...{8001}{8002}Parece que has afirmado tu determinación.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#54", "es": "Aún albergas dudas en tu corazón...{8001}{8002}Cuando hayas afirmado tu determinación, vuelve a mí.{8001}{8002}Esa será la hora en que dictaré sentencia sobre ti.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#55", "es": "{801E:02FE}Oh, no... El sello se ha roto...{8001}{8002}Esto es una catástrofe...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#56", "es": "{801E:02FE}Gracias.{8001}{8002}Gracias a tus esfuerzos pude volver a sellar a ese ente...{8001}{8002}Te daré tu recompensa.{8001}{8002}Por favor, tómala...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#57", "es": "{801E:02FE}¿Se elevará tu espíritu hasta la cúspide, o vigorizarás la tierra con energía?{8001}{8002}Tu decisión influirá en el rumbo de la humanidad.{8001}{8002}Observaré desde aquí... todo será purificado y llegará a su fin...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic07/0#58", "es": "{801E:0000}{8003:0002}{8098} Ya no se oye la voz...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic07/0#59", "es": "{801E:0000}{8003:0002}{8098} Ya no se oye la voz en absoluto...{8001}{8002}"}

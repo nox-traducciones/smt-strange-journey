@@ -1,6 +1,65 @@
 {"key": "Event/EventMessageDungeonGimmic08/3#1", "es": "{801E:02C1}La Forma obtenida ha sido identificada como una Forma rara.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic08/3#2", "es": "{801E:0000}{8003:0002}{8098} O perdiste en combate o se produjo un error.{8001}{8002}{8003:0002}{8098} No debías ver este mensaje. Vete ya... ¡vete mientras todavía puedas!{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic08/3#3", "es": "{801E:0000}{8003:0002}{8098} ¿Quedarte aquí?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#4", "es": "{801E:0000}{8003:0002}{8098} Te fuiste...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#5", "es": "{801E:0000}{8003:0002}{8098} Presiona el botón A después de revisar la pantalla del mapa automático.{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic08/3#6", "es": "{801E:0000}{8003:0002}{8098} Hay un interruptor...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic08/3#7", "es": "{801E:0000}{8003:0002}{8098} ¿Presionar el interruptor?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic08/3#8", "es": "{801E:0000}{8003:0002}{8098} Presionaste el interruptor...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#9", "es": "{801E:0000}{8003:0002}{8098} Junto con las violentas sacudidas, la temperatura empezó a bajar...{8001}{8002}{8003:0002}{8098} Parece que el magma que bloqueaba el paso ha desaparecido.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#10", "es": "{801E:0000}{8003:0002}{8098} El magma empezó a brotar a chorros...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#11", "es": "{801E:02C9}¿Están todos preparados?{8001}{8002}Comencemos el ritual.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#12", "es": "{801E:0000}{8003:0002}{8098} Los ángeles se han reunido en el centro...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#13", "es": "{801E:0000}{8003:0002}{8098} Los ángeles están llevando a cabo una especie de ritual.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#14", "es": "{801E:0000}{8003:0002}{8098} ¿Qué vas a hacer?{8001}{8005}Detener el ritual{8001}{8005}Observar{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#15", "es": "{801E:02C9}¡No interfieras!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#16", "es": "{801E:0000}{8003:0002}{8098} La barrera te impide acercarte...{8001}{8002}{801E:02C9}Pecador que te rebelas contra nuestro Señor, cesa tus vanos esfuerzos.{8001}{8002}El nacimiento del gran ángel está próximo.{8001}{8002}Quédate ahí y contempla con asombro.{8001}{8002}¡Ahora, cantemos! ¡Llenen el aire con palabras de alabanza!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#17", "es": "{801E:02C9}¡Ahora, cantemos! ¡Llenen el aire con palabras de alabanza!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#18", "es": "{801E:02C9}Sanctus, Sanctus, Sanctus Dominus, Deus Sabaoth...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#19", "es": "{801E:02C9}Nuestras vidas por ti, Padre...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#20", "es": "{801E:02C9}Derramaremos nuestra sangre...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#21", "es": "{801E:02C9}Y de nuestras muertes nacerá la luz...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#22", "es": "{801E:02C9}¡Una gran luz que sirve al Señor!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#23", "es": "{801E:0000}{8003:0002}{8098} Los ángeles se volvieron luz y se fundieron en una sola forma...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#24", "es": "{801E:02C9}...Yo...{8001}{8002}Soy el ángel sin nombre, nacido ya preparado para la guerra santa.{8001}{8002}Envuelto en llamas, soy el más excelso de las huestes celestiales, {8003:0003}{8068:0001+14}{8003:0001}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#25", "es": "{801F:0001}{8065:0002+15}...{8001}{8002}He visto tus actos a través de los ojos de muchos ángeles...{8001}{8002}Esperaba que tu espíritu fuera santo, pero al final eres un ejemplo de tu especie maldita.{8001}{8002}¡Recibe el juicio de mis llamas y regresa al polvo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#26", "es": "{801E:0000}{8003:0002}{8098} {8068:0001+14} desapareció.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#27", "es": "{801E:02CA}¿Un hijo del hombre derrotó a un ángel así...?{8001}{8002}Vaya, esto sí que no me lo esperaba.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#28", "es": "{801E:0000}{8003:0002}{8098} {8068:0121+14} apareció.{8001}{8002}{801F:0121}Por fin te alcancé, pero parece que llegué un segundo tarde.{8001}Me arruinaste la diversión.{8001}{8002}Aun así, me sorprende que hayan sacado a {8068:0001+14}.{8001}{8002}Perdón por dejarte todo el trabajo duro, pero...{8001}{8002}Parece que me preocupé por nada. Jajaja... Todo salió bien.{8001}{8002}Y ahora... aquí está tu recompensa.{8001}Está bastante buena, si me permites decirlo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#29", "es": "{801F:0121}Y ahora, como puedes ver, he vuelto a mi forma perfecta.{8001}{8002}Me pica todo el cuerpo... {8004:000F}Eh, de las ganas de pelear, quiero decir.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#30", "es": "{801F:0121}Tú y yo, desatando un infierno... ¿me captas?{8001}{8005}Sí.{8001}{8005}No.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#31", "es": "{801F:0121}¡Qué bueno oírlo! ¡Y así se formó la mayor fuerza de caos y violencia de la historia!{8001}{8002}Cuento contigo para que hagas tu parte.{8001}{8002}Ahora vayamos... ¡al mundo rebosante de energía!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#32", "es": "{801E:0000}{8003:0002}{8098} {8003:0003}{8068:0121+14}{8003:0002} se volvió tu aliado.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#33", "es": "{801F:0121}Oh... así que ya viste cómo arreglártelas sin mí, ¿eh?{8001}{8002}Te has vuelto grandioso.{8001}{8002}Si alguna vez me necesitas, llámame cuando quieras mediante fusión.{8001}{8002}¡Entonces sí que armaremos un buen desastre!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#34", "es": "{801F:0121}¿Mmmmm? Ya tienes tu buena dosis de aliados, por lo que se ve.{8001}{8002}Qué se le va a hacer. Esperaré aquí un rato.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#35", "es": "{801F:0121}¿Ya estás listo para hacerme tu aliado?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#36", "es": "{801E:0000}{8003:0002}{8098} {8003:0003}{8068:0121+14}{8003:0002} se fue.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#37", "es": "{801F:0121}¿Mmmmm? Ya llevas una parte de mí contigo...{8001}{8002}Supongo que no me vas a necesitar.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#38", "es": "{801E:02C9}Gloria al advenimiento de un nuevo serafín.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#39", "es": "{801E:02C9}Una nueva guía... por nuestras manos...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#40", "es": "{801E:02C9}Un milagro está por ocurrir.{8001}{8002}El milagro que será el cimiento de un mundo hermoso...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#41", "es": "{801E:02C9}Con esto, podemos dar un vuelco a nuestra situación.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#42", "es": "{801E:02C9}El nuevo mundo comenzará.{8001}{8002}Este ritual es el primer paso hacia ese fin.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#43", "es": "{801E:02C9}Pronto, un ángel de la llama ardiente descenderá sobre nosotros.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#44", "es": "{801E:02C9}Ofreceremos nuestros cuerpos y haremos que una gran luz descienda sobre nosotros.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#45", "es": "{801E:02C9}Ah, {8065:0002+15}, ¿tú también has venido?{8001}{8002}Un nuevo ángel está a punto de nacer.{8001}{8002}¡Regocijémonos y cantemos!{8001}{8002}¡Llenaremos el mundo con el Espíritu Santo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#46", "es": "{801F:0001}{8065:0002+15}...{8001}{8002}He visto tus actos a través de los ojos de muchos ángeles...{8001}{8002}A pesar de tu poder para controlar a los demonios, un poder demasiado grande para los hijos del hombre...{8001}{8002}No has sucumbido a la tentación y te has ganado el derecho de convertirte en santo.{8001}{8002}Nuestro Señor debe estar muy complacido.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#47", "es": "{801F:0001}Ahora bien...{8001}{8002}He venido a esta tierra para aniquilar a la Madre maldita...{8001}{8002}Pero antes, quisiera darte un poder mayor.{8001}{8002}Las llamas sagradas que queman el mal...{8001}{8002}El {8003:0003}Fuego Megido{8003:0001}.{8001}{8002}Pero antes de confiártelo, tienes una tarea que cumplir.{8001}{8002}......{8001}{8002}Todos los santos son tentados por el mal y atraídos al camino de la deshonra.{8001}{8002}Así como nuestro Mesías soportó 40 días y 40 noches de tentación...{8001}{8002}Sin embargo, no disponemos de tanto tiempo.{8001}{8002}Deseo que vayas a la fuente y disperses las brumas de la tentación.{8001}{8002}Esa será tu prueba para obtener la llama del Señor.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#48", "es": "{801F:0001}Quisiera darte un poder mayor.{8001}{8002}Las llamas sagradas que queman el mal...{8001}{8002}El {8003:0003}Fuego Megido{8003:0001}.{8001}{8002}Pero antes de confiártelo, tienes una tarea que cumplir.{8001}{8002}Deseo que vayas a la fuente y disperses las brumas de la tentación.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#49", "es": "{801E:0000}{8003:0002}{8098} ¿Aceptarás la prueba?{8001}{8005}Sí{8001}{8005}No{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#50", "es": "{801F:0001}Ve, entonces.{8001}{8002}Vuelve adonde una vez combatiste con {8068:019B+14}.{8001}{8002}Un nuevo demonio de la ilusión está naciendo allí.{8001}{8002}Debes aniquilarlo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#51", "es": "{801F:0001}Ya veo. Entonces no diré nada.{8001}{8002}Meditar, resistir... Eso también es una prueba.{8001}{8002}Permaneceré aquí.{8001}{8002}Si tienes la resolución de aniquilar el mal, vuelve a hablarme.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#52", "es": "{801F:0001}Vuelve adonde una vez combatiste con {8068:019B+14}.{8001}{8002}Un nuevo demonio de la ilusión está naciendo allí.{8001}{8002}Debes aniquilarlo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#53", "es": "{801F:0001}Lo sé todo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#54", "es": "{801F:0001}Has obrado bien. Ya no percibo la presencia del Tirano.{8001}{8002}Como he prometido, seré tu aliado.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#55", "es": "{801F:0001}Veo que tienes espacio para mí.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#56", "es": "{801F:0001}Con permiso.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#57", "es": "{801E:0000}{8003:0002}{8098} {8003:0003}{8068:0001+14}{8003:0002} se volvió tu aliado.{8001}{8002}{8003:0002}{8098} En ese momento, apareció {8068:0004+14}.{8001}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#58", "es": "{801F:0001}...¡Mmm! Parece que ya tienes una parte de mí.{8001}{8002}Entonces no hay problema.{8001}{8002}{801E:0000}{8003:0002}{8098} Mientras {8068:0001+14} hablaba, apareció {8068:0004+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#59", "es": "{801F:0004}Ah... solo {8003:0003}{8068:0001+14}{8003:0001} podría irradiar una luz tan divina.{8001}{8002}Vine aquí por preocupación, pero parece que te has ganado la cooperación de {8068:0001+14}.{8001}{8002}Te lo agradezco. Eres humano, pero te reconozco como nuestro salvador.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#60", "es": "{801F:0001}{8065:0002+15}. Como señal de nuestra amistad, toma esto.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#61", "es": "{801F:0004}Ya nos vamos.{8001}{8002}Te agradezco tu ayuda.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#62", "es": "{801E:0000}{8003:0002}{8098} {8068:0004+14} se fue.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#63", "es": "{801F:0001}...Mmm. Tu copa rebosa de aliados, al parecer.{8001}{8002}Vuelve a hablarme cuando te hayas desprendido de algunos.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#64", "es": "{801F:0001}Veo que aún no has derrotado al Tirano.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic08/3#65", "es": "{801F:0001}Entonces, ¿me harás tu aliado?{8001}{8002}"}
