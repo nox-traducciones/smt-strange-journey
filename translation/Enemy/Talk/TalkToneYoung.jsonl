@@ -118,3 +118,7 @@
 {"key": "Enemy/Talk/TalkToneYoung#132", "es": "{801F}{8006}¿Eh? ¿Qué pasa con eso?{8001}{8002}¡Más vale que vengas para acá!{8001}{8002}"}
 {"key": "Enemy/Talk/TalkToneYoung#133", "es": "{801F}{8006}Lo único medio malo de este mundo es que no hay dónde apostar.{8001}{8002}Los otros demonios no se apuntan ni aunque los rete... así que tendrás que hacerlo tú.{8001}{8002}"}
 {"key": "Enemy/Talk/TalkToneYoung#134", "es": "{801F}{8006}Es solo cara o cruz. ¿Qué dices?{8001}{8005}Aceptar{8001}{8005}Rechazar{8001}"}
+{"key": "Enemy/Talk/TalkToneYoung#208", "es": "{801F}{8006}Dame {8003:0003}{806C:0001+6} macca{8003:0001}.{8001}{8005}Conceder{8001}{8005}Rechazar{8001}"}
+{"key": "Enemy/Talk/TalkToneYoung#209", "es": "{801F}{8006}Dame {8003:0003}{8067}{8006+14}{8003:0001}.{8001}{8005}Conceder{8001}{8005}Rechazar{8001}"}
+{"key": "Enemy/Talk/TalkToneYoung#210", "es": "{801F}{8006}Dame {8003:0003}{806C:0001+6} macca{8003:0001}.{8001}{8005}Conceder{8001}{8005}Rechazar{8001}{8005}Ni de broma.{8001}"}
+{"key": "Enemy/Talk/TalkToneYoung#211", "es": "{801F}{8006}Dame {8003:0003}{8067}{8006+14}{8003:0001}.{8001}{8005}Conceder{8001}{8005}Rechazar{8001}{8005}Ni de broma.{8001}"}
