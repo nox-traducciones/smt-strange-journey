@@ -1,0 +1,77 @@
+SHIN MEGAMI TENSEI: STRANGE JOURNEY EN ESPAÑOL — versión {VERSION}
+Traducción fan al español neutro de Shin Megami Tensei: Strange Journey
+(Nintendo DS, versión USA en inglés, NTR-BMTE-USA).
+https://github.com/nox-traducciones/smt-strange-journey
+
+VERSIÓN DE PRUEBA. Todo el texto está traducido, pero todavía no se jugó entero
+con la traducción: puede haber texto cortado o que se sale de su recuadro. Si
+ves algo así, avísanos en la página del proyecto (con una captura, mejor).
+
+
+QUÉ ESTÁ TRADUCIDO
+------------------
+- Diálogos, misiones y negociaciones con demonios.
+- Menús, ayudas y mensajes del sistema.
+- Nombres y descripciones de objetos, equipo, habilidades y demonios.
+- Nombres de lugares.
+
+Quedan en inglés: los créditos, el teclado, el video de introducción y las
+imágenes con texto (los botones del título, el aviso legal, algunos rótulos).
+
+
+QUÉ NECESITAS
+-------------
+Tu propia copia de Strange Journey para Nintendo DS, versión USA
+(NTR-BMTE-USA), en un archivo .nds completo y sin modificar. No sirve la versión
+de Nintendo 3DS (Strange Journey Redux). Este paquete NO trae el juego: solo el
+parche.
+
+La ROM tiene que ser exactamente esta (el instalador lo comprueba solo):
+
+  Tamaño {ORIG_SIZE} bytes
+  CRC32  {ORIG_CRC32}
+  MD5    {ORIG_MD5}
+  SHA-1  {ORIG_SHA1}
+
+
+CÓMO SE APLICA
+--------------
+Windows:
+  1. Abre {EXE} con doble clic.
+     (Si Windows avisa que protegió tu equipo, elige «Más información» y
+     «Ejecutar de todas formas»: el programa no está firmado.)
+  2. Arrastra tu .nds a la ventana y presiona Enter.
+  3. Al lado de tu copia aparece otra, traducida:
+     «Shin Megami Tensei - Strange Journey (Español).nds».
+     Tu ROM original no se toca.
+
+También sirve con Delta Patcher o xdelta UI:
+  Original/Source file: tu .nds. Patch file: {PATCH}.
+
+Linux o macOS:
+  xdelta3 -d -s "Strange Journey.nds" {PATCH} "Strange Journey (Español).nds"
+
+La ROM traducida tiene que dar:
+
+  Tamaño {NEW_SIZE} bytes
+  CRC32  {NEW_CRC32}
+  MD5    {NEW_MD5}
+  SHA-1  {NEW_SHA1}
+
+Instala cada versión sobre la ROM original, no sobre una ya traducida.
+
+
+PARTIDAS GUARDADAS
+------------------
+El parche cambia solo el texto, así que las partidas guardadas dentro del juego
+con la versión en inglés deberían servir (todavía sin probar). Haz antes una
+copia de tu .sav. No uses los save states de una ROM en la otra.
+
+
+CRÉDITOS
+--------
+Traducción y herramientas: bmvargas-751.
+Shin Megami Tensei: Strange Journey es una obra de Atlus. Esta traducción no es
+oficial y no tiene relación con Atlus ni con Nintendo.
+
+Los cambios de cada versión están en CHANGELOG.md, en la página del proyecto.

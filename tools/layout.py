@@ -21,15 +21,16 @@ CODE = re.compile(r"\{[^{}]*\}")
 UNIT = re.compile(r"\{[^{}]*?(?:\+(\d+))?\}|(.)", re.S)
 COLOR = re.compile(r"\{8003:([0-9A-F]{4})\}")
 SENTENCE_END = tuple(".!?:”\"’)…")
+GAP = 1                                  # el juego deja un píxel entre letra y letra (medido en pantalla)
 PLAIN = ("0000", "0001")                 # colores de base: no hace falta repetirlos en otra página
 
 
-def width(line):
+def width(line, gap=GAP):
     """Ancho en píxeles de un renglón. Un nombre insertado cuenta como su hueco, con letras medias."""
     n = 0
     for m in UNIT.finditer(line):
         if m[2]:
-            n += advance(BY_CHAR[m[2]]) if m[2] in BY_CHAR else 6
+            n += (advance(BY_CHAR[m[2]]) if m[2] in BY_CHAR else 6) + gap
         elif m[1]:
             n += int(m[1]) * 5
     return n
@@ -50,17 +51,19 @@ def pages(text):
     return out if out[-1] else out[:-1]
 
 
-def limits(texts):
+def limits(texts, gap=GAP):
     """(ancho, renglones por página) más grandes del inglés de un bloque."""
     w = r = 0
     for t in texts:
         for page in pages(t):
             r = max(r, len(page))
-            w = max([w] + [width(x) for x in page])
+            w = max([w] + [width(x, gap) for x in page])
     return w, r
 
 
 def reading_form(text, max_width):
+    """max_width y las medidas van sin GAP: así se exportó el texto que ya está traducido, y con otra
+    medida cambiarían los saltos fijos de source.jsonl."""
     lines = text.split(BR)
     prose = bool(re.search(r"[.!?,]", visible(text)))
     out = [lines[0]]
@@ -70,7 +73,7 @@ def reading_form(text, max_width):
         if (a.strip() and b.strip() and not nxt.startswith((PAGE, OPTION, "{8075"))
                 and OPTION not in line and not (PAGE in nxt and not visible(nxt.split(PAGE)[0]).strip())):
             word = re.split(r"\s", nxt.strip(), maxsplit=1)[0]
-            full = width(line) + width(" ") + width(word) > 0.92 * max_width
+            full = width(line, 0) + width(" ", 0) + width(word, 0) > 0.92 * max_width
             soft = b.lstrip()[:1].islower() or (prose and (full or not a.rstrip().endswith(SENTENCE_END)))
         if soft:
             out.append(("" if line.endswith(" ") else " ") + nxt)

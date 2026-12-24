@@ -2,7 +2,7 @@
  "updated": "2026-12-24",
  "status": "beta",
  "stage": "Prueba técnica",
- "version": null,
+ "version": "0.1.0",
  "lines": 16456,
  "done": 16456,
  "sections": [
@@ -101,9 +101,21 @@
   {
    "n": 8,
    "name": "Entrega",
-   "state": "pending",
+   "state": "in_progress",
    "note": null
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-24",
+   "title": "Primera versión de prueba.",
+   "items": [
+    "Todo el texto en español: historia, misiones, negociaciones, menús, objetos, habilidades y demonios.",
+    "Todavía no se jugó entero: puede haber nombres y descripciones cortados o fuera de su recuadro.",
+    "Siguen en inglés los créditos, el teclado, el video de introducción y las imágenes con texto.",
+    "Instalador para Windows y parche `.xdelta` para los demás sistemas."
+   ]
+  }
+ ]
 }
