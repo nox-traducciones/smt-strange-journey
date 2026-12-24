@@ -4,6 +4,8 @@
 {"key": "Event/Mission/MissionStrData/1#4", "es": "Comandante Gore"}
 {"key": "Event/Mission/MissionStrData/1#5", "es": "Arthur"}
 {"key": "Event/Mission/MissionStrData/1#6", "es": "Irving"}
+{"key": "Event/Mission/MissionStrData/1#7", "es": "Solicitante 007"}
+{"key": "Event/Mission/MissionStrData/1#8", "es": "Solicitante 008"}
 {"key": "Event/Mission/MissionStrData/1#9", "es": "Arthur"}
 {"key": "Event/Mission/MissionStrData/1#10", "es": "Arthur"}
 {"key": "Event/Mission/MissionStrData/1#11", "es": "Arthur"}
@@ -27,7 +29,25 @@
 {"key": "Event/Mission/MissionStrData/1#29", "es": "Arthur"}
 {"key": "Event/Mission/MissionStrData/1#30", "es": "Arthur"}
 {"key": "Event/Mission/MissionStrData/1#31", "es": "Mem Aleph"}
+{"key": "Event/Mission/MissionStrData/1#32", "es": "Tres Sabios"}
 {"key": "Event/Mission/MissionStrData/1#33", "es": "Arthur"}
+{"key": "Event/Mission/MissionStrData/1#34", "es": "Solicitante 034"}
+{"key": "Event/Mission/MissionStrData/1#35", "es": "Solicitante 035"}
+{"key": "Event/Mission/MissionStrData/1#36", "es": "Solicitante 036"}
+{"key": "Event/Mission/MissionStrData/1#37", "es": "Solicitante 037"}
+{"key": "Event/Mission/MissionStrData/1#38", "es": "Solicitante 038"}
+{"key": "Event/Mission/MissionStrData/1#39", "es": "Solicitante 039"}
+{"key": "Event/Mission/MissionStrData/1#40", "es": "Solicitante 040"}
+{"key": "Event/Mission/MissionStrData/1#41", "es": "Solicitante 041"}
+{"key": "Event/Mission/MissionStrData/1#42", "es": "Solicitante 042"}
+{"key": "Event/Mission/MissionStrData/1#43", "es": "Solicitante 043"}
+{"key": "Event/Mission/MissionStrData/1#44", "es": "Solicitante 044"}
+{"key": "Event/Mission/MissionStrData/1#45", "es": "Solicitante 045"}
+{"key": "Event/Mission/MissionStrData/1#46", "es": "Solicitante 046"}
+{"key": "Event/Mission/MissionStrData/1#47", "es": "Solicitante 047"}
+{"key": "Event/Mission/MissionStrData/1#48", "es": "Solicitante 048"}
+{"key": "Event/Mission/MissionStrData/1#49", "es": "Solicitante 049"}
+{"key": "Event/Mission/MissionStrData/1#50", "es": "Solicitante 050"}
 {"key": "Event/Mission/MissionStrData/1#51", "es": "Pixie"}
 {"key": "Event/Mission/MissionStrData/1#52", "es": "Melchom"}
 {"key": "Event/Mission/MissionStrData/1#53", "es": "Melchom"}
@@ -35,6 +55,7 @@
 {"key": "Event/Mission/MissionStrData/1#55", "es": "Hariti"}
 {"key": "Event/Mission/MissionStrData/1#56", "es": "Kazfiel"}
 {"key": "Event/Mission/MissionStrData/1#57", "es": "Aniel"}
+{"key": "Event/Mission/MissionStrData/1#58", "es": "Heraldo del Segundo Pilar"}
 {"key": "Event/Mission/MissionStrData/1#59", "es": "Kresnik"}
 {"key": "Event/Mission/MissionStrData/1#60", "es": "Kudlak"}
 {"key": "Event/Mission/MissionStrData/1#61", "es": "Jack Frost"}
@@ -44,21 +65,38 @@
 {"key": "Event/Mission/MissionStrData/1#65", "es": "Gekko"}
 {"key": "Event/Mission/MissionStrData/1#66", "es": "Gran Pixie"}
 {"key": "Event/Mission/MissionStrData/1#67", "es": "Odín"}
+{"key": "Event/Mission/MissionStrData/1#68", "es": "Solicitante 68"}
+{"key": "Event/Mission/MissionStrData/1#69", "es": "Solicitante 69"}
 {"key": "Event/Mission/MissionStrData/1#70", "es": "Dent"}
 {"key": "Event/Mission/MissionStrData/1#71", "es": "Dantalian"}
+{"key": "Event/Mission/MissionStrData/1#72", "es": "Solicitante 072"}
+{"key": "Event/Mission/MissionStrData/1#73", "es": "Solicitante 073"}
+{"key": "Event/Mission/MissionStrData/1#74", "es": "Noble dama"}
 {"key": "Event/Mission/MissionStrData/1#75", "es": "Alicia"}
 {"key": "Event/Mission/MissionStrData/1#76", "es": "Ame-no-Uzume"}
+{"key": "Event/Mission/MissionStrData/1#77", "es": "Solicitante 077"}
 {"key": "Event/Mission/MissionStrData/1#78", "es": "Equipo de asalto"}
+{"key": "Event/Mission/MissionStrData/1#79", "es": "Dispositivo misterioso"}
 {"key": "Event/Mission/MissionStrData/1#80", "es": "Halphas"}
 {"key": "Event/Mission/MissionStrData/1#81", "es": "Mike"}
 {"key": "Event/Mission/MissionStrData/1#82", "es": "Mia"}
 {"key": "Event/Mission/MissionStrData/1#83", "es": "Dís"}
 {"key": "Event/Mission/MissionStrData/1#84", "es": "Norna"}
+{"key": "Event/Mission/MissionStrData/1#85", "es": "Solicitante 085"}
+{"key": "Event/Mission/MissionStrData/1#86", "es": "Heraldo del Segundo Pilar"}
+{"key": "Event/Mission/MissionStrData/1#87", "es": "Solicitante 087"}
+{"key": "Event/Mission/MissionStrData/1#88", "es": "Solicitante 088"}
 {"key": "Event/Mission/MissionStrData/1#89", "es": "Serafín"}
 {"key": "Event/Mission/MissionStrData/1#90", "es": "Equipo de asalto"}
 {"key": "Event/Mission/MissionStrData/1#91", "es": "Equipo de asalto"}
+{"key": "Event/Mission/MissionStrData/1#92", "es": "Solicitante 092"}
+{"key": "Event/Mission/MissionStrData/1#93", "es": "Solicitante 093"}
 {"key": "Event/Mission/MissionStrData/1#94", "es": "Jimenez"}
 {"key": "Event/Mission/MissionStrData/1#95", "es": "Dent"}
+{"key": "Event/Mission/MissionStrData/1#96", "es": "Solicitante 096"}
+{"key": "Event/Mission/MissionStrData/1#97", "es": "MacClaine"}
+{"key": "Event/Mission/MissionStrData/1#98", "es": "Solicitante 098"}
+{"key": "Event/Mission/MissionStrData/1#99", "es": "Solicitante 099"}
 {"key": "Event/Mission/MissionStrData/1#100", "es": "Sandman"}
 {"key": "Event/Mission/MissionStrData/1#101", "es": "Karasu Tengu"}
 {"key": "Event/Mission/MissionStrData/1#102", "es": "Dioniso"}
@@ -86,3 +124,5 @@
 {"key": "Event/Mission/MissionStrData/1#124", "es": "Koumokuten"}
 {"key": "Event/Mission/MissionStrData/1#125", "es": "Jikokuten"}
 {"key": "Event/Mission/MissionStrData/1#126", "es": "Bishamonten"}
+{"key": "Event/Mission/MissionStrData/1#127", "es": "Solicitante 127"}
+{"key": "Event/Mission/MissionStrData/1#128", "es": "Solicitante 128"}

@@ -1,0 +1,26 @@
+{"key": "Event/Mission/MissionStrData/3#0", "es": "{801E:0000}{8003:0002}{8098} Novedad en el Registro de misiones ({8003:0003}{8070+11}{8003:0002}):{8001}{8003:0003}{806F+39}{8003:0002}{8004:003C}{8002}"}
+{"key": "Event/Mission/MissionStrData/3#1", "es": "{801E:0000}{8003:0002}{8098} Se completó: {8003:0003}{8070+11}{8003:0002} {8003:0003}{806F+39}{8003:0002}.{8004:003C}{8002}"}
+{"key": "Event/Mission/MissionStrData/3#2", "es": "{801E:0000}{8003:0002}{8098} {8065+16} no tenía lo que le pidieron.{8001}{8002}"}
+{"key": "Event/Mission/MissionStrData/3#3", "es": "{801E:0000}{8003:0002}> Recibiste {8003:0003}{8073+15}{8003:0002} x{8003:0003}{8074+5}{8003:0002} como recompensa.{8002}"}
+{"key": "Event/Mission/MissionStrData/3#4", "es": "{801E:0000}{8003:0002}> Recibiste {8003:0003}{8073+15}{8003:0002} como recompensa.{8002}"}
+{"key": "Event/Mission/MissionStrData/3#5", "es": "{801E:0000}{8003:0002}> Recibiste {8003:0003}{8074+5} macca{8003:0002} como recompensa.{8002}"}
+{"key": "Event/Mission/MissionStrData/3#6", "es": "{801E:0000}{8003:0002}> Recibiste {8003:0003}{806C:0001+6} macca{8003:0002} como recompensa.{8002}"}
+{"key": "Event/Mission/MissionStrData/3#7", "es": "{801E:0000}{8003:0002}{8098} ¿Entregar {8071}{8001+14} x{8072}{8001+4}? (Llevas: {806B}{8002+6}){8001}"}
+{"key": "Event/Mission/MissionStrData/3#8", "es": "{801E:0000}{8003:0002}{8098} ¿Entregar {8071}{8001+14}?{8001}"}
+{"key": "Event/Mission/MissionStrData/3#9", "es": "{801E:0000}{8003:0002}{8098} ¿Entregar {8072}{8001+4} macca?"}
+{"key": "Event/Mission/MissionStrData/3#10", "es": "{801E:0000}{8003:0002}{8098} ¡{8071}{8001+14} no se puede entregar!{8002}"}
+{"key": "Event/Mission/MissionStrData/3#11", "es": "{801E:0000}{8003:0002}{8098} ¡Tu COMP ya está al máximo!{8002}"}
+{"key": "Event/Mission/MissionStrData/3#12", "es": "{801E:0000}{8003:0002}{8098} Ya tienes este demonio...{8002}"}
+{"key": "Event/Mission/MissionStrData/3#13", "es": "{801E:0000}{8003:0002}{8098} ¿Qué vas a hacer?{8001}{8005}Aceptar macca a cambio{8001}{8005}Terminar la negociación{8001}"}
+{"key": "Event/Mission/MissionStrData/3#14", "es": "{801E:0000}{8003:0002}{8098} ¡No se puede entregar {8067}{8006+14} mientras esté en tu equipamiento!{8002}"}
+{"key": "Event/Mission/MissionStrData/3#15", "es": "{801E:0000}{8003:0002}{8098} ¿Qué demonio vas a entregar? {8001}{8005}{806D:0001+22}{8001}{8005}{806D:0002+22}{8001}"}
+{"key": "Event/Mission/MissionStrData/3#16", "es": "{801E:0000}{8003:0002}{8098} ¿Qué demonio vas a entregar? {8001}{8005}{806D:0001+22}{8001}{8005}{806D:0002+22}{8001}{8005}{806D:0003+22}{8001}"}
+{"key": "Event/Mission/MissionStrData/3#17", "es": "{801E:0000}{8003:0002}{8098} ¿Qué demonio vas a entregar? {8001}{8005}{806D:0001+22}{8001}{8005}{806D:0002+22}{8001}{8005}{806D:0003+22}{8001}{8005}{806D:0004+22}{8001}"}
+{"key": "Event/Mission/MissionStrData/3#18", "es": "{801E:0000}{8003:0002}{8098} ¿Qué demonio vas a entregar? {8001}{8005}{806D:0001+22}{8001}{8005}{806D:0002+22}{8001}{8005}{806D:0003+22}{8001}{8005}{806D:0004+22}{8001}{8005}{806D:0005+22}{8001}"}
+{"key": "Event/Mission/MissionStrData/3#19", "es": "{801E:0000}{8003:0002}{8098} ¿Qué demonio vas a entregar? {8001}{8005}{806D:0001+22}{8001}{8005}{806D:0002+22}{8001}{8005}{806D:0003+22}{8001}{8005}{806D:0004+22}{8001}{8005}{806D:0005+22}{8001}{8005}{806D:0006+22}{8001}"}
+{"key": "Event/Mission/MissionStrData/3#20", "es": "Otro demonio"}
+{"key": "Event/Mission/MissionStrData/3#21", "es": "{801E:0000}{8003:0002}{8098} Tienes varios demonios de la raza {8069}{8006+10}...{8002}"}
+{"key": "Event/Mission/MissionStrData/3#22", "es": "{801E:0000}{8003:0002}{8098} ¿Entregar {8071}{8001+14}?{8001}{8005}Sí{8001}{8005}No{8001}{8005}Elegir otro demonio{8001}"}
+{"key": "Event/Mission/MissionStrData/3#23", "es": "{801E:0000}{8003:0002}{8098} Se agregó {8003:0003}nueva información{8003:0002} al informe de la misión {806F+39}.{8004:003C}{8002}"}
+{"key": "Event/Mission/MissionStrData/3#24", "es": "{801E:0000}{8003:0002}{8098} Entregaste {8071}{8001+14}.{8004:003C}{8002}"}
+{"key": "Event/Mission/MissionStrData/3#25", "es": "{801E:0000}{8003:0002}{8098} Cambiaste de idea y no lo entregaste.{8004:003C}{8002}"}

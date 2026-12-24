@@ -80,8 +80,8 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 - [x] Objetos y equipo
 - [x] Criaturas
 - [x] Lugares
-- [ ] Historia
-- [ ] Secundarias
+- [x] Historia
+- [x] Secundarias
 - [ ] Negociaciones
 
 ### Fase 7. Prueba en el juego
