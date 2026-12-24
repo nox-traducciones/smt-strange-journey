@@ -474,3 +474,72 @@ Los cinco acertijos se repiten en `Event/Mission/MissionLog#112` a `#116` (todav
 - [ ] `Event/EventMessageDungeonGimmic06/6#11` (revisor, E-13): «Ni modo» puede sonar regional; ya se usa en otras dos líneas.
 - [ ] `Event/EventMessageDungeonGimmic06/1#5` (corrector, E-59): «la tierra» y «la Tierra» en el mismo texto; depende de si habla del suelo o del planeta.
 - [ ] `Event/EventMessageDungeonGimmic06/1#4` (corrector): el nombre del final puede leerse como si se le hablara a ese personaje.
+
+### Lote historia-021 (2026-12-23)
+
+- [ ] `Event/EventMessageDungeonGimmic07/4#7`, `#9` a `#13`, `#47`, `#224` (traductor, G-1): *Master* → «el amo»; sin fila en el glosario.
+- [ ] `Event/EventMessageDungeonGimmic07/4#160` (traductor, G-1): *Mistress* → «Señora», como en lotes anteriores; sin fila.
+- [ ] `Event/EventMessageDungeonGimmic07/4#35` (traductor, G-1): *blighted lands* → «tierras de la plaga», como en lotes anteriores; sin fila.
+- [ ] `Event/EventMessageDungeonGimmic07/4#198` (traductor, G-1): *ubergestalt* → «el übergestalt»; sin fila.
+- [ ] `Event/EventMessageDungeonGimmic07/4#198`, `#203`, `#210`, `#211` (traductor, G-1): *Mothers* → «las Madres»; «Maia» se deja igual delante del nombre insertado.
+- [ ] `Event/EventMessageDungeonGimmic07/4#207` (traductor): «B3F» queda como en inglés; no hay regla para los pisos.
+- [ ] `Event/EventMessageDungeonGimmic07/4#4`, `#16`, `#172`, `#173`, `#192` (traductor, E-30): voces sin ficha; *usted* en `#4`, *ustedes* en `#16`, `#172` y `#173`, *tú* en `#192`. Confirmar.
+- [ ] `Event/EventMessageDungeonGimmic07/4#78` (traductor, E-65): el inglés parece tener un error de persona en el verbo; se tradujo al pie de la letra. Verlo en el juego.
+- [ ] `Event/EventMessageDungeonGimmic07/4#211`, `#217` (traductor, E-40): género de quien habla o de quien se habla, sin confirmar.
+- [ ] `Event/EventMessageDungeonGimmic07/4#167` (revisor, modismo, E-23): *holy terror* → «santa pesadilla», provisional: juega con lo sagrado, como el inglés. Alternativa: «Eres de temer...», más natural, sin el juego.
+- [ ] `Event/EventMessageDungeonGimmic07/4#8`, `#16`, `#70`, `#198`, `0#43` (corrector): matices de claridad o de tono; sin hallazgo.
+
+### Lote historia-022 (2026-12-23)
+
+- [ ] `Event/EventMessageDungeonGimmic08/0#66` (traductor, G-1): *Empty* delante de un nombre: «Vacío», como la raza del glosario; podría ser un adjetivo.
+- [ ] `Event/EventMessageDungeonGimmic08/1#1`, `#4` (traductor, G-1): *Mistress* → «la señora», como en lotes anteriores; sin fila.
+- [ ] `Event/EventMessageDungeonGimmic07/4#300`, `#305` (traductor, G-1): *chaotic brethren* → «mis hermanos del caos».
+- [ ] `Event/EventMessageDungeonGimmic07/4#333` y otras (traductor, G-1): *through fusion* → «mediante fusión»; *sign with* → «firmar un contrato» o «firmar conmigo».
+- [ ] `Event/EventMessageDungeonGimmic08/0#11`, `08/2#6` (traductor, G-1): *half-demon* → «semidemonio»; sin fila. `0#12`: *ubergestalt* → «übergestalt».
+- [ ] `Event/EventMessageDungeonGimmic07/4#319`, `#339` a `#345` (traductor, T-6): parecen mensajes de depuración; se tradujeron igual. Alternativa: tratarlos como relleno.
+- [ ] `Event/EventMessageDungeonGimmic07/4#252`, `#255` a `#261` (traductor, E-30 y E-40): *tú*, sin marcar el género de quien habla. Confirmar.
+- [ ] `Event/EventMessageDungeonGimmic07/4`, `08/0`, `08/3` (traductor, E-30): voces sin ficha; registro solemne con *tú*, y una coloquial en `07/4`. Confirmar.
+- [ ] `Event/EventMessageDungeonGimmic07/4#303`, `#310` (traductor, E-40): el género de quien habla cambia de una línea a otra, como en el original.
+- [ ] `Event/EventMessageDungeonGimmic07/4#230`, `#231` (traductor): habla rota en mayúsculas, con infinitivos.
+- [ ] `Event/EventMessageDungeonGimmic07/4#306` (delicadas, doble sentido, E-23): «you've come packing a big gun» → «vienes armado con un cañón bien grande». «Armado» y «cañón» se prestan al doble sentido igual que el inglés, y la lectura literal sigue siendo la primera; «cañón» ya tiene ese uso en `Event/EventMessageDeck/0#489`. Alternativa: «vienes con tremenda pistola», más de calle, con la palabra de `Event/EventMessageDeck/0#488`.
+- [ ] `Event/EventMessageDungeonGimmic07/4#314` (delicadas, posible doble sentido, E-23): «I'll give you this gun. It's said to be the strongest one there is.» → «te daré esta arma. Se dice que es la más potente que existe.». Es un objeto de verdad y no está claro que el original busque el chiste, así que no se marca; «potente» es lo propio de un arma de fuego y deja la insinuación al alcance de quien venga de `#306`. Falta ver el nombre del objeto en el juego. Alternativa: «este cañón [...] el más potente que existe», que repite la palabra de `#306`, pero solo sirve si el objeto lo parece. `Event/Mission/MissionLog#118`, sin traducir, habla de la misma arma: que coincida.
+- [ ] `Event/EventMessageDungeonGimmic07/4#325` (delicadas, doble sentido, E-23): «your kind will reach their climax and... die!» → «los de tu especie llegarán al clímax y... ¡morirán!». «Clímax» tiene en español las mismas dos lecturas y la pausa cae en el mismo lugar. En la misma línea, «do themselves in» pasó de «se acabarán solos» a «acabarán consigo mismos»: la primera forma no se entendía bien, y en algunos países «acabar» sumaba un doble sentido que el inglés no tiene ahí. Alternativa: «alcanzarán el éxtasis y... ¡morirán!», más elevada, pero menos directa.
+- [ ] `Event/EventMessageDungeonGimmic08/3#29` (delicadas, doble sentido, E-23): «I'm itchin' all over... Er, for battle, I mean.» → «Me pica todo el cuerpo... Eh, de las ganas de pelear, quiero decir.». El chiste es que primero se entiende otra cosa y luego se corrige; «picar» sirve para la picazón y para las ganas, y la aclaración encaja en la frase. «Tengo comezón [...] de pelear», la forma del borrador, sonaba forzada al unirla. Alternativa: «Estoy que ardo... Eh, de ganas de pelear, quiero decir.», más natural como frase hecha, pero sube un poco el tono y pierde la picazón.
+- [ ] `Event/EventMessageDungeonGimmic08/3#18` (delicadas, cita litúrgica, E-23): «Sanctus, Sanctus, Sanctus Dominus, Deus Sabaoth...» → igual, en latín. Es el comienzo del *Sanctus* de la misa; el inglés no lo traduce, y en español se reconoce igual, con el mismo tono de canto. Queda igual al original a propósito (T-8). Alternativa: «Santo, Santo, Santo es el Señor, Dios del universo...», la forma de la misa en español, que se entiende sin saber latín, pero pierde la solemnidad.
+- [ ] `Event/EventMessageDungeonGimmic08/0#100` (delicadas, referencia litúrgica, E-23): «Gloria, gloria!» → «¡Gloria, gloria!». Es la misma palabra en latín y en español, y es una exclamación de alabanza natural. Se pierde que en inglés suena a otra lengua. Alternativa: «¡Aleluya, aleluya!», más común como grito de júbilo, pero es otra palabra litúrgica.
+- [ ] `Event/EventMessageDungeonGimmic07/4#227`, `#233`, `#264`, `#266`, `#267`, `#274`, `08/0#76`, `08/1#5` (corrector): matices de claridad, de mayúsculas o de registro; sin hallazgo.
+- [ ] `Event/EventMessageDungeonGimmic08/0#60` (revisor, G-1): *God of law* → «Dios de la ley», aunque *Law* como alineamiento es «Orden»; en la misma línea sale *God of order*.
+- [ ] `Event/EventMessageDungeonGimmic08/0#82` (revisor): la fórmula de despedida de Arthur tiene dos formas en lo traducido; conviene fijar una.
+- [ ] `Event/EventMessageDungeonGimmic08/0#98`, `3#34`, `1#1` (revisor): matices de naturalidad; sin hallazgo.
+
+### Lote historia-023 (2026-12-23)
+
+- [ ] `Event/EventMessageDungeonGimmic08/9#49`, `#51` (traductor, T-6): parecen menús de depuración; se tradujeron igual, con *Law* → «Orden». Alternativa: tratarlos como relleno.
+- [ ] `Event/EventMessageDungeonGimmic08/5#0` y otras (traductor, G-1): *Mistress* → «la señora»; sin fila.
+- [ ] `Event/EventMessageDungeonGimmic08/3#38` a `#45`, `4#6` a `#15`, `9#8`, `#9` y otras (traductor, E-30): voces sin ficha; *tú* o *ustedes*. Confirmar.
+- [ ] `Event/EventMessageDungeonGimmic09/0#35`, `#38` (traductor, E-30): el sistema de seguridad habla de *usted*; *unlock code* → «código de desbloqueo» y *passcode* → «código de acceso».
+- [ ] `Event/EventMessageDungeonGimmic08/9#64` a `#66` (traductor, G-1): *iron ship* → «nave de hierro», como en lotes anteriores; sin fila.
+- [ ] `Event/EventMessageDungeonGimmic08/5#7`, `9#46`, `09/0#1` (validador, E-12): avisos falsos; «vale» es ahí el verbo *valer*.
+- [ ] `Event/EventMessageDungeonGimmic08/3#63` (delicadas, referencia bíblica, E-23): «Thy cup runneth over with allies, 'twould seem.» → «Tu copa rebosa de aliados, al parecer.». Es la fórmula del Salmo 23, y «mi copa rebosa» es como se conoce en español, así que la broma solemne se reconoce igual; se citó de memoria, sin cotejar una edición. Alternativa: «Tu copa está rebosando de aliados, según parece.», más cerca de la Reina-Valera, pero más larga.
+- [ ] `Event/EventMessageDungeonGimmic08/9#8` (delicadas, frase en italiano, E-23): «Fine, e la fine qui.» → igual, en italiano. El inglés tampoco la traduce; en español se entiende por el parecido con «fin», y *fine* es también la palabra que cierra una partitura, que va con el «gran final» de `#9`. Queda igual al original a propósito (T-8). En italiano correcto sería «è la fine», con acento; no se corrigió, y la fuente tiene esa letra. Alternativa: «Fin, este es el fin.», que se entiende sin esfuerzo, pero pierde el italiano y el guiño musical.
+- [ ] `Event/EventMessageDungeonGimmic08/9#65` (delicadas, referencia real, E-23): «some bad memories of Smokey Mountain back home...» → «malos recuerdos de Smokey Mountain, allá en mi tierra...». Es un vertedero real de Manila y en español se lo conoce por el nombre en inglés; el montón de basura de la frase anterior ya da la pista, así que no se agrega una explicación (E-3). «Allá en casa», la forma del borrador, sonaba a que el vertedero estaba en la casa. Alternativa: «la Montaña Humeante, allá en mi tierra...», que se entiende como imagen, pero no es el nombre con que se conoce el lugar.
+- [ ] `Event/EventMessageDungeonGimmic08/6#0`, `9#57`, `09/1#1`, `#18` (corrector): matices de naturalidad; sin hallazgo.
+- [ ] `Event/EventMessageDungeonGimmic08/9#13` (revisor, E-13): «Ni modo» puede sonar regional; ya se usa en otras líneas.
+- [ ] `Event/EventMessageDungeonGimmic09/0#49` (revisor, E-42): artículo ante un nombre insertado; verlo en el juego.
+- [ ] `Event/EventMessageDungeonGimmic08/9#69`, `#71`, `#73`, `#78` (revisor, E-30): *HMM* → «HRMM», según la ficha `voz-beast`; falta confirmar que esa ficha valga para esta voz.
+- [ ] `Event/EventMessageDungeonGimmic09/0#10` (revisor): «serás de nosotros» suena poco natural; sin hallazgo.
+
+### Lote historia-024 (2026-12-23)
+
+- [ ] `Event/EventMessageDungeonGimmic09/1#55`, `#57`, `#63`, `#65` (traductor, E-30): voz sin ficha; *usted* a una sola persona, como en la duda abierta de `05/9#61`. Confirmar.
+- [ ] `Event/EventMessageDungeonGimmic09/1#87`, `#117`, `#121`, `#124` (traductor, E-30): voz sin ficha; *tú*. Alternativa: *usted*.
+- [ ] `Event/EventMessageDungeonGimmic09/1#128`, `#140` (traductor): habla rota en mayúsculas, con infinitivos.
+- [ ] `Event/EventMessageDungeonGimmic09/1#134`, `#135`, `#147`, `Event/EventMessageHospital/0#47` (traductor, E-42): nombres u objetos insertados, sin artículo. Verlo en el juego.
+- [ ] `Event/EventMessageDungeonGimmic09/1#145` (traductor, G-1): *the demonic one* → «el demoníaco»; sin fila.
+- [ ] `Event/EventMessageHospital/0#50`, `#57`, `#58`, `#65`, `#69`, `#72`, `#81` (traductor, E-40): dos tripulantes sin ficha; femenino para Maebe y masculino para Wolf, por el contexto. Confirmar.
+- [ ] `Event/EventMessageEnding/0#4`, `Event/EventMessageEndingDual3D/0#12` (traductor, E-65): al inglés le falta una palabra; se tradujo por el sentido.
+- [ ] `Event/EventMessageDungeonGimmic09/1#56` (delicadas, juego de palabras, E-23): «That's my line, Captain Jack Shit!» → «¡Eso tendría que decirlo yo, capitán Jack de Mierda!». El inglés une el nombre con *jack shit* («nada», «un cero a la izquierda»); «de Mierda» suena a apellido y es a la vez el insulto natural en español, con la misma intensidad. Se pierde el sentido de «nada». «Jack Mierda», la forma del borrador, sonaba a calco. En la misma línea, «Eso digo yo» pasó a «Eso tendría que decirlo yo», porque en español se entiende como darle la razón al otro, y «a los que jodiste» (*screwed with*), a «con los que te metiste», por E-12. Alternativa: «capitán Jack Don Nadie», que conserva el sentido de «nada», pero suaviza la grosería.
+- [ ] `Event/EventMessageHospital/0#71` (delicadas, frase hecha, E-23): «you were like a knight in a shining Demonica» → «me pareciste un caballero de brillante Demonica». Es el «caballero de brillante armadura» con el traje en lugar de la armadura, igual que en inglés, y la frase hecha se reconoce por el orden de las palabras. «Eras como», la forma del borrador, calcaba el inglés. Alternativa: «fuiste mi príncipe azul, con Demonica y todo», más coloquial, pero más romántica que el original.
+- [ ] `Event/EventMessageDungeonGimmic09/1#74`, `#80`, `#170`, `Event/EventMessageHospital/0#14`, `#15`, `#43`, `#62` (revisor y corrector): matices de naturalidad; sin hallazgo.
+- [ ] `Event/EventMessageDungeonGimmic09/1#106`, `Event/EventMessageHospital/0#15` (editor, E-53): quedan aperturas «¡¿» con cierre «!?»; lo habitual en lo traducido es «¿¡». Conviene unificarlas.
+- [ ] `Event/EventMessageDungeonGimmic09/1#139` (editor): «no sé ese tipo» suena elíptico. Alternativa: «no sé él».

@@ -1,3 +1,62 @@
 {"key": "Event/EventMessageDungeonGimmic09/0#0", "es": "{801E:0000}{8003:0002}{8098} Sientes la presencia de alguien...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#1", "es": "{801E:0260}Nos volvemos a ver, {8065:0001+15}.{8001}¿Ha cambiado algo desde la última vez que hablamos?{8001}{8002}El conflicto humano me parece de lo más interesante. No hace concesiones al tiempo ni al lugar.{8001}{8002}Pones en la balanza tu frágil vida y tu desesperada misión...{8001}{8002}Me impresiona verte luchar mientras tu corazón vacila entre los dos extremos de esa balanza.{8001}{8002}Es un espectáculo que vale mucho la pena dirigir.{8001}{8002}Y ahora... parece que tu extraño amigo está por encontrarse con su destino.{8001}{8002}Deberías estar ahí para verlo ocurrir. Como su amigo.{8001}{8002}Creo que nos volveremos a ver.{8001}Ah, y tenía otra cosa que decirte.{8001}{8002}Es en los momentos de adversidad cuando nace un poder nuevo y verdadero.{8001}{8002}Es muy probable que para eso existan los humanos...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#2", "es": "{801E:0000}{8003:0002}{8098} La mujer desapareció...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#3", "es": "{801E:0000}{8003:0002}{8098} ¡{8066:025A+14} y {8066:0281+14} están en los tanques de cultivo!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#4", "es": "{801E:02E7}¡Uf, qué fastidio de mierda!{8001}Casi lo teníamos...{8001}{8002}Supongo que no es tan fácil fusionar demonios y humanos.{8001}{8002}Uno pensaría que funcionaría con un humano y un demonio cuyas almas están en la misma sintonía...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#5", "es": "{801E:025A}¡Putos! ¡Más les vale que este experimento me mate, porque si no, son hombres muertos!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#6", "es": "{801E:0281}B... Boo...{8001}{8002}Buga... b... boo...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#7", "es": "{801E:02E7}*suspiro* Ese demonio ya parece estar en las últimas.{8001}{8002}¡Vamos, eres un demonio! Solo te dieron con el campo magnético cinco o seis veces.{8001}{8002}¡Enójate! ¡Altérate! Caray...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#8", "es": "{801E:0281}¡Ngbu...! ¡Boooooooooo...!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#9", "es": "{801E:025A}¡Ya basta! ¡Para con eso AHORA MISMO!{8001}{8002}¡No voy a matarlos así nada más! ¡Me voy a vengar de todos ustedes, empezando por su jefe!{8001}{8002}¡Los voy a lanzar uno por uno a una multitud de demonios hambrientos!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#10", "es": "{801E:02E7}Caray, ¿nunca te callas? ¿Ya olvidaste cuánto puedo hacerte sufrir?{8001}{8002}¡Grita hasta reventar si quieres, pero en cuanto este experimento salga bien, serás nuestro!{8001}{8002}¡Serás un soldado demonio perfecto que obedece cualquier orden sin pensarlo dos veces!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#11", "es": "{801E:025A}¡......!{8001}¡{8065:0002+15}!{8001}{8002}Viniste por mí...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#12", "es": "{801E:02E7}¿¡Y TÚ quién eres!?{8001}{8002}¡Esa Demonica...! Eres de la Red Sprite, ¿¡no es así!?{8001}{8002}¿¡Los de seguridad están dormidos o qué, que te dejan llegar hasta aquí!? ¡Me estás arruinando la diversión!{8001}{8002}Uf... Estoy en un aprieto de mierda... No tengo con qué defenderme...{8001}{8002}Entonces... Entonces...{8001}{8002}¡Ajá...! ¡Haré esto!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#13", "es": "{801E:0000}{8003:0002}{8098} ¡{8066:02E7+14} accionó el interruptor de la máquina experimental!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#14", "es": "{801E:0281}¡Ngggggggggggg...! ¡{8066:025A+14}...! ¡{8066:025A+14}...!{8001}{8002}B... Boo...{8001}{8002}......{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#15", "es": "{801E:02E7}¡Si esto sale como debe, que te diviertas matando a tu amigo!{8001}{8002}¡Ahora es momento de largarme de aquí...!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#16", "es": "{801E:0000}{8003:0002}{8098} ¡{8066:02E7+14} huyó!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#17", "es": "{801E:025A}¡Espera! Tú... ¡Argh!{8001}{8002}¡Urrrrrgh...!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#18", "es": "{801E:0000}{8003:0002}{8098} {8066:025A+14} sufre por el aparato experimental...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#19", "es": "{801E:0000}{8003:0002}{8098} ¿Qué vas a hacer?{8001}{8005}Detener el aparato{8001}{8005}Evaluar la situación{8001}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#20", "es": "{801E:025A}¡No lo detengas, {8065:0002+15}! ¡Si paras esa cosa, {8066:0281+14} va a morir!{8001}{8002}No puedo permitir que eso pase...{8001}¡Me salvó la vida!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#21", "es": "{801E:025A}Vamos, {8066:0281+14}... ¡No vas a morir aquí!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#22", "es": "{801E:025A}¡Hazme un favor, {8065:0002+15}!{8001}¡Esta máquina estúpida no va a funcionar, lo han intentado una y otra vez!{8001}{8002}Escucha, tienes que usar nuestro--¡Aaargh! Agghhhh...{8001}{8002}¡Usa... el programa de fusión de demonios!{8001}{8002}Así él no tiene que morir...{8001}{8002}...¡No te preocupes, {8065:0002+15}! ¡Créeme, los estoy maldiciendo ahora mismo! ¡Los maldigo como un demonio!{8001}{8002}Antes de que ese odio se enfríe...{8001}{8002}¡Apúrate y mándame a la Demonica!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#23", "es": "{801E:0000}{8003:0002}{8098} ¿Conectar tu Demonica?{8001}{8005}Sí{8001}{8005}No{8001}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#24", "es": "{801E:0000}{8003:0002}{8098} Conectaste tu Demonica al aparato experimental.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#25", "es": "{801E:025A}Gracias, {8065:0002+15}...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#26", "es": "{801E:025A}¿¡Qué esperas!? ¿¡Quieres que a ti también te odie!?{8001}{8002}¡Apúrate y conecta tu maldita Demonica! ¡Es la única forma!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#27", "es": "{801E:0000}{8003:0002}{8098} Conectaste tu Demonica al aparato experimental.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#28", "es": "{801E:025A}No te preocupes, {8065:0002+15}...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#29", "es": "{801E:0000}{8003:0002}{8098} ¡{8066:025A+14} y {8066:0281+14} se fusionaron!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#30", "es": "{801E:0000}{8003:0002}{8098} ¡El aparato experimental se rompió!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#31", "es": "{801E:0000}{8003:0002}{8098} {8066:025A+14} está ante ti, casi irreconocible...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#32", "es": "{801E:0264}......{8001}{8002}...Menos mal, {8066:0281+14}.{8001}{8002}Sigues con vida...{8001}{8002}......{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#33", "es": "{801E:0264}Gracias, {8065:0002+15}. Fuiste de gran ayuda.{8001}{8002}Como te dije, no te preocupes por mí. Lo hice por voluntad propia.{8001}{8002}Me siento fuerte... sin dolor.{8001}No me pasa nada malo.{8001}{8002}Vamos... a aplastar a esos desgraciados.{8001}{8002}¡A esos imbéciles a los que les gusta jugar con la vida de los demonios!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#34", "es": "{801E:0000}{8003:0002}{8098} {8066:025A+14} se dirigió hacia la Lightning...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#35", "es": "{801E:030C}El sistema de seguridad está activo.{8001}{8002}Ingrese el código de desbloqueo.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#36", "es": "{801E:0000}{8003:0002}{8098} La puerta está cerrada con llave.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#37", "es": "{801E:0000}{8003:0002}{8098} Ingresaste el código de acceso.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#38", "es": "{801E:030C}.........{8001}{8002}......{8001}{8002}...{8001}{8002}Código de acceso verificado. Desbloqueando la puerta.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#39", "es": "{801E:0000}{8003:0002}{8098} La puerta se desbloqueó.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#40", "es": "{801E:0000}{8003:0002}{8098} Hay un aparato experimental roto...{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic09/0#42", "es": "{801E:0000}{8003:0002}{8098} ¿Volver a la nave?{8001}{8005}Volver{8001}{8005}Seguir investigando{8001}{8002}"}
 {"key": "Event/EventMessageDungeonGimmic09/0#43", "es": "{801E:0000}{8003:0002}{8098} Volviste a la nave.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#44", "es": "{801E:0269}¡Gyahhh! ¿¡M-Me encontraste!?{8001}{8002}¡Solo soy un científico! ¡No busco pelea...!{8001}{8002}Te diré lo que quieras. ¡Por favor, no me hagas daño!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#45", "es": "{801E:0000}{8003:0002}{8098} ¿Qué vas a hacer?{8001}{8005}Preguntar el paradero de {8066:025A+14}{8001}{8005}Dejarlo ir{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#46", "es": "{801E:0000}{8003:0002}{8098} Preguntaste el paradero de {8066:025A+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#47", "es": "{801E:0269}Está en el {8003:0003}laboratorio subterráneo{8003:0000}...{8001}Pero se necesita un código de acceso para entrar.{8001}{8002}P-Pero yo no sé el código.{8001}{8002}Vamos, ya te dije todo esto. ¡Por favor, déjame ir!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#48", "es": "{801E:0000}{8003:0002}{8098} ¿Qué vas a hacer?{8001}{8005}Preguntar por el laboratorio{8001}{8005}Preguntar por el científico{8001}{8005}Dejarlo ir{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#49", "es": "{801E:0000}{8003:0002}{8098} Interrogaste a un miembro del {8066:0269+14}.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#50", "es": "{801E:0269}¡Así es! La seguridad del laboratorio es muy estricta.{8001}{8002}Ya te imaginarás qué clase de cosas retorcidas pasan ahí.{8001}{8002}A estas alturas, ese {8066:025A+14} ya debe de estar...{8001}{8002}¿¡Todavía no lo entiendes!? ¡Solo soy un científico! ¡No me cuentan nada!{8001}{8002}¡Déjame en paz!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#51", "es": "{801E:0269}¿Eh? Si soy científico, ¿debería saber el código de acceso?{8001}{8002}¡Ah...!{8001}{8002}......{8001}{8002}......{8001}{8002}......{8001}{8002}¡Está bien, mentí! ¡Perdóname!{8001}{8002}¡Te diré el código de acceso! ¡Solo déjame ir!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#52", "es": "{801E:0000}{8003:0002}{8098} Averiguaste el código de acceso.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#53", "es": "{801E:0269}Uf... Me salvé...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#54", "es": "{801E:0269}Perdón por mentir. Vamos, sé buena gente y déjame ir...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#55", "es": "{801E:0265}Parece que tienen demonios encerrados en este lugar.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#56", "es": "{801E:0000}{8003:0002}{8098} {8066:025B+14} abrió la puerta y liberó a los demonios...{8001}{8002}{8003:0002}{8098} Los demonios salieron, uno por uno.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#57", "es": "{801E:02C9}Jejejé. Gracias por sacarnos.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#58", "es": "{801E:02C9}Uf. Ya no aguanto este lugar.{8001}{8002}¿Alguna idea de adónde deberíamos ir, jefe?{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#59", "es": "{801E:02C9}Bueno...{8001}{8002}Podemos usar ese {8003:0009}Santuario{8003:0001} como nuestro nuevo hogar.{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#60", "es": "{801E:02C9}Oyeee, buena idea, jefe. ¡Instalémonos ahí!{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#61", "es": "{801E:0000}{8003:0002}Los demonios se fueron...{8001}{8002}"}
+{"key": "Event/EventMessageDungeonGimmic09/0#62", "es": "{801E:0265}Ahora, regresemos a la Red Sprite.{8001}{8002}"}
